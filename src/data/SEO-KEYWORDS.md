@@ -16,7 +16,7 @@
 | lip cosmetics heavy metals testing requirements for exporters | 重金属检测 | 质控经理 | 重金属全套检测报告 | `[已收录 GSC 2026-11-27]` |
 | cosmetic product safety report for lip care products | CPSR安全报告 | 合规负责人 | CPSR编制与专家签发 | `[已发布]` |
 | usp 51 and usp 61 testing for lip cosmetics | 微生物防腐测试 | 质量团队 | 效力测试全套报告 | `[已发布]` |
-| top private label lip gloss manufacturers with low moq | 找低MOQ唇蜜代工厂、主流厂家横向对比选型 | 欧美独立美妆创客、DTC美妆品牌买手 | Aurora(11 pcs现货印Logo起订/500 pcs定制配方) vs DLAB(100 pcs线上预设配方/500 pcs全案定制) vs MLM Lip(100-200 pcs现成高奢包材直供/500 pcs专属模具与特调质地/1.20-1.80支/7天色差ΔE≤0.5出样/ISO 22716/FDA/CPNP全合规) | `[待撰写]` |
+| top private label lip gloss manufacturers with low moq | 找低MOQ唇蜜代工厂、主流厂家横向对比选型 | 欧美独立美妆创客、DTC美妆品牌买手 | Aurora(11 pcs现货印Logo起订/500 pcs定制配方) vs DLAB(100 pcs线上预设配方/500 pcs全案定制) vs MLM Lip(100-200 pcs现成高奢包材直供/500 pcs专属模具与特调质地/1.20-1.80支/7天色差ΔE≤0.5出样/ISO 22716/FDA/CPNP全合规) | `[已发布]` |
 | low moq lip gloss manufacturer usa vs europe vs asia | 中美欧代工基地横向成本与合规选型 | 寻求供应链降本增效的成熟美妆品牌买手 | 深度横向对比：美国交期与起订量 vs 欧洲配方体系 vs 亚洲全链路供应链与高性价比现货直供 (7天打样色差ΔE≤0.5/ISO 22716认证) | `[待撰写]` |
 | best private label lip gloss manufacturers with low moq | 高意图采购选型、寻找顶级低起订厂家 | 刚起步的小微美妆博主与独立品牌 | 双轨起订体系：100-200 pcs现货包材测款，500 pcs特调质地与专属模具，7天打样色差ΔE≤0.5费100%返还大货 | `[待撰写]` |
 | private label lip gloss manufacturer 100 units low moq | 精准100支超小批次现货测款 | TikTok创客、Etsy卖家与试水新品的新锐品牌 | 100 units现成奢华包材直印Logo，成熟配方即刻灌装，3-7天疾速出样色差ΔE≤0.5 | `[待撰写]` |
