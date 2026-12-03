@@ -20,7 +20,7 @@
 | low moq lip gloss manufacturer usa vs europe vs asia | 中美欧代工基地横向成本与合规选型 | 寻求供应链降本增效的成熟美妆品牌买手 | 深度横向对比：美国交期与起订量 vs 欧洲配方体系 vs 亚洲全链路供应链与高性价比现货直供 (7天打样色差ΔE≤0.5/ISO 22716认证) | `[已收录 GSC 2026-12-01]` |
 | best private label lip gloss manufacturers with low moq | 高意图采购选型、寻找顶级低起订厂家 | 刚起步的小微美妆博主与独立品牌 | 双轨起订体系：100-200 pcs现货包材测款，500 pcs特调质地与专属模具，7天打样色差ΔE≤0.5费100%返还大货 | `[已发布]` |
 | private label lip gloss manufacturer 100 units low moq | 精准100支超小批次现货测款 | TikTok创客、Etsy卖家与试水新品的新锐品牌 | 100 units现成奢华包材直印Logo，成熟配方即刻灌装，3-7天疾速出样色差ΔE≤0.5 | `[已发布]` |
-| custom lip gloss low moq startup brand manufacturer | 初创品牌小单定制与全案服务 | 首次创立彩妆线的创业者 | 从配方调香到包材丝印一站式解决，100-200 pcs起测款，7天色差ΔE≤0.5出样，FDA MoCRA与欧盟CPNP准入无忧 | `[待撰写]` |
+| custom lip gloss low moq startup brand manufacturer | 初创品牌小单定制与全案服务 | 首次创立彩妆线的创业者 | 从配方调香到包材丝印一站式解决，100-200 pcs起测款，7天色差ΔE≤0.5出样，FDA MoCRA与欧盟CPNP准入无忧 | `[已发布]` |
 | lip cosmetics shelf life and stability data package | 保质期数据包 | 品牌合规团队 | 加速+实时稳定性数据 | `[待撰写]` |
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[待撰写]` |
 | refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[待撰写]` |
