@@ -26,11 +26,11 @@ const pageProducts = allProducts.slice(start, start + PAGE_SIZE);
 
 <BaseLayout
   title={`OEM Lip Products Catalogue \u2014 Page ${currentPage} of ${totalPages} | MLM Lip`}
-  description={`Browse page ${currentPage} of our 60+ private label lip cosmetic formulations. 500 pcs MOQ, 7-day lab sampling, ISO 22716 compliant.`}
+  description={`Browse page ${currentPage} of our 60+ private label lip cosmetic formulations. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day lab sampling, ISO 22716 compliant.`}
 >
   <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-top: 48px; padding-bottom: 56px;">
     <div class="wrap">
-      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Products", href: "/products" }, { label: `Page ${currentPage}` }]} />
+      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Products", href: "/products/" }, { label: `Page ${currentPage}` }]} />
       <p class="eyebrow" style="color: var(--gold);">Product Catalogue</p>
       <h1 style="font-size: clamp(32px, 4vw, 50px); max-width: 840px; margin-bottom: 16px;">
         Custom Lip Formulations & Finished Products
@@ -138,7 +138,7 @@ const pageProducts = allProducts.slice(start, start + PAGE_SIZE);
         Tell us the market, price point and how you want the product to feel. We will recommend the format,
         packaging and shade direction that gets there fastest.
       </p>
-      <a class="btn" href="/quote">Build your brief</a>
+      <a class="btn" href="/quote/">Build your brief</a>
     </div>
   </section>
 </BaseLayout>

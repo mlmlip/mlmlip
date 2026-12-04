@@ -114,18 +114,18 @@ const getLangUrl = (lang: 'en' | 'fr' | 'es') => switcherUrls[lang];
 
 // 动态导航栏链接（根据当前语种切换对应的本地化路径）
 const localizedNavLinks: Record<string, string> = {
-  products: currentLang === 'fr' ? '/fr/produits' : currentLang === 'es' ? '/es/productos' : '/products',
-  packaging: '/packaging',
-  customization: '/customization',
-  process: '/process',
-  cases: '/cases',
-  samples: '/samples',
-  blog: '/blog',
-  about: currentLang === 'fr' ? '/fr/a-propos' : currentLang === 'es' ? '/es/nosotros' : '/about'
+  products: currentLang === 'fr' ? '/fr/produits/' : currentLang === 'es' ? '/es/productos/' : '/products/',
+  packaging: '/packaging/',
+  customization: '/customization/',
+  process: '/process/',
+  cases: '/cases/',
+  samples: '/samples/',
+  blog: '/blog/',
+  about: currentLang === 'fr' ? '/fr/a-propos/' : currentLang === 'es' ? '/es/nosotros/' : '/about/'
 };
 
-const localizedQuoteLink = currentLang === 'fr' ? '/fr/quote' : currentLang === 'es' ? '/es/quote' : '/quote';
-const localizedBrandLink = currentLang === 'fr' ? '/fr' : currentLang === 'es' ? '/es' : '/';
+const localizedQuoteLink = currentLang === 'fr' ? '/fr/quote/' : currentLang === 'es' ? '/es/quote/' : '/quote/';
+const localizedBrandLink = currentLang === 'fr' ? '/fr/' : currentLang === 'es' ? '/es/' : '/';
 
 const schemaData = {
   "@context": "https://schema.org",
@@ -149,7 +149,7 @@ const schemaData = {
       "url": site.domain,
       "logo": `${site.domain}/favicon.svg`,
       "image": `${site.domain}/og-image.png`,
-      "description": "ISO 22716:2007 (GMPc) certified private label lip cosmetics contract manufacturer specializing in custom lip gloss, peptide lip oil, velvet lip mud, bullet lipstick, precision lip liner, and barrier lip masks with a universal 500 pcs MOQ. Turn-key regulatory support for US FDA MoCRA 2024 and EU CPNP.",
+      "description": "ISO 22716:2007 (GMPc) certified private label lip cosmetics contract manufacturer specializing in custom lip gloss, peptide lip oil, velvet lip mud, bullet lipstick, precision lip liner, barrier lip masks, and anhydrous lip balms with tiered 100–200 pcs stock MOQ and 500 pcs custom mold tooling. Turn-key regulatory support for US FDA MoCRA 2024 and EU CPNP.",
       "foundingDate": "2014",
       "taxID": "79133614",
       "areaServed": ["US", "CA", "GB", "EU", "AU"],

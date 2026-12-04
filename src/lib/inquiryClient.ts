@@ -120,6 +120,23 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
     sourceUrl: payload.sourceUrl || currentUrl,
   };
 
+  // 0. Fire GA4 generate_lead + Meta Pixel BEFORE WhatsApp navigation so mobile
+  //    window.location.href redirects never abort conversion tracking.
+  if (typeof (window as any).gtag === 'function') {
+    try {
+      (window as any).gtag('event', 'generate_lead', {
+        source: fullPayload.source,
+        product: fullPayload.productType || fullPayload.product || fullPayload.product_item,
+        transport_type: 'beacon',
+      });
+    } catch {}
+  }
+  if (typeof (window as any).fbq === 'function') {
+    try {
+      (window as any).fbq('track', 'Lead');
+    } catch {}
+  }
+
   // 1. Channel A: Asynchronous background submission (never blocks user flow)
   try {
     fetch(INQUIRY_ENDPOINT, {
@@ -127,19 +144,6 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
       headers: { 'content-type': 'application/json', accept: 'application/json' },
       body: JSON.stringify(fullPayload),
       keepalive: true,
-    }).then((res) => {
-      if (res.ok) {
-        if (typeof (window as any).gtag === 'function') {
-          (window as any).gtag('event', 'generate_lead', {
-            source: fullPayload.source,
-            product: fullPayload.productType || fullPayload.product || fullPayload.product_item,
-          });
-        }
-        // Meta Pixel: Lead 事件与 generate_lead 同位置触发；Pixel 空转时 fbq 未定义，天然不执行
-        if (typeof (window as any).fbq === 'function') {
-          (window as any).fbq('track', 'Lead');
-        }
-      }
     }).catch((err) => {
       console.warn('[dual-track] background fetch warning, triggering sendBeacon fallback:', err);
       if (typeof navigator !== 'undefined' && navigator.sendBeacon) {

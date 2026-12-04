@@ -95,7 +95,7 @@ export const POST: APIRoute = async ({ request, clientAddress, redirect }) => {
     <h1>Thank You!</h1>
     <p>Your inquiry for <strong>${productName}</strong> has been transmitted directly to our sales engineering team.</p>
     <p>We review formulation requirements and reply with custom pricing and sample options within 12–24 hours.</p>
-    <a href="/products" class="btn">← Back to Product Catalog</a>
+    <a href="/products/" class="btn">← Back to Product Catalog</a>
   </div>
 </body>
 </html>`;

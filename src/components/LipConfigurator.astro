@@ -1471,20 +1471,6 @@ const L = t[lang];
         statusElement: statusBox,
         source: 'lip_configurator',
         redirectingText: '✓ Opening WhatsApp & Dispatching to Lab...',
-        onSuccess: () => {
-          if (typeof (window as any).gtag === 'function') {
-            (window as any).gtag('event', 'generate_lead', {
-              lead_type: 'interactive_configurator_ticket',
-              category: payload.productType,
-              volume: payload.production_volume,
-              source: 'lip_configurator'
-            });
-          }
-          // Meta Pixel: Lead
-          if (typeof (window as any).fbq === 'function') {
-            (window as any).fbq('track', 'Lead');
-          }
-        }
       });
     });
 

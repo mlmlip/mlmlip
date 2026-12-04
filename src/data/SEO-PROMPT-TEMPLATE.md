@@ -53,7 +53,7 @@ The structural gate reads these headings literally, so they must appear exactly 
 - Line 2: `<!-- META_DESC: ... -->` 150-160 chars.
 - No `# H1` in the body.
 - Use the target keyword supplied in the user message, plus close variants, two to four times, in sentences that read naturally.
-- Inline links to `/products`, `/customization`, `/samples`, `/process`, `/quote`, spread through the prose.
+- Inline links to `/products/`, `/customization/`, `/samples/`, `/process/`, `/quote/`, spread through the prose.
 - End with the two comment blocks:
   ```
   <!-- GEO_TEST_PROMPTS
@@ -62,14 +62,14 @@ The structural gate reads these headings literally, so they must appear exactly 
   3. ...
   -->
   <!-- INTERNAL_LINKS
-  - Anchor: "..." -> /products
-  - Anchor: "..." -> /customization
-  - Anchor: "..." -> /samples
-  - Anchor: "..." -> /process
-  - Anchor: "..." -> /quote
+  - Anchor: "..." -> /products/
+  - Anchor: "..." -> /customization/
+  - Anchor: "..." -> /samples/
+  - Anchor: "..." -> /process/
+  - Anchor: "..." -> /quote/
   -->
   ```
-- Close with a CTA paragraph in prose: WhatsApp +86 136 5238 0291 (https://wa.me/8613652380291) or /quote, offering the 500-piece pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
+- Close with a CTA paragraph in prose: WhatsApp +86 136 5238 0291 (https://wa.me/8613652380291) or /quote/, offering the 100–200 pcs stock / 500-piece custom pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
 
 ## 6. Prohibitions
 
