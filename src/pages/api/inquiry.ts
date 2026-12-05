@@ -141,6 +141,31 @@ export function isAllowedOrigin(request: Request): boolean {
  * ------------------------------------------------------------------ */
 
 const memoryRateLimit = new Map<string, { count: number; expiresAt: number }>();
+const recentClientRequests = new Map<string, number>();
+
+async function isDuplicateClientRequest(clientRequestId: string): Promise<boolean> {
+  if (!clientRequestId) return false;
+  const now = Date.now();
+  if (recentClientRequests.size > 2_000) {
+    for (const [k, exp] of recentClientRequests) {
+      if (exp <= now) recentClientRequests.delete(k);
+    }
+  }
+  const existing = recentClientRequests.get(clientRequestId);
+  if (existing && existing > now) return true;
+  recentClientRequests.set(clientRequestId, now + 120_000);
+
+  try {
+    initUpstash();
+    if (redisClient) {
+      const ok = await redisClient.set(`mlmlip:inquiry:dedup:${hashKey(clientRequestId)}`, '1', { ex: 120, nx: true });
+      if (ok === null) return true;
+    }
+  } catch {
+    // Fail open — never drop a lead due to dedup lookup error
+  }
+  return false;
+}
 
 let redisClient: Redis | null = null;
 let ratelimiter: Ratelimit | null = null;
@@ -515,6 +540,14 @@ export async function processInquirySubmission(
   defaultSource = 'website',
   meta: InquiryMeta = {}
 ): Promise<ProcessInquiryResult> {
+  const clientRequestId = clamp(raw.clientRequestId);
+  if (clientRequestId && (await isDuplicateClientRequest(clientRequestId))) {
+    return {
+      status: 200,
+      body: { ok: true, code: 'duplicate_deduped', requestId: clientRequestId },
+    };
+  }
+
   // 1. Botcheck Honeypot Inspection:
   // ZERO DROP: If filled, do NOT drop with 400! Flag as isBot and continue processing.
   const isBot = isHoneypotTripped(raw);

@@ -114,8 +114,15 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
   } = options;
 
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const clientRequestId =
+    String(payload.clientRequestId || '').trim() ||
+    (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
+      ? crypto.randomUUID()
+      : `lead-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`);
+
   const fullPayload: Record<string, unknown> = {
     ...payload,
+    clientRequestId,
     source: payload.source || source || 'dual_track',
     sourceUrl: payload.sourceUrl || currentUrl,
   };
@@ -137,32 +144,11 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
     } catch {}
   }
 
-  // 1. Channel A: Asynchronous background submission (never blocks user flow)
-  try {
-    fetch(INQUIRY_ENDPOINT, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', accept: 'application/json' },
-      body: JSON.stringify(fullPayload),
-      keepalive: true,
-    }).catch((err) => {
-      console.warn('[dual-track] background fetch warning, triggering sendBeacon fallback:', err);
-      if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
-        const blob = new Blob([JSON.stringify(fullPayload)], { type: 'application/json' });
-        navigator.sendBeacon(INQUIRY_ENDPOINT, blob);
-      }
-    });
-  } catch (err) {
-    if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
-      const blob = new Blob([JSON.stringify(fullPayload)], { type: 'application/json' });
-      navigator.sendBeacon(INQUIRY_ENDPOINT, blob);
-    }
-  }
-
-  // 2. Channel B: Prepare WhatsApp URL
+  // Update button & confirmation UI immediately so user sees feedback while
+  // Channel A finishes dispatching before any mobile app-switch happens.
   const waText = customWaText || formatWhatsAppMessage(fullPayload);
   const waUrl = createWhatsAppUrl(waText);
 
-  // 3. Update UI states in place
   if (submitButton) {
     submitButton.textContent = redirectingText;
     (submitButton as HTMLButtonElement).disabled = true;
@@ -181,8 +167,60 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
     `;
   }
 
-  // 4. Device-aware intelligent navigation:
-  // Mobile: window.location.href directly launches native WhatsApp app and avoids iOS Safari popup blockers.
+  // 1. Channel A: Wait up to 1,200ms for /api/inquiry to confirm HTTP 200 BEFORE
+  //    mobile window.location.href = waUrl can suspend Safari / kill in-flight requests.
+  //    Only fire sendBeacon fallback if fetch fails or does not settle within 1,200ms.
+  const bodyJson = JSON.stringify(fullPayload);
+  let channelASettled = false;
+  const sendBeaconOnce = (() => {
+    let sent = false;
+    return () => {
+      if (sent) return;
+      sent = true;
+      if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
+        try {
+          const blob = new Blob([bodyJson], { type: 'application/json' });
+          navigator.sendBeacon(INQUIRY_ENDPOINT, blob);
+        } catch {}
+      }
+    };
+  })();
+
+  try {
+    const fetchPromise = fetch(INQUIRY_ENDPOINT, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', accept: 'application/json' },
+      body: bodyJson,
+      keepalive: true,
+    })
+      .then((res) => {
+        if (res.ok) {
+          channelASettled = true;
+        } else {
+          sendBeaconOnce();
+          channelASettled = true;
+        }
+      })
+      .catch((err) => {
+        console.warn('[dual-track] fetch failed, triggering sendBeacon fallback:', err);
+        sendBeaconOnce();
+        channelASettled = true;
+      });
+
+    await Promise.race([
+      fetchPromise,
+      new Promise<void>((resolve) => setTimeout(resolve, 1200)),
+    ]);
+
+    if (!channelASettled) {
+      sendBeaconOnce();
+    }
+  } catch {
+    sendBeaconOnce();
+  }
+
+  // 2. Device-aware navigation after Channel A has either resolved or queued via sendBeacon:
+  // Mobile: window.location.href launches native WhatsApp app without popup blocking.
   // Desktop: window.open opens WhatsApp Web / Desktop client in new tab.
   const isMobile = typeof navigator !== 'undefined' && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   if (isMobile) {
@@ -190,7 +228,6 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
   } else {
     const newWindow = window.open(waUrl, '_blank', 'noopener,noreferrer');
     if (!newWindow || newWindow.closed || typeof newWindow.closed === 'undefined') {
-      // If popup blocker intervened on desktop, fallback to location.href
       window.location.href = waUrl;
     }
   }
