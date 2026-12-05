@@ -21,7 +21,7 @@
 | best private label lip gloss manufacturers with low moq | 高意图采购选型、寻找顶级低起订厂家 | 刚起步的小微美妆博主与独立品牌 | 双轨起订体系：100-200 pcs现货包材测款，500 pcs特调质地与专属模具，7天打样色差ΔE≤0.5费100%返还大货 | `[已收录 GSC 2026-12-03]` |
 | private label lip gloss manufacturer 100 units low moq | 精准100支超小批次现货测款 | TikTok创客、Etsy卖家与试水新品的新锐品牌 | 100 units现成奢华包材直印Logo，成熟配方即刻灌装，3-7天疾速出样色差ΔE≤0.5 | `[已收录 GSC 2026-12-03]` |
 | custom lip gloss low moq startup brand manufacturer | 初创品牌小单定制与全案服务 | 首次创立彩妆线的创业者 | 从配方调香到包材丝印一站式解决，100-200 pcs起测款，7天色差ΔE≤0.5出样，FDA MoCRA与欧盟CPNP准入无忧 | `[已收录 GSC 2026-12-04]` |
-| lip cosmetics shelf life and stability data package | 保质期数据包 | 品牌合规团队 | 加速+实时稳定性数据 | `[已发布]` |
+| lip cosmetics shelf life and stability data package | 保质期数据包 | 品牌合规团队 | 加速+实时稳定性数据 | `[已收录 GSC 2026-12-05]` |
 | how to start a lip gloss line with low minimums | 商业起步、找代工 | 想要创立品牌的美妆博主/初创者 | **500 pcs MOQ**, 7天免费打样（抵扣） | `[已收录 GSC 2026-11-27]` |
 | private label lip mask manufacturer for Europe | 找特定市场合规厂家 | 欧洲本地品牌、亚马逊欧洲站卖家 | CPNP/ISO 认证, 包材+配方全链定制 | `[已发布]` |
 | custom lip liner vendor with private packaging | 定制化需求、找供应商 | 已有一定规模的电商品牌 | 现有包材库丰富, 支持开模定制 | `[已发布]` |
