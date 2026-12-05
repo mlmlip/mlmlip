@@ -2,6 +2,7 @@
 export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import DualTrackDecisionCards from '../components/DualTrackDecisionCards.astro';
 import { site } from '../data/site';
 
 // 3 种开箱即用预配置测款套盒
@@ -119,7 +120,7 @@ const sampleSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "MLM Lip Custom Formulation Sample Kits",
-  "description": "Order $50 sample kits with 7-day delivery. 3 lip textures per kit. Fees credited 100% to bulk production. ISO 22716 & FDA registered facility. MOQ 100 pcs.",
+  "description": "Order $50 sample kits with 7-day delivery (ΔE ≤ 0.5 color precision). 3 lip textures per kit. Fees credited 100% to 100–200 pcs stock MOQ or 500 pcs custom tooling bulk production. ISO 22716 & FDA registered facility.",
   "brand": {
     "@type": "Brand",
     "name": "MLM Lip"
@@ -127,8 +128,25 @@ const sampleSchema = {
   "manufacturer": {
     "@type": "Organization",
     "name": "Beautychain Limited",
-    "url": "https://mlmlip.com"
+    "url": "https://mlmlip.com/"
   },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Stock Packaging MOQ",
+      "value": "100–200 pcs per SKU"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Custom Mold Tooling MOQ",
+      "value": "500 pcs per SKU"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Colorimetric Shade Tolerance",
+      "value": "ΔE ≤ 0.5 (X-Rite D65 Spectrophotometer)"
+    }
+  ],
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "USD",
@@ -141,7 +159,12 @@ const sampleSchema = {
       "price": "50.00",
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
-      "url": "https://mlmlip.com/samples"
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "minValue": 1,
+        "unitText": "kit (unlocks 100–200 pcs stock MOQ or 500 pcs custom bulk credit)"
+      },
+      "url": "https://mlmlip.com/samples/"
     }))
   }
 };
@@ -295,6 +318,8 @@ const sampleSchema = {
           Configure Custom Brief &rarr;
         </a>
       </div>
+
+      <DualTrackDecisionCards category="Lip Cosmetics" quoteHref="/quote/?source=samples-track" />
     </div>
   </section>
 

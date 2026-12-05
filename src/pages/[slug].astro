@@ -2,6 +2,7 @@
 export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import DualTrackDecisionCards from '../components/DualTrackDecisionCards.astro';
 import { categories } from '../data/categories';
 import { productsCatalog } from '../data/products';
 import { site } from '../data/site';
@@ -163,6 +164,9 @@ const serviceSchema = {
         </table>
       </div>
 
+      <!-- Dual-Track MOQ Decision Cards (GEO Benchmark) -->
+      <DualTrackDecisionCards category={category.name} quoteHref={`/quote/?product=${encodeURIComponent(category.name)}&source=category-track`} />
+
       <!-- Inline CTA block -->
       <div class="card" style="margin-top: 32px; text-align: center; padding: 36px 28px;">
         <h3 style="font-size: 22px; margin-bottom: 10px;">Ready to spec your {category.name.toLowerCase()} line?</h3>
@@ -171,9 +175,9 @@ const serviceSchema = {
           {category.name.toLowerCase()} quotation within 24 hours.
         </p>
         <p class="note" style="margin-bottom: 20px;">
-          ✓ {site.moq} MOQ &nbsp;·&nbsp; ✓ 7-day lab sampling (fee credited to order) &nbsp;·&nbsp; ✓ 6 Intertek-verified test reports per batch
+          ✓ {site.moq} Stock MOQ · 500 pcs Custom &nbsp;·&nbsp; ✓ 7-day lab sampling (ΔE ≤ 0.5, fee credited) &nbsp;·&nbsp; ✓ 6 Intertek-verified test reports per batch
         </p>
-        <a class="btn" href={`/quote?product=${encodeURIComponent(category.name)}&source=category-mid`}>Get a {category.name.toLowerCase()} quote</a>
+        <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-mid`}>Get a {category.name.toLowerCase()} quote</a>
         <a class="btn ghost" href={site.contact.whatsappLink} target="_blank" rel="noopener" style="margin-left: 12px;">Chat on WhatsApp</a>
       </div>
 
@@ -195,7 +199,7 @@ const serviceSchema = {
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Bespoke Formulation</td>
               <td style="padding: 12px 18px; color: var(--ink-soft);">Custom rheology, active peptide &amp; ceramide loading, non-sticky cushion glide, 100% clean/vegan</td>
-              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">7-Day bench samples · 100 pcs MOQ</td>
+              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">7-Day bench samples · 100–200 pcs Stock</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Pantone Color Match</td>
@@ -205,7 +209,7 @@ const serviceSchema = {
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Component Tooling</td>
               <td style="padding: 12px 18px; color: var(--ink-soft);">Library in-stock vials/cases or bespoke injection mold engineering exclusively for your brand</td>
-              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">Stock: 100 pcs · Mold: 4–8 wks</td>
+              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">Stock: 100–200 pcs · Mold: 500 pcs (4–8 wks)</td>
             </tr>
             <tr>
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Regulatory Compliance</td>
@@ -251,7 +255,7 @@ const serviceSchema = {
         <p class="lead" style="max-width: 560px; margin: 0 auto 24px;">
           Tell us your shade direction, target market and packaging idea. We will come back with the practical route and a quotation.
         </p>
-        <a class="btn" href={`/quote?product=${encodeURIComponent(category.name)}&source=category-footer`}>Get a {category.name.toLowerCase()} quote</a>
+        <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-footer`}>Get a {category.name.toLowerCase()} quote</a>
         <a class="btn ghost" href="/cases/" style="margin-left: 12px;">See projects we made</a>
       </div>
     </div>

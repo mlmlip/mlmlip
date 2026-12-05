@@ -14,11 +14,11 @@ export interface Category {
 }
 
 const commonSpecs = [
-  { label: 'Minimum order', value: '100 pcs per SKU (flexible 100-200 pcs) — lowest barrier across every lip category' },
-  { label: 'Sampling', value: '7 days, fee 100% credited to your bulk order' },
-  { label: 'Customization', value: 'Packaging · formulation · logo · custom mold tooling' },
-  { label: 'Compliance', value: 'GMPC, ISO 22716, EU CPNP support, FDA-ready documentation' },
-  { label: 'Markets', value: 'North America & Europe' }
+  { label: 'Minimum order', value: '100–200 pcs Stock Packaging MOQ per SKU · 500 pcs Custom Mold Tooling & Bespoke Formulas' },
+  { label: 'Sampling & Color', value: '7 business days · X-Rite D65 color match (ΔE ≤ 0.5) · 100% fee credited to bulk order' },
+  { label: 'Customization', value: 'In-stock prestige library · bespoke formula rheology · logo decoration · custom tooling' },
+  { label: 'Compliance', value: 'GMPC, ISO 22716, EU CPNP / CPSR support, US FDA MoCRA-ready documentation' },
+  { label: 'Markets', value: 'North America, UK & Europe' }
 ];
 
 export const categories: Category[] = [

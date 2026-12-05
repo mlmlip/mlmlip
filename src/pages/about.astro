@@ -715,7 +715,8 @@ const aboutJsonLd = {
             if (typeof window.gtag === 'function') {
               window.gtag('event', 'generate_lead', {
                 event_category: 'Lead Magnet',
-                event_label: 'Compliance Dossier'
+                event_label: 'Compliance Dossier',
+                transport_type: 'beacon'
               });
             }
             // Meta Pixel: Lead

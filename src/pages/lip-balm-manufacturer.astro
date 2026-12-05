@@ -2,6 +2,7 @@
 export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import DualTrackDecisionCards from '../components/DualTrackDecisionCards.astro';
 import { site } from '../data/site';
 
 const faqs = [
@@ -114,9 +115,9 @@ const technicalSpecs = [
     details: 'Uniform non-nano Zinc Oxide / UV filter suspension with controlled cooling curves to block oil syneresis and wax crystallization.'
   },
   {
-    parameter: 'Rapid Prototyping & Credit',
-    benchmark: '7 Business Days Sampling',
-    details: 'Custom flavor, shade & texture samples dispatched in 7 days; 100% of sample fee credited back to bulk production.'
+    parameter: 'Rapid Prototyping & Color Match',
+    benchmark: '7 Business Days · ΔE ≤ 0.5',
+    details: 'Custom flavor, shade (X-Rite D65 spectrophotometer ΔE ≤ 0.5) & texture samples dispatched in 7 days; 100% of sample fee credited back to bulk production.'
   },
   {
     parameter: 'Factory Compliance & Dossiers',
@@ -210,6 +211,8 @@ const formatMatrix = [
           </p>
         </div>
       </div>
+
+      <DualTrackDecisionCards category="Lip Balm" quoteHref="/quote/?product=Lip%20Balm&source=lip-balm-track" />
     </div>
   </section>
 

@@ -680,7 +680,7 @@ const L = i18n[lang];
         }
         emailInput.value = '';
         if (typeof (window as any).gtag === 'function') {
-          (window as any).gtag('event', 'generate_lead', { source: 'livechat_drawer', lead_type: 'livechat_drawer_lead' });
+          (window as any).gtag('event', 'generate_lead', { source: 'livechat_drawer', lead_type: 'livechat_drawer_lead', transport_type: 'beacon' });
         }
         // Meta Pixel: Lead
         if (typeof (window as any).fbq === 'function') {
