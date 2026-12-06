@@ -80,9 +80,9 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Prismatic multi-chrome shine",
     "headline": "Multi-dimensional prismatic pearls in a sheer suspension gel",
     "description": "Custom B2B manufacturing for Holographic Multi-Chrome Lip Topper. Featuring Synthetic fluorphlogopite, Vitamin E with sparkling duochrome. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 100 pieces MOQ (flexible 100-200 pcs).",
-    "heroImage": "/products/lipgloss-collection-01.jpg",
+    "heroImage": "/packaging/crystal-lip-glaze-vials.jpg",
     "galleryImages": [
-      "/products/lipgloss-collection-01.jpg",
+      "/packaging/crystal-lip-glaze-vials.jpg",
       "/factory/cleanroom-01.jpg",
       "/factory/production-line-01.jpg"
     ],
@@ -608,9 +608,9 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Cashmere drape & softness",
     "headline": "Luxury grade sensory emollients creating rich cashmere-smooth glide",
     "description": "Custom B2B manufacturing for Cashmere-Touch Creamy Lip Mud. Featuring Astrocaryum murumuru butter, Peptides with luxury demi-matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 100 pieces MOQ (flexible 100-200 pcs).",
-    "heroImage": "/products/nas-sync-2.jpg",
+    "heroImage": "/products/lip-mud-velvet-01.jpg",
     "galleryImages": [
-      "/products/nas-sync-2.jpg",
+      "/products/lip-mud-velvet-01.jpg",
       "/factory/cleanroom-01.jpg",
       "/factory/production-line-01.jpg"
     ],
@@ -1334,9 +1334,9 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Sustainable refillable luxury",
     "headline": "Removable inner cartridge system reducing secondary packaging waste by 65%",
     "description": "Custom B2B manufacturing for Refillable Eco-Luxury Aluminum Lipstick. Featuring Botanical waxes, Tripeptide-38, Vitamin E with prestige satin or matte finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 100 pieces MOQ (flexible 100-200 pcs).",
-    "heroImage": "/products/nas-sync-img-0293.jpg",
+    "heroImage": "/products/bullet-lipstick-magnetic-01.jpg",
     "galleryImages": [
-      "/products/nas-sync-img-0293.jpg",
+      "/products/bullet-lipstick-magnetic-01.jpg",
       "/factory/cleanroom-01.jpg",
       "/factory/production-line-01.jpg"
     ],
@@ -1862,9 +1862,9 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Antioxidant calming green balm",
     "headline": "Organic ceremonial-grade Japanese green tea butter to calm inflamed lip borders",
     "description": "Custom B2B manufacturing for Uji Matcha Soothing Antioxidant Lip Balm. Featuring Organic matcha powder, Squalane, Murumuru with soft soothing matte barrier. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 100 pieces MOQ (flexible 100-200 pcs).",
-    "heroImage": "/products/nas-sync-20.jpg",
+    "heroImage": "/products/matcha-lip-balm-01.jpg",
     "galleryImages": [
-      "/products/nas-sync-20.jpg",
+      "/products/matcha-lip-balm-01.jpg",
       "/factory/cleanroom-01.jpg",
       "/factory/production-line-01.jpg"
     ],

@@ -77,6 +77,7 @@ export const categories: Category[] = [
       'Wholesale lip mud & airy velvet tint contract manufacturer from 100 pcs MOQ (flexible 100-200 pcs). Transfer-proof matte textures, soft-blur pigments, 7-day samples. Get pricing.',
     intro:
       'Weightless, soft-focus matte colour that blurs the lip line and wears comfortably all day. Lip mud and velvet tints are the format driving social-first beauty brands — we build yours from formula to component.',
+    image: '/products/lip-mud-velvet-01.jpg',
     highlights: [
       'Soft-focus matte and velvet mousse textures',
       'Buildable pigment load, transfer-resistant wear',
@@ -110,6 +111,7 @@ export const categories: Category[] = [
       'Custom waterproof lip liner pencil factory from 100 pcs MOQ (flexible 100-200 pcs). Cedarwood & twist mechanical barrels, smudge-proof formulas, 7-day samples. Inquire today.',
     intro:
       'Precision lip liners that hold the contour and pair with your colour range. Cedarwood or twist-up mechanical barrels, sharpening format to order, shades matched to your lipsticks and tints.',
+    image: '/products/lip-liner-collection-01.jpg',
     highlights: [
       'Cedarwood barrel or twist-up mechanical formats',
       'Ultra-smooth, smudge-resistant pencil cores',
@@ -143,6 +145,7 @@ export const categories: Category[] = [
       'Custom bullet lipstick manufacturing with low 100 pcs MOQ (flexible 100-200 pcs). Velvet matte & satin formulas, luxury magnetic zamac cases, 7-day lab samples. Contact factory.',
     intro:
       'A bullet lipstick signals a serious brand. We cast velvet matte, satin and high-shine finishes in heavyweight cases — stock components from our library or bespoke tooling for an unmistakable silhouette.',
+    image: '/products/bullet-lipstick-magnetic-01.jpg',
     highlights: [
       'Velvet matte, satin, cream and high-shine finishes',
       'Bullet weight and shape to your brief',
@@ -184,6 +187,7 @@ export const categories: Category[] = [
       'Direct peptide & plumping lip oil manufacturing from 100 pcs MOQ (flexible 100-200 pcs). Botanical squalane formulas, cooling ceramic tips, 7-day samples. Get an instant quote.',
     intro:
       'Lip care and colour in one: botanical squalane bases, peptide and ceramide actives, finished with a cushioned, glass-like shine. The format that turns a makeup brand into a routine brand.',
+    image: '/products/peptide-lip-oil-01.jpg',
     highlights: [
       'Squalane, jojoba and meadowfoam oil bases',
       'Peptide, ceramide and vitamin actives for treatment claims',
@@ -225,6 +229,7 @@ export const categories: Category[] = [
       'Private label lip mask & repair butter ODM from 100 pcs MOQ (flexible 100-200 pcs). Rich ceramide barrier balms, 7-day custom lab sampling, FDA/CPNP compliant. Request a quote.',
     intro:
       'Overnight and daily-care lip treatments that extend your brand into the customer’s routine. Rich butter and ceramide formulas in jars or soft-touch tubes, scented and positioned to your brief.',
+    image: '/products/barrier-lip-mask-jar-01.jpg',
     highlights: [
       'Overnight repair masks and daily barrier balms',
       'Shea, cocoa and plant butter rich bases',
@@ -258,7 +263,7 @@ export const categories: Category[] = [
       'Private label lip balm manufacturer from 100 pcs MOQ (flexible 100-200 pcs). Shea & ceramide treatment balms, stick/jar/tin formats, 7-day samples, GMPC/ISO 22716 compliant. Request quote.',
     intro:
       'Daily-care and treatment lip balms that anchor your brand in the customer\'s routine — nourishing shea and butter bases, ceramide and peptide actives, in stick, jar, squeeze tube or eco tin formats chosen from our packaging library or custom tooled for your brand.',
-    image: '/products/nas-sync-20.jpg',
+    image: '/products/anhydrous-lip-balm-01.jpg',
     highlights: [
       'Everyday nourishing balms and SOS chapped-lip treatments',
       'Shea, cocoa, murumuru and plant-butter rich bases',

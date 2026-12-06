@@ -229,42 +229,42 @@ export const products = [
     name: 'Velvet Cloud Lip Mud & Tint',
     body: 'Weightless, soft-focus matte formula delivering buildable, transfer-resistant color that blurs fine lip lines effortlessly.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Pantone Precision Shade Matching',
-    image: '/products/nas-sync-39-1.jpg',
+    image: '/products/lip-mud-velvet-01.jpg',
     categoryHref: '/lip-mud-manufacturer/'
   },
   {
     name: 'Skinified Peptide Lip Oil',
     body: 'Hybrid treatment pairing botanical squalane and tripeptides with lightweight, glass-like optical shine. Features oversized doe-foot or cooling ceramic tips.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Custom Flavor & Active Story',
-    image: '/products/nas-sync-01.jpg',
+    image: '/products/peptide-lip-oil-01.jpg',
     categoryHref: '/lip-oil-manufacturer/'
   },
   {
     name: 'Precision Glide Lip Liner',
     body: 'Ultra-smooth, smudge-proof pencil formulation in cedarwood barrel or twist-up mechanical formats for crisp contouring.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Custom Barrel & Cap Finishes',
-    image: '/products/nas-sync-img-0053.jpg',
+    image: '/products/lip-liner-collection-01.jpg',
     categoryHref: '/lip-liner-manufacturer/'
   },
   {
     name: 'Signature Bullet Lipstick',
     body: 'Silky satin, velvet matte, and high-shine finishes cast in heavyweight magnetic zamac, aluminum, or custom-embossed cases.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Bullet Engraving & Tooling',
-    image: '/products/auto-04-3.jpg',
+    image: '/products/bullet-lipstick-magnetic-01.jpg',
     categoryHref: '/lipstick-manufacturer/'
   },
   {
     name: 'Barrier Repair Lip Mask',
     body: 'Intensive overnight treatment balms with ceramide complexes and rich plant butters for 24-hour hydration and restorative care.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Jar or Soft-Touch Squeeze Tubes',
-    image: '/products/nas-sync-img-0050.jpg',
+    image: '/products/barrier-lip-mask-jar-01.jpg',
     categoryHref: '/lip-mask-manufacturer/'
   },
   {
     name: 'Anhydrous & SPF Lip Balm',
     body: 'Water-free organic shea, murumuru and ceramide lip balms with 65–72°C wax-base thermal stability, tinted and SPF 15–30 anti-sweating options.',
     detail: '100–200 pcs Stock · 500 pcs Custom · Stick, Jar, Squeeze Tube & Eco Tin',
-    image: '/products/nas-sync-20.jpg',
+    image: '/products/anhydrous-lip-balm-01.jpg',
     categoryHref: '/lip-balm-manufacturer/'
   }
 ];

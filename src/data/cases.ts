@@ -32,7 +32,7 @@ export const cases: CaseItem[] = [
     title: 'Slim-Tube Nude Lip Collection',
     category: 'Lip Gloss',
     summary: 'Minimalist slim tubes with silver caps and a matching carton — ideal for DTC and TikTok Shop launches at low MOQ.',
-    image: '/products/nas-sync-2.jpg',
+    image: '/products/nas-sync-img-0295.jpg',
     specs: [
       { label: 'Shades', value: '6' },
       { label: 'MOQ', value: '500 pcs' },
@@ -113,13 +113,13 @@ export const factoryVideos = [
     title: 'Automated Production & Assembly',
     note: 'High-speed precision filling and capping line for lip components.',
     videoUrl: '/factory/factory-production.mp4',
-    poster: '/factory/factory-production-poster.jpg'
+    poster: '/factory/production-line-01.jpg'
   },
   {
     title: 'GMPC Cleanroom Operation',
     note: 'Standardized sterile cleanroom production meeting international cosmetics standards.',
     videoUrl: '/factory/factory-cleanroom.mp4',
-    poster: '/factory/factory-cleanroom-poster.jpg'
+    poster: '/factory/cleanroom-01.jpg'
   },
   {
     title: 'Precision Quality Inspection',
