@@ -79,7 +79,7 @@
 | private label lip mud with blur effect formula | 柔焦贴牌 | 快时尚美妆品牌 | 即时柔焦效果, 快速贴牌 | `[已收录 GSC 2026-11-27]` |
 | organic beeswax lip balm contract manufacturer | 有机蜂蜡润唇膏代工 | 天然个护及礼品品牌 | 100%有机认证蜂蜡基质, 100-200 pcs极低起订, 7天打样抵扣 | `[已收录 GSC 2026-11-29]` |
 | private label lip balm 100 pcs moq | 低起订润唇膏 | 初创美妆与试单品牌 | 现成包材100-200 pcs超低起订, 7天打样费100%抵扣 | `[已发布]` |
-| tinted lip balm manufacturer low moq | 有色润唇膏代工 | 独立彩妆与试单品牌 | Pantone精准调色+高滋润度, 现成管材100-200 pcs低门槛起订 | `[待撰写]` |
+| tinted lip balm manufacturer low moq | 有色润唇膏代工 | 独立彩妆与试单品牌 | Pantone精准调色+高滋润度, 现成管材100-200 pcs低门槛起订 | `[已发布]` |
 | overnight lip mask manufacturer with hyaluronic acid | 玻尿酸夜间唇膜 | 护肤品牌延伸线 | 玻尿酸保湿体系 | `[待撰写]` |
 | spf 30 mineral lip balm manufacturer private label | 物理防晒润唇膏定制 | 户外运动与药妆护肤品牌 | 非纳米氧化锌矿物防晒, 无白痕不油腻, 支持FDA OTC备案 | `[待撰写]` |
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[待撰写]` |
