@@ -11,6 +11,7 @@ const allProducts = [...productsCatalog].reverse(); // newest first
 const totalPages = Math.ceil(allProducts.length / PAGE_SIZE);
 const currentPage = 1;
 const pageProducts = allProducts.slice(0, PAGE_SIZE);
+const countForSlug = (slug: string) => productsCatalog.filter((p) => p.categorySlug === slug).length;
 
 const compare = [
   { format: "Lip Gloss", finish: "High-shine, sheer, jelly, shimmer", pack: "Acrylic tube + doe-foot", best: "DTC, TikTok, viral launches", href: "/lip-gloss-manufacturer/" },
@@ -40,8 +41,8 @@ const catalogItemListSchema = {
 ---
 
 <BaseLayout
-  title="OEM Lip Products | 60+ Formulas, 7 Categories, 100–200 pcs MOQ"
-  description="Browse 60+ private label lip formulas: gloss, lip mud, lip oil, lipstick, liner, mask & lip balm. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day sampling."
+  title={`OEM Lip Products | ${allProducts.length} Formulas, 7 Categories, 100–200 pcs MOQ`}
+  description={`Browse ${allProducts.length} private label lip formulas: gloss, lip mud, lip oil, lipstick, liner, mask & lip balm. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day sampling.`}
 >
   <script type="application/ld+json" set:html={JSON.stringify(catalogItemListSchema)} />
 
@@ -63,7 +64,7 @@ const catalogItemListSchema = {
             href={`/${c.slug}`}
             style="display: inline-block; padding: 8px 16px; background: white; border: 1px solid var(--line); border-radius: 20px; font-size: 13px; font-weight: 600; color: var(--plum); text-decoration: none; transition: all 0.2s;"
           >
-            {c.name}
+            {c.name} ({countForSlug(c.slug)})
           </a>
         ))}
       </div>
