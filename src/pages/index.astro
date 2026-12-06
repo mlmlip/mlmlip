@@ -31,18 +31,18 @@ const featuredCases = cases.slice(0, 3);
   <section style="position: relative; background: var(--plum-dark); overflow: hidden;">
     <img src="/lip-series/lip-atelier-showcase-1.jpg" alt="MLM Lip custom lip cosmetics production" width="1200" height="600" fetchpriority="high" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.48;" />
     <div style="position: absolute; inset: 0; background: linear-gradient(120deg, rgba(47,12,23,0.92) 0%, rgba(74,21,37,0.78) 60%, rgba(110,26,50,0.55) 100%);"></div>
-    <div class="wrap" style="position: relative; padding-top: 104px; padding-bottom: 104px;">
+    <div class="wrap hero-wrap">
       <p class="eyebrow" style="letter-spacing: 0.2em; font-weight: 600; color: var(--gold);">Custom Lip Cosmetics · OEM &amp; ODM Specialist</p>
-      <h1 style="font-size: clamp(38px, 5vw, 60px); line-height: 1.1; max-width: 900px; margin-bottom: 24px; color: #fff;">
+      <h1 style="font-size: clamp(34px, 5vw, 60px); line-height: 1.1; max-width: 900px; margin-bottom: 24px; color: #fff;">
         Engineering Your Next Viral Lip Line.<br />
         <span style="color: var(--gold); font-style: italic;">From 100 Pieces, End-to-End.</span>
       </h1>
       <p class="lead" style="max-width: 720px; font-size: 19px; line-height: 1.6; margin-bottom: 36px; color: #f3dde3;">
         We manufacture benchmark-grade lip cosmetics for indie beauty founders, TikTok Shop creators, and multi-channel retailers across North America and Europe. Bespoke formulation, componentry library, and custom tooling — executed under GMPC &amp; ISO cleanroom standards.
       </p>
-      <div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href="/quote/" style="padding: 16px 36px; font-size: 16px; font-weight: 600;">Build your brief</a>
-        <a class="btn ghost" href="/cases/" style="margin-left: 14px; padding: 16px 32px; font-size: 16px; color: var(--gold-light); border-color: var(--gold);">View factory &amp; cases</a>
+        <a class="btn ghost" href="/cases/" style="padding: 16px 32px; font-size: 16px; color: var(--gold-light); border-color: var(--gold);">View factory &amp; cases</a>
       </div>
       <p class="note" style="margin-top: 24px; font-size: 14px; color: var(--gold-light);">
         ✓ 100 pcs flexible MOQ &nbsp;·&nbsp; ✓ 7-day formulation sampling &nbsp;·&nbsp; ✓ 100% sample fee credited to bulk order
@@ -53,7 +53,7 @@ const featuredCases = cases.slice(0, 3);
 
   <section style="padding: 0;">
     <div class="wrap">
-      <div class="card" style="margin-top: -32px; position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 18px 34px; justify-content: center; padding: 20px 28px; box-shadow: var(--shadow-md);">
+      <div class="card" style="margin-top: 24px; margin-bottom: 16px; position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 18px 34px; justify-content: center; padding: 20px 28px; box-shadow: var(--shadow-md);">
         {['FDA MoCRA Registered', 'EU Microplastic-Free Compliant (Reg 2023/2055)', 'GMPC certified', 'ISO 22716', 'EU CPNP support', '100 pcs MOQ', '7-day sampling'].map((t) => (
           <span style="font-size: 14px; color: var(--plum); font-weight: 600; letter-spacing: 0.02em;">{t}</span>
         ))}
@@ -263,7 +263,7 @@ const featuredCases = cases.slice(0, 3);
         {products.map((p) => (
           <div class="card">
             {p.image ? (
-              <div class="case-media" style="margin-bottom:16px"><img height="600" width="800" src={p.image} alt={p.name} loading="lazy" /></div>
+              <div class="case-media" style="margin-bottom:16px"><img height="600" width="800" src={p.image} alt={p.name} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" /></div>
             ) : (
               <div class="media-slot" style="margin-bottom:16px">Product photography in preparation</div>
             )}
@@ -376,8 +376,10 @@ const featuredCases = cases.slice(0, 3);
           You don't have to guess from a spec sheet. We develop physical samples against your brief in 7 days —
           texture, shade, packaging and logo placement. Approve it, and the sampling fee comes off your production order.
         </p>
-        <a class="btn" href="/samples/">Order samples →</a>
-        <a class="btn ghost" href="/quote/" style="margin-left: 12px;">Build a brief instead</a>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a class="btn" href="/samples/">Order samples →</a>
+          <a class="btn ghost" href="/quote/">Build a brief instead</a>
+        </div>
       </div>
     </div>
   </section>
@@ -577,7 +579,7 @@ const featuredCases = cases.slice(0, 3);
         {featuredCases.map((c) => (
           <div class="card">
             {c.image ? (
-              <div class="case-media"><img height="600" width="800" src={c.image} alt={c.title} loading="lazy" /></div>
+              <div class="case-media"><img height="600" width="800" src={c.image} alt={c.title} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" /></div>
             ) : (
               <div class="media-slot" style="margin-bottom:16px">Case media — assets coming</div>
             )}
@@ -615,10 +617,10 @@ const featuredCases = cases.slice(0, 3);
         Physical samples developed against your brief, ready in 7 days — and the full sampling fee is credited back
         when you place your 100 pcs production order. Sampling effectively costs nothing.
       </p>
-      <p style="margin-top: 28px;">
+      <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href="/samples/">Order samples</a>
-        <a class="btn ghost" href="/process/" style="margin-left: 12px;">See how we work</a>
-      </p>
+        <a class="btn ghost" href="/process/">See how we work</a>
+      </div>
     </div>
   </section>
 
@@ -649,3 +651,18 @@ const featuredCases = cases.slice(0, 3);
   </section>
 
 </BaseLayout>
+
+<style>
+  .hero-wrap {
+    position: relative;
+    padding-top: 104px;
+    padding-bottom: 104px;
+  }
+
+  @media (max-width: 640px) {
+    .hero-wrap {
+      padding-top: 44px;
+      padding-bottom: 44px;
+    }
+  }
+</style>

@@ -176,9 +176,9 @@ const L = i18n[lang];
 <style>
   .mlm-livechat-widget {
     position: fixed;
-    /* Positioned above WhatsApp float button without obscuring primary inquiry entry */
-    bottom: 84px;
-    right: 20px;
+    /* Positioned side-by-side to the left of WhatsApp float button without vertical pile-up */
+    bottom: 16px;
+    right: 166px;
     z-index: 9999;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
@@ -187,12 +187,13 @@ const L = i18n[lang];
   .chat-launcher-btn {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
+    height: 46px;
     background: linear-gradient(135deg, #2f0c17 0%, #4a1525 60%, #6e1a32 100%);
     color: #ffffff;
     border: 1px solid rgba(176, 141, 75, 0.4);
     border-radius: 40px;
-    padding: 8px 18px 8px 10px;
+    padding: 0 16px 0 8px;
     cursor: pointer;
     box-shadow: 0 8px 24px rgba(74, 21, 37, 0.35);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -204,19 +205,20 @@ const L = i18n[lang];
   }
 
   .launcher-avatar {
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     background: #6e1a32;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
-    border: 2px solid var(--gold, #b08d4b);
+    border: 1.5px solid var(--gold, #b08d4b);
+    flex-shrink: 0;
   }
 
   .avatar-icon {
-    font-size: 20px;
+    font-size: 16px;
     line-height: 1;
   }
 
@@ -239,16 +241,20 @@ const L = i18n[lang];
   }
 
   .label-primary {
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
+    line-height: 1.15;
     color: #ffffff;
     letter-spacing: -0.01em;
+    white-space: nowrap;
   }
 
   .label-sub {
-    font-size: 11px;
+    font-size: 10.5px;
+    line-height: 1.15;
     color: #f3dde3;
     opacity: 0.9;
+    white-space: nowrap;
   }
 
   .launcher-close-icon {
@@ -256,7 +262,12 @@ const L = i18n[lang];
     font-size: 22px;
     line-height: 1;
     color: #ffffff;
-    margin-left: 4px;
+  }
+
+  .chat-launcher-btn.is-open {
+    min-width: 46px;
+    padding: 0 14px;
+    justify-content: center;
   }
 
   .chat-launcher-btn.is-open .launcher-text,
@@ -265,21 +276,22 @@ const L = i18n[lang];
   }
 
   .chat-launcher-btn.is-open .launcher-close-icon {
-    display: block;
-    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   /* Drawer Panel */
   .chat-drawer-panel {
     display: none;
     position: fixed;
-    /* When open, positioned above launcher button without obscuring WhatsApp */
-    bottom: 148px;
-    right: 20px;
+    /* Opens neatly above the bottom-right launcher & WhatsApp bar */
+    bottom: 72px;
+    right: 16px;
     width: 380px;
     max-width: calc(100vw - 32px);
-    height: 560px;
-    max-height: calc(100vh - 120px);
+    height: 540px;
+    max-height: calc(100vh - 96px);
     background: #ffffff;
     border-radius: 18px;
     border: 1px solid var(--line, #e8d7dc);
@@ -505,30 +517,31 @@ const L = i18n[lang];
 
   @media (max-width: 640px) {
     .mlm-livechat-widget {
-      bottom: 70px;
-      right: 16px;
+      bottom: 14px;
+      right: 68px;
     }
     .chat-launcher-btn {
       padding: 0;
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       justify-content: center;
       gap: 0;
       box-shadow: 0 6px 20px rgba(74, 21, 37, 0.4);
     }
     .launcher-avatar {
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
       border: 1.5px solid var(--gold, #b08d4b);
     }
     .avatar-icon {
-      font-size: 22px;
+      font-size: 20px;
     }
     .launcher-text {
       display: none;
     }
     .chat-launcher-btn.is-open {
+      min-width: 44px;
       padding: 0;
     }
     .chat-launcher-btn.is-open .launcher-close-icon {
@@ -537,20 +550,19 @@ const L = i18n[lang];
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
     }
     .chat-drawer-panel {
-      bottom: 0;
-      right: 0;
-      left: 0;
-      width: 100%;
-      max-width: 100vw;
-      height: 82vh;
-      max-height: 82vh;
-      border-radius: 20px 20px 0 0;
-      box-shadow: 0 -10px 40px rgba(47, 12, 23, 0.35);
-      border-bottom: none;
+      bottom: 72px;
+      right: 12px;
+      left: 12px;
+      width: auto;
+      max-width: none;
+      height: min(520px, calc(100dvh - 88px));
+      max-height: calc(100dvh - 88px);
+      border-radius: 18px;
+      box-shadow: 0 12px 40px rgba(47, 12, 23, 0.3);
       z-index: 10000;
     }
   }

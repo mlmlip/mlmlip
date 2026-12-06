@@ -168,7 +168,7 @@ const casesJsonLd = {
                 <div class="video-embed"><video src={v.videoUrl} poster={v.poster} autoplay loop muted playsinline preload="metadata" controls></video></div>
               )
             ) : v.image ? (
-              <div class="case-media"><img height="600" width="800" src={v.image} alt={v.title} loading="lazy" /></div>
+              <div class="case-media"><img height="600" width="800" src={v.image} alt={v.title} style="aspect-ratio: 16 / 9; height: auto;" loading="lazy" /></div>
             ) : (
               <div class="media-slot">{v.note}</div>
             )}
