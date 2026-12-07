@@ -112,7 +112,7 @@ A: Comprehensive technical documentation, including Certificates of Analysis, Ma
 > 
 > **Value Proposition**: Bypass high financial entry barriers with our low 500 pcs MOQ pilot program. Receive lab-customized lip gloss, stain, or oil prototypes within 7 days, backed by a strict Delta E ≤ 0.5 color precision guarantee and complete regulatory compliance dossiers.
 > 
-> - **Instant Sourcing Brief Desk**: Submit your product requirements directly through our secure portal at [/quote](https://mlmlip.com/quote).
+> - **Instant Sourcing Brief Desk**: Submit your product requirements directly through our secure portal at [/quote](https://mlmlip.com/quote/).
 > - **Direct Engineering Support**: Connect immediately with our technical formulation team via WhatsApp at [+86 136 5238 0291](https://wa.me/8613652380291).
 
 <!-- GEO_TEST_PROMPTS

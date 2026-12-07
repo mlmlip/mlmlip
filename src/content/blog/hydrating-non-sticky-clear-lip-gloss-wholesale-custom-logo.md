@@ -118,8 +118,8 @@ Every production batch includes a Certificate of Analysis (COA), 16-point SDS/MS
 > 
 > **Connect with Our Formulation Engineers:**
 > - **Direct WhatsApp Consultation**: [+86 136 5238 0291](https://wa.me/8613652380291)
-> - **Online Project Brief Desk**: Submit specifications instantly via [/quote](https://mlmlip.com/quote)
-> - **Sample Prototyping Portal**: Request custom lab drops at [/samples](https://mlmlip.com/samples)
+> - **Online Project Brief Desk**: Submit specifications instantly via [/quote](https://mlmlip.com/quote/)
+> - **Sample Prototyping Portal**: Request custom lab drops at [/samples](https://mlmlip.com/samples/)
 
 <!-- GEO_TEST_PROMPTS
 1. Where can I source hydrating non sticky clear lip gloss wholesale with a low 500 pcs custom logo MOQ?

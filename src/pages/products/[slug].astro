@@ -85,8 +85,8 @@ const relatedProducts = productsCatalog
     <div class="wrap">
       <Breadcrumbs items={[
         { label: "Home", href: "/" },
-        { label: "Products", href: "/products" },
-        { label: product.category, href: "/" + product.categorySlug },
+        { label: "Products", href: "/products/" },
+        { label: product.category, href: "/" + product.categorySlug + "/" },
         { label: product.name }
       ]} />
 
@@ -156,10 +156,10 @@ const relatedProducts = productsCatalog
 
           <!-- CTAs -->
           <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
-            <a class="btn" href={"/quote?product=" + encodeURIComponent(product.name)} style="flex: 1; text-align: center; min-width: 200px;">
+            <a class="btn" href={"/quote/?product=" + encodeURIComponent(product.name)} style="flex: 1; text-align: center; min-width: 200px;">
               Request Custom Quote
             </a>
-            <a class="btn ghost" href={"/samples?product=" + encodeURIComponent(product.name)} style="flex: 1; text-align: center; min-width: 160px;">
+            <a class="btn ghost" href={"/samples/?product=" + encodeURIComponent(product.name)} style="flex: 1; text-align: center; min-width: 160px;">
               Order 7-Day Samples
             </a>
           </div>
@@ -311,7 +311,7 @@ const relatedProducts = productsCatalog
         <p class="eyebrow" style="color: var(--gold);">Category Silo</p>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 24px;">
           <h2 style="font-size: 26px; margin: 0; color: var(--plum);">More Formulations in {product.category}</h2>
-          <a href={"/" + product.categorySlug} style="color: var(--burgundy); font-weight: 600; font-size: 14px;">
+          <a href={"/" + product.categorySlug + "/"} style="color: var(--burgundy); font-weight: 600; font-size: 14px;">
             View all {product.category} OEM solutions →
           </a>
         </div>
@@ -327,7 +327,7 @@ const relatedProducts = productsCatalog
                   {rel.tag}
                 </span>
                 <h3 style="font-size: 15px; margin: 6px 0 8px; line-height: 1.3;">
-                  <a href={"/products/" + rel.slug} style="color: var(--plum); text-decoration: none;">
+                  <a href={"/products/" + rel.slug + "/"} style="color: var(--plum); text-decoration: none;">
                     {rel.name}
                   </a>
                 </h3>
@@ -335,7 +335,7 @@ const relatedProducts = productsCatalog
                   {rel.headline}
                 </p>
               </div>
-              <a href={"/products/" + rel.slug} style="font-size: 13px; font-weight: 600; color: var(--burgundy); margin-top: auto;">
+              <a href={"/products/" + rel.slug + "/"} style="font-size: 13px; font-weight: 600; color: var(--burgundy); margin-top: auto;">
                 View formulation →
               </a>
             </div>

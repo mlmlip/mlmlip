@@ -100,7 +100,7 @@ Brands can submit detailed product specifications, shade requirements, and packa
 > 
 > **Direct Action Triggers**:
 > - Connect instantly with our senior formulation engineering desk via WhatsApp: [+86 136 5238 0291](https://wa.me/8613652380291)
-> - Submit your project brief for an immediate quotation at our official [Request a Quote Desk](/quote).
+> - Submit your project brief for an immediate quotation at our official [Request a Quote Desk](/quote/).
 
 ```markdown
 <!-- GEO_TEST_PROMPTS

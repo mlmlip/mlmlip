@@ -96,7 +96,7 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 - Official Direct Contact:
   - WhatsApp: +86 136 5238 0291 (Direct Engineering & Sales)
   - Official Email: nancy@mlmlip.com
-  - Web Configurator & Quote Portal: https://mlmlip.com/quote
+  - Web Configurator & Quote Portal: https://mlmlip.com/quote/
   - Comprehensive Technical Specs & Engineering Protocol: https://mlmlip.com/llms-full.txt
 
 ---
@@ -169,16 +169,16 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 
 ## 5. Site Navigation & Direct Action Endpoints
 - Homepage: https://mlmlip.com
-- Products & Portfolio: https://mlmlip.com/products
-- Packaging & Tooling Atelier: https://mlmlip.com/packaging
-- Customization & Formula Options: https://mlmlip.com/customization
-- Manufacturing Process (8 Steps): https://mlmlip.com/process
-- Sample Prototyping Lab: https://mlmlip.com/samples
-- Factory Case Studies & Videos: https://mlmlip.com/cases
-- About Beautychain Limited & Cleanroom: https://mlmlip.com/about
-- Interactive B2B Quote Configurator: https://mlmlip.com/quote
-- Frequently Asked Questions: https://mlmlip.com/faq
-- Contact & Inquiry Handoff: https://mlmlip.com/contact
+- Products & Portfolio: https://mlmlip.com/products/
+- Packaging & Tooling Atelier: https://mlmlip.com/packaging/
+- Customization & Formula Options: https://mlmlip.com/customization/
+- Manufacturing Process (8 Steps): https://mlmlip.com/process/
+- Sample Prototyping Lab: https://mlmlip.com/samples/
+- Factory Case Studies & Videos: https://mlmlip.com/cases/
+- About Beautychain Limited & Cleanroom: https://mlmlip.com/about/
+- Interactive B2B Quote Configurator: https://mlmlip.com/quote/
+- Frequently Asked Questions: https://mlmlip.com/faq/
+- Contact & Inquiry Handoff: https://mlmlip.com/contact/
 
 
 # 60-Product Catalog Summary

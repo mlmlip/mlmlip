@@ -27,7 +27,7 @@ Lip gloss remains an undisputed commercial staple in commercial makeup, exemplif
 * **Sensory Profile:** High shine, glass-like reflection, smooth slip, cushiony barrier with zero tackiness.
 * **Target Demographic:** Broad appeal spanning Gen Z, Millennials, and mature makeup users seeking visual volume and effortless hydration.
 * **Packaging Formats:** Transparent PETG or thick-wall acrylic tubes, standard doe-foot applicators, oversized paddle wands, or squeeze tubes with angled silicone tips.
-* **B2B Strategic Value:** High purchase frequency, low customer friction, and rapid repeat purchase rates. Ideal as a brand-defining hero SKU or entry-level gateway item. Explore our full range of customizable formulas in our [custom lip products collection](/products).
+* **B2B Strategic Value:** High purchase frequency, low customer friction, and rapid repeat purchase rates. Ideal as a brand-defining hero SKU or entry-level gateway item. Explore our full range of customizable formulas in our [custom lip products collection](/products/).
 
 ### 2. Lip Mud & Velvet Lip Tint: The Soft-Focus Trendsetter
 
@@ -45,7 +45,7 @@ The clean-beauty movement and the rise of the "no-makeup makeup" aesthetic have 
 * **Sensory Profile:** Silky, non-greasy glide; juicy wet-look sheen; immediate moisture barrier reinforcement.
 * **Target Demographic:** Clean-beauty loyalists, minimalist cosmetic users, and ingredient-conscious consumers seeking everyday nourishing color.
 * **Packaging Formats:** Premium thick-bottomed glass or heavy-weight acrylic vials equipped with extra-large plush jumbo doe-foot wands or cooling metal rollerballs.
-* **B2B Strategic Value:** Positions your brand at the lucrative intersection of color cosmetics and clinical skincare. Lip oils command higher retail price points while maintaining lean production costs, unlocking premium profit margins. Review formulation possibilities via our [customization options](/customization).
+* **B2B Strategic Value:** Positions your brand at the lucrative intersection of color cosmetics and clinical skincare. Lip oils command higher retail price points while maintaining lean production costs, unlocking premium profit margins. Review formulation possibilities via our [customization options](/customization/).
 
 ### 4. Bullet Lipstick: The Timeless Prestige Anchor
 
@@ -103,7 +103,7 @@ When planning a commercial inventory purchase, beauty founders must balance unit
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -155,7 +155,7 @@ Choosing your opening SKU depends entirely on your capital resources, primary di
 * **Recommended Strategy:** Launch a coordinated **Lip Duo (Lipstick or Lip Mud + Matching Lip Liner)**.
 * **Rationale:** Salons and professional makeup artists rely on complete routines. Offering a paired contour pencil and lip color creates immediate perceived value, solves the customer's styling dilemma, and increases your basket size at checkout.
 
-Before committing capital to full-scale production, we always recommend ordering physical lab batches. You can test formulation textures, stability, shade matching, and applicator ergonomics by ordering dedicated [sample kits and custom prototypes](/samples).
+Before committing capital to full-scale production, we always recommend ordering physical lab batches. You can test formulation textures, stability, shade matching, and applicator ergonomics by ordering dedicated [sample kits and custom prototypes](/samples/).
 
 ---
 
@@ -173,7 +173,7 @@ At **Beautychain Limited (mlmlip.com)**, we eliminate the traditional barriers t
 Are you ready to develop your hero lip line with a trusted, certified manufacturing partner? Contact our formulation specialists and production engineers directly for instant project evaluations, shade development briefs, and competitive factory quotations:
 
 * **WhatsApp:** [+86 136 5238 0291](https://wa.me/8613652380291)
-* **Email:** [Submit Custom Formulation Brief](/quote)
+* **Email:** [Submit Custom Formulation Brief](/quote/)
 * **Official Website:** [mlmlip.com](https://mlmlip.com)
 
 ---
@@ -213,7 +213,7 @@ Are you ready to develop your hero lip line with a trusted, certified manufactur
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

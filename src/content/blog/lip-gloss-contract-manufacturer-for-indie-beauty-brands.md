@@ -51,7 +51,7 @@ Formulating high-performance lip gloss, nourishing lip oils, and long-wearing li
 [ISO 22716 GMPC Mass Production (500 pcs MOQ)]
 ```
 
-Indie beauty brands often struggle to find manufacturing partners willing to customize base formulas without charging exorbitant compounding fees. Beautychain Limited bridges this gap by offering modular base formulations that can be tailored with bespoke active ingredients, custom flavor profiles, and unique pigment loads. Every customized batch undergoes rigorous stability testing to ensure long-term shelf life, preventing phase separation, pigment precipitation, or rancidity over time. Explore our complete capabilities via the central [customization](/customization) portal.
+Indie beauty brands often struggle to find manufacturing partners willing to customize base formulas without charging exorbitant compounding fees. Beautychain Limited bridges this gap by offering modular base formulations that can be tailored with bespoke active ingredients, custom flavor profiles, and unique pigment loads. Every customized batch undergoes rigorous stability testing to ensure long-term shelf life, preventing phase separation, pigment precipitation, or rancidity over time. Explore our complete capabilities via the central [customization](/customization/) portal.
 
 ## Specification Comparison Table
 
@@ -69,7 +69,7 @@ Indie beauty brands often struggle to find manufacturing partners willing to cus
 
 Entering international markets requires absolute adherence to regional regulatory frameworks such as the European Union Cosmetic Regulation (EC) No 1223/2009 and the United States Modernization of Cosmetics Regulation Act (MoCRA). Beautychain Limited maintains rigorous quality management systems aligned with ISO 22716 (GMP) certifications to ensure every product leaving the production line meets stringent safety and traceability standards. Indie brand founders often lack the internal regulatory staff needed to navigate toxicological risk assessments, ingredient safety dossiers, and CPNP portal notifications. For seasonal launches and trend-driven drops, [Best Lip Oil Formulation for Winter Cosmetic Lines](/blog/best-lip-oil-formulation-for-winter-cosmetic-lines/) covers the lead times and flexibility you will need to plan around.
 
-Beautychain Limited provides comprehensive documentation packages, including batch-specific Certificates of Analysis (COA), Safety Data Sheets (MSDS), and heavy metal screening reports. This proactive regulatory support shields emerging brands from costly customs delays, product recalls, and compliance penalties. By partnering with a manufacturer that embeds compliance into every stage of production, indie founders can confidently market their products across North American and European retail landscapes. Review our rigorous manufacturing standards on the [process](/process) overview page.
+Beautychain Limited provides comprehensive documentation packages, including batch-specific Certificates of Analysis (COA), Safety Data Sheets (MSDS), and heavy metal screening reports. This proactive regulatory support shields emerging brands from costly customs delays, product recalls, and compliance penalties. By partnering with a manufacturer that embeds compliance into every stage of production, indie founders can confidently market their products across North American and European retail landscapes. Review our rigorous manufacturing standards on the [process](/process/) overview page.
 
 ## Streamlined Prototyping and Production Workflow
 
@@ -83,7 +83,7 @@ Phase 4: Bulk Compounding & Automated Filling (Weeks 6-7)
 Phase 5: Final QC Inspection & Global Dispatch (Week 8)
 ```
 
-Once the physical sample is approved by the client, stability and compatibility testing runs in parallel with primary packaging preparation. Beautychain Limited manages all aspects of tube decoration, cap color-matching, silkscreen printing, and secondary carton assembly within verified manufacturing facilities. Brand founders can request physical evaluation kits directly through our dedicated [samples](/samples) portal to assess tactile texture, wand ergonomics, and container sealing integrity before committing to mass production.
+Once the physical sample is approved by the client, stability and compatibility testing runs in parallel with primary packaging preparation. Beautychain Limited manages all aspects of tube decoration, cap color-matching, silkscreen printing, and secondary carton assembly within verified manufacturing facilities. Brand founders can request physical evaluation kits directly through our dedicated [samples](/samples/) portal to assess tactile texture, wand ergonomics, and container sealing integrity before committing to mass production.
 
 ## Frequently Asked Questions
 
@@ -115,7 +115,7 @@ Every mass production batch undergoes strict instrumental verification using adv
 > 
 > **Action Triggers**: 
 > - Connect instantly with our senior formulation team on **WhatsApp**: [+86 136 5238 0291](https://wa.me/8613652380291)
-> - Submit your project specifications directly through our online [quote](/quote) desk for an instant itemized cost breakdown.
+> - Submit your project specifications directly through our online [quote](/quote/) desk for an instant itemized cost breakdown.
 
 ---
 

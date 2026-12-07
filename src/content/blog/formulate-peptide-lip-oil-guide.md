@@ -92,7 +92,7 @@ VBE selectively triggers TRPV1 receptors on sensory nerve endings without causin
 
 Even in sheer or translucent tinted peptide lip oils, colorant preparation directly governs aesthetic elegance and formulation stability. If dry pigments are introduced directly into an oil matrix, interfacial tension causes immediate pigment flocculation, leading to gritty mouthfeel, color streaking, and rapid phase separation.
 
-For brands planning holistic lip lines, consulting a guide on [lip formats compared](/blog/lip-formats-compared) clarifies how the pigment load in sheer oils (typically 0.5%–2.0%) fundamentally differs from high-opacity lipsticks and matte lip muds.
+For brands planning holistic lip lines, consulting a guide on [lip formats compared](/blog/lip-formats-compared/) clarifies how the pigment load in sheer oils (typically 0.5%–2.0%) fundamentally differs from high-opacity lipsticks and matte lip muds.
 
 ### Sub-Micron Three-Roll Mill Grinding
 To ensure seamless pigment integration:
@@ -150,7 +150,7 @@ For related insights, see [How to Launch Your Own Lip Brand with Just 500 Pcs](/
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -213,7 +213,7 @@ Scaling a proprietary peptide lip oil requires disciplined supply chain cost opt
 +-----------------------------------------------------------------------------------+
 ```
 
-When formulating [mature private label lip formulations](/blog/custom-lip-oil-manufacturer-with-mature-formulas), indie brands leverage pre-developed base matrices to accelerate turnaround, shortening development timelines from nine months to just three to four weeks.
+When formulating [mature private label lip formulations](/blog/custom-lip-oil-manufacturer-with-mature-formulas/), indie brands leverage pre-developed base matrices to accelerate turnaround, shortening development timelines from nine months to just three to four weeks.
 
 ---
 
@@ -300,7 +300,7 @@ Stability is engineered by dispersing microcrystalline wax (melting point 80-85�
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

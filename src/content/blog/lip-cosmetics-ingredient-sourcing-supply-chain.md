@@ -146,7 +146,7 @@ By relying on validated master ingredient blends from Tier-1 suppliers, Beautych
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -273,7 +273,7 @@ Your cosmetics brand deserves an OEM/ODM manufacturing partner that views ingred
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

@@ -495,9 +495,9 @@ const schemaData = {
             <!-- Legal links footer navigation -->
             <p style="color:#e9c9d3; margin:0; line-height:1.9; font-size:12px;">
               {(() => { const legalLinks = [
-                { label: currentLang === 'fr' ? 'Confidentialité' : currentLang === 'es' ? 'Privacidad' : 'Privacy', href: '/privacy' },
-                { label: currentLang === 'fr' ? 'Conditions' : currentLang === 'es' ? 'Términos' : 'Terms', href: '/terms' },
-                { label: currentLang === 'fr' ? 'Cookies' : currentLang === 'es' ? 'Cookies' : 'Cookies', href: '/cookie-policy' }
+                { label: currentLang === 'fr' ? 'Confidentialité' : currentLang === 'es' ? 'Privacidad' : 'Privacy', href: '/privacy/' },
+                { label: currentLang === 'fr' ? 'Conditions' : currentLang === 'es' ? 'Términos' : 'Terms', href: '/terms/' },
+                { label: currentLang === 'fr' ? 'Cookies' : currentLang === 'es' ? 'Cookies' : 'Cookies', href: '/cookie-policy/' }
               ]; return legalLinks.map((l) => (
                 <><a href={l.href} style="text-decoration:underline;">{l.label}</a> · </>
               )); })()}

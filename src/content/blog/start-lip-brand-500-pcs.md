@@ -44,7 +44,7 @@ Launching with one exceptional, carefully refined hero product format allows you
 3. **Option C: The Core Lip Duo (e.g., 500 pcs Lip Mud + 500 pcs Matching Lip Liner):**
    Pairing a color product—such as our [Airy Velvet Matte Lip Mud (LM-01)](/products/lm-01-airy-velvet-matte-lip-mud/)—with a complementary lip pencil unlocks immediate bundling potential, increasing your average order value (AOV) from the day of your launch.
 
-Take time to review the commercial nuances of each product category in our comprehensive [customization guide](/customization).
+Take time to review the commercial nuances of each product category in our comprehensive [customization guide](/customization/).
 
 ---
 
@@ -59,7 +59,7 @@ When vetting cosmetic contract manufacturers, prioritize these non-negotiable cr
 * **International Quality & Safety Certifications:** Never compromise on manufacturing standards. Verify that the factory operates under strict **GMPC (ISO 22716)** and **ISO 9001** certifications, with documented cleanrooms and rigorous batch-testing protocols.
 * **Regulatory Dossier Support:** If you plan to distribute in the United States or the European Union, your manufacturer must furnish complete Safety Data Sheets (SDS), Certificates of Analysis (COA), ingredient breakdowns (INCI lists), and stability testing data.
 
-Discover how our end-to-end manufacturing and quality control workflow operates by reviewing our detailed [manufacturing process](/process).
+Discover how our end-to-end manufacturing and quality control workflow operates by reviewing our detailed [manufacturing process](/process/).
 
 ---
 
@@ -76,7 +76,7 @@ At Beautychain Limited, we provide an accelerated 7-day sampling service to keep
 4. **Founder Evaluation & Real-Wear Testing:** Once you receive your samples, conduct rigorous real-world wear testing. Evaluate the sensory glide, scent longevity, pigment payoff on varied skin tones, and cap-closure seal integrity.
 5. **Refundable Sampling Credit:** Unlike agencies that charge exorbitant non-refundable development fees, our custom sampling costs are fully credited back to your balance invoice upon placing your formal 500 pcs bulk purchase order.
 
-Secure your custom lab formulations today through our direct [cosmetic sample portal](/samples).
+Secure your custom lab formulations today through our direct [cosmetic sample portal](/samples/).
 
 ---
 
@@ -94,7 +94,7 @@ For related insights, see [Lip Gloss vs. Lip Mud vs. Lip Oil: Which Format Shoul
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -145,7 +145,7 @@ With an inventory of 500 to 1,500 units, your objective is fast sell-through, hi
 3. **Direct-to-Consumer (DTC) VIP Pre-Orders:** Build an email and SMS waitlist prior to inventory arrival. Offer early subscribers exclusive access or a complementary branded accessory (like a vegan leather makeup pouch or custom compact mirror) to generate immediate first-day sell-outs.
 4. **Local Boutiques and Salon Placements:** Pitch local luxury hair salons, medspas, and independent retail boutiques. A countertop display box with 24 units of your hero lip product generates immediate retail cash flow and local brand recognition.
 
-Ready to model your launch margins and timeline? Request an immediate [custom manufacturing quote](/quote).
+Ready to model your launch margins and timeline? Request an immediate [custom manufacturing quote](/quote/).
 
 ---
 
@@ -163,7 +163,7 @@ Launching an independent lip line does not require corporate venture capital or 
 Take the first step toward launching your custom private label lip cosmetics line. Contact our dedicated project managers today for formulation catalogs, sample orders, and tailored B2B quotations:
 
 * **WhatsApp:** [+86 136 5238 0291](https://wa.me/8613652380291)
-* **Email:** [Submit Custom Formulation Brief](/quote)
+* **Email:** [Submit Custom Formulation Brief](/quote/)
 * **Official Website:** [mlmlip.com](https://mlmlip.com)
 
 ---
@@ -203,7 +203,7 @@ Take the first step toward launching your custom private label lip cosmetics lin
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

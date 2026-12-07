@@ -21,7 +21,7 @@ Whether you are launching a velvety matte mechanical pencil or a classic sharpen
 * **Regulatory Compliance:** All formulations comply with strict international standards, including EU Regulation EC 1223/2009 and US FDA MoCRA requirements.
 * **Quality Assurance:** Manufactured in ISO 22716 and GMP-certified cleanroom facilities with rigorous microbiological and heavy metal testing.
 * **Formulation Expertise:** Vegan, cruelty-free, and waterproof formulas utilizing clean waxes, plant oils, and high-purity iron oxides.
-* **Direct B2B Communication:** Reach out instantly via WhatsApp at **+86 136 5238 0291** or submit your project brief at [/quote](/quote).* to initiate your project.
+* **Direct B2B Communication:** Reach out instantly via WhatsApp at **+86 136 5238 0291** or submit your project brief at [/quote](/quote/).* to initiate your project.
 
 ---
 
@@ -31,7 +31,7 @@ For indie beauty brands and Amazon sellers, lip liners represent an incredible p
 
 When you source from a specialized custom lip liner vendor, you unlock several financial advantages:
 1. **Low Unit Cost, High Perceived Value:** High-performance formulas—such as our [Waterproof Gel Twist Mechanical Lip Liner (LL-01)](/products/ll-01-waterproof-gel-twist-lip-liner/)—cost very little to produce per unit while commanding premium retail pricing.
-2. **Cross-Selling Synergy:** Pairing your custom lip liners with our core [products](/products) line, such as matte liquid lip creams or nourishing glosses, dramatically increases Average Order Value (AOV).
+2. **Cross-Selling Synergy:** Pairing your custom lip liners with our core [products](/products/) line, such as matte liquid lip creams or nourishing glosses, dramatically increases Average Order Value (AOV).
 3. **Inventory Efficiency:** Lip pencils have a low physical footprint and extended shelf life, reducing warehousing overhead compared to bulk liquid items.
 
 ---
@@ -65,7 +65,7 @@ If you are working with tight timelines, leveraging an established catalog of ca
 * **Branding Integration:** Custom hot-stamping, silk-screen printing, and laser engraving for your brand logo and shade names.
 
 ### 2. Full Tooling & Mold Opening Support (Custom Tooling Supported)
-For brands aiming for absolute market differentiation, we provide complete custom tooling services. If you envision a uniquely shaped barrel, proprietary cap mechanism, or custom ergonomic grip, our in-house industrial design and engineering teams can build it from scratch. Through our advanced [customization](/customization) capabilities, we turn CAD drawings into physical injection molds, giving your brand exclusive proprietary packaging rights.
+For brands aiming for absolute market differentiation, we provide complete custom tooling services. If you envision a uniquely shaped barrel, proprietary cap mechanism, or custom ergonomic grip, our in-house industrial design and engineering teams can build it from scratch. Through our advanced [customization](/customization/) capabilities, we turn CAD drawings into physical injection molds, giving your brand exclusive proprietary packaging rights.
 
 ---
 
@@ -83,7 +83,7 @@ For related insights, see [Custom Lip Oil Manufacturer with Mature Formulas | Be
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -107,12 +107,12 @@ For related insights, see [Start a Lip Oil Business with Private Label: Ultimate
 Transparency and speed define modern supply chain management. We have streamlined our workflow to take you from concept to delivery in record time.
 
 1. **Inquiry & Consultation:** Connect with our team to share your concept, target shade range, and packaging preferences.
-2. **Rapid Sampling:** We formulate and produce physical samples within **7 days**. *Note: Sample costs are fully refundable upon placing your bulk order.* Explore our [samples](/samples) page to request your kit today.
+2. **Rapid Sampling:** We formulate and produce physical samples within **7 days**. *Note: Sample costs are fully refundable upon placing your bulk order.* Explore our [samples](/samples/) page to request your kit today.
 3. **Formula & Package Approval:** Review the physical samples, test wear time, and sign off on private packaging artwork.
 4. **Bulk Production:** Once approved, manufacturing begins in our GMP-compliant cleanrooms under strict quality control.
 5. **Global Delivery:** We manage secure logistics to ensure your products arrive safely at your fulfillment center.
 
-Read more about our complete [process](/process) workflow to understand our meticulous quality checkpoints.
+Read more about our complete [process](/process/) workflow to understand our meticulous quality checkpoints.
 
 ---
 
@@ -132,11 +132,11 @@ Read more about our complete [process](/process) workflow to understand our meti
 
 Partnering with the right custom lip liner vendor with private packaging is the catalyst your brand needs to capture market share. Whether you need reliable low-MOQ production from our extensive catalog or want to build a completely bespoke pencil using our advanced mold-opening capabilities, mlmlip is equipped to bring your vision to life with precision, compliance, and speed.
 
-Ready to elevate your product lineup? Request a tailored [quote](/quote) to get started on your custom formulation. 
+Ready to elevate your product lineup? Request a tailored [quote](/quote/) to get started on your custom formulation. 
 
 Contact our B2B account managers directly today:
 * **WhatsApp:** [+86 136 5238 0291](https://wa.me/8613652380291)
-* **Email:** [Submit Custom Formulation Brief](/quote)
+* **Email:** [Submit Custom Formulation Brief](/quote/)
 
 ---
 
@@ -175,7 +175,7 @@ Contact our B2B account managers directly today:
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

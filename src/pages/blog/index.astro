@@ -31,7 +31,7 @@ const fmt = (d: Date) =>
     <div class="wrap">
       <div class="grid two">
         {posts.map((post) => (
-          <a class="card" href={`/blog/${post.id}`} style="display:block; color:inherit">
+          <a class="card" href={`/blog/${post.id}/`} style="display:block; color:inherit">
             <p class="post-meta" style="margin:0 0 6px">{fmt(post.data.pubDate)}</p>
             <h2 style="font-size:21px; margin-bottom:8px">{post.data.title}</h2>
             <p>{post.data.description}</p>

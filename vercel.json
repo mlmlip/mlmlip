@@ -21,6 +21,11 @@
       "destination": "https://mlmlip.com/:path*",
       "statusCode": 308,
       "has": [{ "type": "host", "value": "www.mlmlip.com" }]
+    },
+    {
+      "source": "/:path((?!api(?:/|$)|_astro/|_vercel/|_image(?:/|$)|_server-islands/|.*\\.[a-zA-Z0-9]{1,8}$).*[^/])",
+      "destination": "/:path/",
+      "statusCode": 308
     }
   ],
   "headers": [

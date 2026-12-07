@@ -30,7 +30,7 @@ Over the past three years, lip care in Europe has transcended standard seasonal 
 
 Furthermore, changing environmental factors across Northern and Central Europe—ranging from harsh winter winds to indoor heating dryness—have positioned overnight barrier repair masks as essential everyday skincare staples. European consumers are notoriously discerning regarding ingredient safety, texture sophistication, and environmental footprint. They reject heavy, suffocating petrolatum-laden ointments in favor of silky, nutrient-dense lipid barriers that melt smoothly upon skin contact without leaving a greasy or sticky residue.
 
-Beautychain Limited bridges the gap between sophisticated laboratory science and modern consumer trends, engineering bespoke lip mask collections through our complete [products catalog](/products) that captivate target demographics and elevate brand equity across European retail channels.
+Beautychain Limited bridges the gap between sophisticated laboratory science and modern consumer trends, engineering bespoke lip mask collections through our complete [products catalog](/products/) that captivate target demographics and elevate brand equity across European retail channels.
 
 ## Mastering EU Regulatory Compliance: Regulation (EC) No 1223/2009
 
@@ -56,7 +56,7 @@ European consumers and regulatory inspectors scrutinize packaging ingredient lis
 
 ## Cutting-Edge Lip Mask Formulation Architectures
 
-A successful private label line depends entirely on the sensorial and physiological performance of the bulk product. When consumers wake up in the morning, their lips must feel visibly plumper, velvety soft, and continuously hydrated. Beautychain Limited offers versatile, customizable formulation architectures customizable via our [customization program](/customization):
+A successful private label line depends entirely on the sensorial and physiological performance of the bulk product. When consumers wake up in the morning, their lips must feel visibly plumper, velvety soft, and continuously hydrated. Beautychain Limited offers versatile, customizable formulation architectures customizable via our [customization program](/customization/):
 
 ### Overnight Barrier Recovery Masks
 Our overnight restorative formulations utilize a lipid-replenishing matrix designed to create a delicate, semi-occlusive barrier that prevents transepidermal water loss (TEWL) during sleep. By combining cold-pressed botanical oils (such as jojoba seed oil, meadowfoam seed oil, and camellia seed oil) with multi-weight shea butter and synthetic beeswaxes, our formulas cocoon the lips in deep moisture without clinging stickiness. 
@@ -81,7 +81,7 @@ European consumers and retailers prioritize minimal packaging waste, recyclabili
 - **Aluminum Tubes**: Offering a vintage clinical apothecary vibe with high recycling circularity across the European community.
 - **FSC-Certified Outer Cartons**: Ethically sourced secondary packaging with soy-based inks, water-based varnishes, and custom debossing or foil accents.
 
-Explore our dedicated [customization solutions](/customization) to tailor packaging materials, dispenser styles, and exterior graphics that reflect your brand identity.
+Explore our dedicated [customization solutions](/customization/) to tailor packaging materials, dispenser styles, and exterior graphics that reflect your brand identity.
 
 For related insights, see [Best Lip Oil Formulation for Winter Cosmetic Lines | OEM/ODM](/blog/best-lip-oil-formulation-for-winter-cosmetic-lines/).
 
@@ -97,7 +97,7 @@ For related insights, see [Custom Lip Oil Manufacturer with Mature Formulas | Be
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -117,7 +117,7 @@ Beautychain Limited revolutionizes the private label landscape by providing an a
 | **Custom Formula Formulation** | Rigid stock formulas only | **Bespoke textures, scents, & active blends** |
 | **Batch Quality Control** | Sporadic sample inspection | **ISO 22716 strict multi-stage validation** |
 
-Our 500-piece low MOQ allows brand owners to validate market demand, conduct influencer seedings, run targeted marketing campaigns, and iterate rapidly without draining upfront capital reserves. Learn how our optimized production pipelines accelerate go-to-market execution across our [manufacturing process](/process) page.
+Our 500-piece low MOQ allows brand owners to validate market demand, conduct influencer seedings, run targeted marketing campaigns, and iterate rapidly without draining upfront capital reserves. Learn how our optimized production pipelines accelerate go-to-market execution across our [manufacturing process](/process/) page.
 
 > "Agile production economics allow disruptive beauty brands to test micro-trends, preserve operating capital, and respond to consumer market shifts in real time."
 
@@ -130,10 +130,10 @@ For related insights, see [Start a Lip Oil Business with Private Label: Ultimate
 Launching your custom lip mask line for the European market with Beautychain Limited follows an organized, stress-free path:
 
 ### Step 1: Creative Brief & Formula Consultation
-You share your product vision, target consumer profile, preferred texture qualities (rich balm, buttery cream, jelly-oil), active ingredient preferences, and retail pricing strategy. You can initiate this stage directly through our [quote consultation](/quote).
+You share your product vision, target consumer profile, preferred texture qualities (rich balm, buttery cream, jelly-oil), active ingredient preferences, and retail pricing strategy. You can initiate this stage directly through our [quote consultation](/quote/).
 
 ### Step 2: 7-Day Precision Lab Sampling
-Within seven business days, our cosmetic formulation team develops customized master prototype samples calibrated to your sensory and aesthetic benchmarks. We dispatch these directly to your office or laboratory for internal testing and review. Request your customized trial batch via our [samples portal](/samples).
+Within seven business days, our cosmetic formulation team develops customized master prototype samples calibrated to your sensory and aesthetic benchmarks. We dispatch these directly to your office or laboratory for internal testing and review. Request your customized trial batch via our [samples portal](/samples/).
 
 ### Step 3: Formula Approval & Regulatory Pre-Check
 Once you select and approve the winning formulation, our regulatory division compiles the comprehensive raw material dossier, stability data, and INCI ingredient verification to ensure alignment with EU Regulation (EC) No 1223/2009.
@@ -170,9 +170,9 @@ Whether you are launching a bespoke overnight peptide lip sleeping mask, an ultr
 Get in touch with our international formulation specialists today to discuss your project, request custom samples, or receive an itemized manufacturing quotation:
 
 * **Official Website**: [mlmlip.com](https://mlmlip.com)
-* **Direct Formulation Inquiries**: [Request a Project Quote](/quote)
-* **Sampling Program**: [Order Lab Samples](/samples)
-* **Official Desk**: [Submit Custom Formulation Brief](/quote)
+* **Direct Formulation Inquiries**: [Request a Project Quote](/quote/)
+* **Sampling Program**: [Order Lab Samples](/samples/)
+* **Official Desk**: [Submit Custom Formulation Brief](/quote/)
 * **WhatsApp Direct Line**: +86 136 5238 0291
 
 ---
@@ -212,7 +212,7 @@ Get in touch with our international formulation specialists today to discuss you
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

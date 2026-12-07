@@ -36,7 +36,7 @@ Winter lip oils require specialized rheological engineering to combat the drying
 
 When ambient temperatures plummet, standard cosmetic oils tend to crystallize or contract, leading to uneven texture separation inside the packaging. The advanced formulation protocols developed by Beautychain Limited incorporate specialized texturizers that maintain uniform shear-thinning properties. As the user glides the wand across the lips, the shear stress instantly thins the oil for effortless glide, which then thickens back immediately after application to lock in hydration for hours. Compared with off-the-shelf catalogue suppliers, [Private Label Lip Oil Manufacturer](/lip-oil-manufacturer/) shows what a dedicated private-label line changes at each production stage.
 
-Brand founders looking to expand their portfolio can explore comprehensive manufacturing capabilities directly through the [customization](/customization) portal to tailor viscosity levels to their exact regional target markets.
+Brand founders looking to expand their portfolio can explore comprehensive manufacturing capabilities directly through the [customization](/customization/) portal to tailor viscosity levels to their exact regional target markets.
 
 ---
 
@@ -44,7 +44,7 @@ Brand founders looking to expand their portfolio can explore comprehensive manuf
 
 Cold-weather cosmetic lines demand high-purity lipid vectors that actively condition the lips rather than merely sitting on the surface. Beautychain Limited incorporates premium botanical ingredients—such as hydrogenated polyisobutene, limnanthes alba (meadowfoam) seed oil, and squalane (as featured in our [Pure Botanical Nourishing Lip Oil (LO-01)](/products/lo-01-pure-botanical-nourishing-lip-oil/))—into every customized winter lip oil base. These ingredients mimic the natural lipid barrier of the skin, offering exceptional emollient benefits without clogging pores or leaving an unpleasant residual taste.
 
-Cosmetic brands aiming for high consumer retention must balance occlusive agents with humectant-like plant esters. The integration of phytosteryl derivatives creates a glossy, cushiony finish that resists windburn and low-humidity environments—an effect perfected in our [5D Hyaluronic Acid Plumping Lip Nectar (LO-03)](/products/lo-03-hyaluronic-acid-plumping-lip-nectar/). To evaluate these high-performance textures firsthand, product developers can request custom prototypes via the [samples](/samples) lab page.
+Cosmetic brands aiming for high consumer retention must balance occlusive agents with humectant-like plant esters. The integration of phytosteryl derivatives creates a glossy, cushiony finish that resists windburn and low-humidity environments—an effect perfected in our [5D Hyaluronic Acid Plumping Lip Nectar (LO-03)](/products/lo-03-hyaluronic-acid-plumping-lip-nectar/). To evaluate these high-performance textures firsthand, product developers can request custom prototypes via the [samples](/samples/) lab page.
 
 ---
 
@@ -74,7 +74,7 @@ For related insights, see [Private Label Lip Mask Manufacturer for Europe](/blog
     <span>✓ FDA &amp; ISO Certified</span>
   </div>
   <div>
-    <a href="/samples" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
+    <a href="/samples/" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(110, 26, 50, 0.28);">Claim Your Sample Kit →</a>
   </div>
 </div>
 
@@ -88,7 +88,7 @@ The production of premium winter lip oils requires rigorous sanitary controls an
 
 During the compounding stage, active botanical lipids—such as the cold-pressed actives in our [Rosehip & Squalane Barrier Repair Lip Oil (LO-04)](/products/lo-04-rosehip-squalane-barrier-repair-oil/)—are blended under controlled vacuum pressure to eliminate air bubbles, ensuring crystal-clear transparency in clear formulas and homogeneous pigment dispersion in tinted variants. Every single production lot undergoes comprehensive microbiological testing, thermal shock testing, and centrifuge stability evaluations. 
 
-To review the complete manufacturing workflow and quality check gates, brand partners can visit the dedicated [process](/process) documentation page.
+To review the complete manufacturing workflow and quality check gates, brand partners can visit the dedicated [process](/process/) documentation page.
 
 ---
 
@@ -96,7 +96,7 @@ To review the complete manufacturing workflow and quality check gates, brand par
 
 Selecting the correct vial and applicator combination is critical when formulating winter lip oils due to the high concentration of nourishing plant esters. Incompatible plastics can cause stress cracking or leakage when exposed to concentrated emollient blends over long shelf lives. Beautychain Limited partners exclusively with certified packaging molders utilizing high-grade PCTG and AS materials tested specifically against aggressive oil-phase formulations.
 
-Furthermore, wiper size and wand flexibility must be precisely calibrated to dispense the optimal dosage of product with every pull. Oversized wipers lead to messy thread accumulation, while undersized wipers restrict product flow. Reviewing the extensive portfolio of available containers on the [products](/products) page enables indie brands to select packaging that aligns with their aesthetic vision while ensuring flawless mechanical performance.
+Furthermore, wiper size and wand flexibility must be precisely calibrated to dispense the optimal dosage of product with every pull. Oversized wipers lead to messy thread accumulation, while undersized wipers restrict product flow. Reviewing the extensive portfolio of available containers on the [products](/products/) page enables indie brands to select packaging that aligns with their aesthetic vision while ensuring flawless mechanical performance.
 
 ---
 
@@ -115,7 +115,7 @@ All manufacturing protocols comply with ISO 22716 (GMP), US FDA MoCRA guidelines
 Yes, Beautychain Limited provides full-chain customization covering base viscosity, carrier oils, organic aroma profiles (such as vanilla, peppermint, or unscented), and custom color matching with Delta E ≤ 0.5 precision.
 
 ### Q: How do I initiate a commercial manufacturing quotation?
-Brand developers and founders can submit project specifications directly through the online [quote](/quote) page to receive a comprehensive cost breakdown within 24 hours.
+Brand developers and founders can submit project specifications directly through the online [quote](/quote/) page to receive a comprehensive cost breakdown within 24 hours.
 
 ---
 
@@ -128,7 +128,7 @@ Brand developers and founders can submit project specifications directly through
 > 
 > **Direct Engineering Desk Contacts:**
 > - **WhatsApp / WeChat**: +86 136 5238 0291
-> - **Direct Formulation Desk**: [Submit Custom Lip Brief](/quote)
+> - **Direct Formulation Desk**: [Submit Custom Lip Brief](/quote/)
 > 
 > *Guaranteed response within 24 hours with complete technical dossiers and pilot lab scheduling.*
 
@@ -183,7 +183,7 @@ Brand developers and founders can submit project specifications directly through
     </div>
   </div>
   <div style="text-align: center;">
-    <a href="/quote" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
+    <a href="/quote/" style="display: inline-block; background: #2563eb; color: #ffffff !important; font-size: 15px; font-weight: 600; padding: 13px 32px; border-radius: 30px; text-decoration: none !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);">Download Free Checklist →</a>
     <p style="font-size: 12px; color: #64748b; margin: 10px 0 0;">No sign-up required — instant download</p>
   </div>
 </div>

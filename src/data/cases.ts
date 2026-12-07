@@ -73,7 +73,7 @@ export const cases: CaseItem[] = [
       { label: 'Market', value: 'Social beauty' }
     ],
     links: [
-      { label: 'Ask about custom tooling', href: '/customization' }
+      { label: 'Ask about custom tooling', href: '/customization/' }
     ]
   },
   {
@@ -105,7 +105,7 @@ export const cases: CaseItem[] = [
       { label: 'Lead time', value: 'Library: ready' }
     ],
     links: [
-      { label: 'View customization options', href: '/customization' }
+      { label: 'View customization options', href: '/customization/' }
     ]
   }
 ];
