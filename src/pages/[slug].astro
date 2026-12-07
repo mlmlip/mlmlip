@@ -194,7 +194,7 @@ const serviceSchema = {
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-mid`}>Get a {category.name.toLowerCase()} quote</a>
-          <a class="btn ghost" href={site.contact.whatsappLink} target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <button type="button" class="btn ghost" data-wa-url={site.contact.whatsappLink}>Chat on WhatsApp</button>
         </div>
       </div>
 

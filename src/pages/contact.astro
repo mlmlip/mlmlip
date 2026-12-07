@@ -96,7 +96,7 @@ import { site } from '../data/site';
           <div class="card" style="margin-bottom:24px">
             <h3>Direct contact</h3>
             <p style="margin:0">
-              WhatsApp: <a href={site.contact.whatsappLink} target="_blank" rel="noopener">{site.contact.whatsapp}</a><br />
+              WhatsApp: <button type="button" class="wa-inline-trigger" data-wa-url={site.contact.whatsappLink}>{site.contact.whatsapp}</button><br />
               Email: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a><br />
               Location: {site.contact.address}
             </p>

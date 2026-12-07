@@ -162,9 +162,9 @@ const L = i18n[lang];
 
       <!-- Fallback Channels -->
       <div class="drawer-fallback-channels">
-        <a href="https://wa.me/8613652380291?text=Hi%20MLM%20Lip,%20I'm%20inquiring%20about%20private%20label%20lip%20cosmetics%20formulation." target="_blank" rel="noopener" class="fallback-wa-link">
+        <button type="button" data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip,%20I'm%20inquiring%20about%20private%20label%20lip%20cosmetics%20formulation." class="fallback-wa-link">
           {L.waFallback}
-        </a>
+        </button>
         <a href="mailto:nancy@mlmlip.com" class="fallback-email-link">
           {L.emailFallback}
         </a>
@@ -506,8 +506,14 @@ const L = i18n[lang];
   }
 
   .fallback-wa-link {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
     color: #1e7044;
     font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
   }
 
   .fallback-email-link {

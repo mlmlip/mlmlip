@@ -98,7 +98,7 @@ import { site } from '../data/site';
           <h2 style="margin-top:28px">8. Contact</h2>
           <p style="margin:0">
             Any contractual communication: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
-            or WhatsApp <a href={site.contact.whatsappLink} target="_blank" rel="noopener">{site.contact.whatsapp}</a>.
+            or WhatsApp <button type="button" class="wa-inline-trigger" data-wa-url={site.contact.whatsappLink}>{site.contact.whatsapp}</button>.
             See also our <a href="/privacy/">Privacy Policy</a> and
             <a href="/cookie-policy/">Cookie Policy</a>.
           </p>

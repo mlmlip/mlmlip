@@ -46,6 +46,34 @@ function sourceCandidatesFor(url) {
   return cands.filter((f) => existsSync(join(process.cwd(), f)));
 }
 
+// 将 Markdown 博文中的 wa.me 外链转换为带 data-wa-url 的交互按钮，避免爬虫探测 wa.me 触发 429 警告
+function rehypeWaButtons() {
+  const visit = (node) => {
+    if (!node || typeof node !== 'object') return;
+    if (
+      node.type === 'element' &&
+      node.tagName === 'a' &&
+      typeof node.properties?.href === 'string' &&
+      /(?:^https?:\/\/)?(?:www\.)?(?:wa\.me|api\.whatsapp\.com)\//i.test(node.properties.href)
+    ) {
+      const waUrl = node.properties.href;
+      node.tagName = 'button';
+      node.properties = {
+        type: 'button',
+        className: ['wa-inline-trigger'],
+        'data-wa-url': waUrl,
+        'aria-label': 'Chat on WhatsApp (+86 136 5238 0291)'
+      };
+    }
+    if (Array.isArray(node.children)) {
+      for (const child of node.children) visit(child);
+    }
+  };
+  return (tree) => {
+    visit(tree);
+  };
+}
+
 export default defineConfig({
   site: 'https://mlmlip.com',
   // Server output is required for the owned inquiry endpoint (src/pages/api/inquiry.ts).
@@ -53,6 +81,9 @@ export default defineConfig({
   adapter: vercel(),
   security: {
     checkOrigin: false
+  },
+  markdown: {
+    rehypePlugins: [rehypeWaButtons]
   },
   integrations: [sitemap({
     i18n: {
