@@ -11,7 +11,7 @@ const lipBalmProducts = productsCatalog.filter((p) => p.categorySlug === 'lip-ba
 const faqs = [
   {
     q: 'What is the minimum order quantity (MOQ) for private label lip balm?',
-    a: '100-200 pcs MOQ per SKU for all standard in-stock packaging (twist-up sticks, jars, soft-touch squeeze tubes, and eco aluminum tins). Custom mold tooling for exclusive silhouettes starts at 500 pcs MOQ with a 4–8 week tooling schedule.'
+    a: '500 pcs MOQ per SKU for all standard in-stock packaging (twist-up sticks, jars, soft-touch squeeze tubes, and eco aluminum tins). Custom mold tooling for exclusive silhouettes starts at 500 pcs MOQ with a 4–8 week tooling schedule.'
   },
   {
     q: 'How fast can you ship custom lip balm lab samples?',
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: 'What is the bulk production lead time after sample approval?',
-    a: '15–25 business days after prototype sign-off and packaging artwork approval for standard stock packaging (100-200 pcs MOQ and up). Custom injection-molded components (500 pcs MOQ) add 4–8 weeks for mold fabrication prior to filling.'
+    a: '15–25 business days after prototype sign-off and packaging artwork approval for standard stock packaging (500 pcs MOQ and up). Custom injection-molded components (500 pcs MOQ) add 4–8 weeks for mold fabrication prior to filling.'
   }
 ];
 
@@ -41,7 +41,7 @@ const serviceSchema = {
   name: 'Private Label Lip Balm Manufacturer',
   serviceType: 'Custom Lip Balm & SPF Treatment Balm Manufacturing (Private Label / OEM / ODM)',
   description:
-    'ISO 22716 & GMPC certified private label lip balm manufacturer offering 100-200 pcs MOQ for standard stock packaging, 500 pcs MOQ for custom mold tooling, 7-day rapid sampling, and anhydrous 65-72°C wax-base engineering.',
+    'ISO 22716 & GMPC certified private label lip balm manufacturer offering 500 pcs MOQ for stock packaging and custom mold tooling, 7-day rapid sampling, and anhydrous 65-72°C wax-base engineering.',
   provider: {
     '@type': 'Organization',
     name: site.manufacturer,
@@ -52,12 +52,11 @@ const serviceSchema = {
     {
       '@type': 'Offer',
       name: 'Standard Stock Packaging Lip Balm OEM/ODM',
-      description: '100-200 pcs MOQ per SKU for standard in-stock sticks, jars, squeeze tubes, and eco tins with 7-day rapid sampling (100% credited).',
+      description: '500 pcs MOQ per SKU for standard in-stock sticks, jars, squeeze tubes, and eco tins with 7-day rapid sampling (100% credited).',
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
-        minValue: 100,
-        maxValue: 200,
-        unitCode: 'C62'
+        minValue: 500,
+                unitCode: 'C62'
       }
     },
     {
@@ -89,7 +88,7 @@ const faqSchema = {
 const technicalSpecs = [
   {
     parameter: 'Standard Stock Packaging MOQ',
-    benchmark: '100-200 pcs MOQ per SKU',
+    benchmark: '500 pcs MOQ per SKU',
     details: 'Twist-up sticks, lip butter jars, soft-touch squeeze tubes, and eco aluminum tins from our stock library.'
   },
   {
@@ -134,36 +133,36 @@ const formatMatrix = [
     format: 'Classic & Slim Twist-Up Stick',
     meltingPoint: '68–72°C',
     butterRatio: '60–65% Oils & Butters / 22–28% Structural Waxes',
-    moq: '100-200 pcs MOQ (Stock) · 500 pcs (Custom Mold)',
+    moq: '500 pcs MOQ (Stock & Custom)',
     technology: 'Controlled multi-stage cooling tunnel for glossy, pinhole-free bullet surface and zero wax bloom.'
   },
   {
     format: 'Organic Lip Butter Jar & Eco Tin',
     meltingPoint: '56–64°C',
     butterRatio: '70–75% Shea, Murumuru & Cocoa Butter Blend',
-    moq: '100-200 pcs MOQ (Stock) · 500 pcs (Custom Mold)',
+    moq: '500 pcs MOQ (Stock & Custom)',
     technology: 'Anhydrous whipped or high-butter hot-pour system; zero syneresis under 45°C thermal cycling.'
   },
   {
     format: 'Peptide Squeeze Tube Treatment Balm',
     meltingPoint: '48–55°C',
     butterRatio: '65–72% Squalane, Lanolin-Free Esters & Tripeptides',
-    moq: '100-200 pcs MOQ (Stock) · 500 pcs (Custom Mold)',
+    moq: '500 pcs MOQ (Stock & Custom)',
     technology: 'Shear-thinning cushion rheology with slanted ceramic or PE applicator tip and leak-tested seal.'
   },
   {
     format: 'SPF 15–30 Tinted Sunscreen Lip Balm',
     meltingPoint: '65–70°C',
     butterRatio: '60–68% Emollients + Stabilized UV Filters',
-    moq: '100-200 pcs MOQ (Stock) · 500 pcs (Custom Mold)',
+    moq: '500 pcs MOQ (Stock & Custom)',
     technology: 'High-shear three-roll pigment & UV dispersion prevents grittiness, separation, and white cast.'
   }
 ];
 ---
 
 <BaseLayout
-  title="Private Label Lip Balm Manufacturer | 100-200 pcs MOQ — MLM Lip"
-  description="Private label lip balm manufacturer with 100-200 pcs MOQ for stock packaging (500 pcs custom mold). Anhydrous 65-72°C wax bases, SPF anti-sweating tech, 7-day samples, ISO 22716/GMPC/FDA/MSDS."
+  title="Private Label Lip Balm Manufacturer | 500 pcs MOQ — MLM Lip"
+  description="Private label lip balm manufacturer with 500 pcs MOQ for stock packaging (500 pcs custom mold). Anhydrous 65-72°C wax bases, SPF anti-sweating tech, 7-day samples, ISO 22716/GMPC/FDA/MSDS."
 >
   <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -175,7 +174,7 @@ const formatMatrix = [
       <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Lip Balm · Private Label · OEM / ODM</p>
       <h1 style="font-size: clamp(34px, 4.4vw, 54px); max-width: 880px;">Private Label Lip Balm Manufacturer</h1>
       <p class="lead" style="max-width: 760px; font-size: 19px;">
-        Engineered anhydrous lip balms, organic plant-butter salves, and SPF 15–30 tinted treatments built to anchor daily customer retention. Launch with <strong>100-200 pcs MOQ</strong> on standard stock packaging (500 pcs for custom mold tooling), <strong>7-day rapid sampling</strong>, and turnkey <strong>ISO 22716 / GMPC / FDA / MSDS</strong> compliance.
+        Engineered anhydrous lip balms, organic plant-butter salves, and SPF 15–30 tinted treatments built to anchor daily customer retention. Launch with <strong>500 pcs MOQ</strong> on standard stock packaging (500 pcs for custom mold tooling), <strong>7-day rapid sampling</strong>, and turnkey <strong>ISO 22716 / GMPC / FDA / MSDS</strong> compliance.
       </p>
       <p style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href="/quote/?product=Lip%20Balm&source=lip-balm-landing">Get a Custom Lip Balm Quote &rarr;</a>
@@ -183,7 +182,7 @@ const formatMatrix = [
         <a class="btn ghost" href="#lip-balm-inquiry">Submit Brief Below</a>
       </p>
       <p class="note" style="margin-top: 18px;">
-        ✓ 100-200 pcs MOQ (Stock Packaging) &nbsp;·&nbsp; ✓ 500 pcs Custom Mold &nbsp;·&nbsp; ✓ 7-Day Rapid Sampling (Fee 100% Credited) &nbsp;·&nbsp; ✓ ISO 22716 / GMPC / FDA / MSDS
+        ✓ 500 pcs MOQ (Stock & Custom Mold) &nbsp;·&nbsp; ✓ 7-Day Rapid Sampling (Fee 100% Credited) &nbsp;·&nbsp; ✓ ISO 22716 / GMPC / FDA / MSDS
       </p>
     </div>
   </section>
@@ -194,9 +193,9 @@ const formatMatrix = [
       <div class="grid three" style="gap: 24px;">
         <div class="card gold-line" style="padding: 24px;">
           <p class="eyebrow" style="color: var(--gold); margin-bottom: 6px;">Low-Risk Pilot Scale</p>
-          <h2 style="font-size: 20px; margin: 0 0 8px;">100-200 pcs Standard MOQ</h2>
+          <h2 style="font-size: 20px; margin: 0 0 8px;">500 pcs Standard MOQ</h2>
           <p style="margin: 0; font-size: 14px; color: var(--ink-soft);">
-            Standard in-stock sticks, jars, squeeze tubes, and eco tins start at <strong>100-200 pcs MOQ</strong> per SKU. Exclusive custom mold tooling starts at 500 pcs.
+            Standard in-stock sticks, jars, squeeze tubes, and eco tins start at <strong>500 pcs MOQ</strong> per SKU. Exclusive custom mold tooling starts at 500 pcs.
           </p>
         </div>
         <div class="card gold-line" style="padding: 24px;">
@@ -243,7 +242,7 @@ const formatMatrix = [
             <li>High-ratio organic plant butters (Shea, Murumuru, Cocoa) paired with squalane, ceramides &amp; peptides</li>
             <li>65–72°C thermal-stable wax matrix preventing summer melting, pinholing &amp; wax blooming</li>
             <li>SPF 15–30 mineral &amp; organic UV-filter tinted balms with anti-sweating stabilization</li>
-            <li>Stock twist-up sticks, jars, soft-touch squeeze tubes, bamboo pots &amp; eco tins from <strong>100-200 pcs MOQ</strong></li>
+            <li>Stock twist-up sticks, jars, soft-touch squeeze tubes, bamboo pots &amp; eco tins from <strong>500 pcs MOQ</strong></li>
             <li>Custom mold opening from 500 pcs, with silk-screen, hot-stamping &amp; Pantone spray finishing</li>
           </ul>
           <p style="margin-top: 20px;">
@@ -341,7 +340,7 @@ const formatMatrix = [
       <div class="card gold-line table-responsive" style="margin-top: 32px; padding: 0; overflow-x: auto;">
         <div style="background: var(--blush); padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
           <strong style="color: var(--plum); font-size: 15px;">Lip Balm Format &amp; Rheology Comparison</strong>
-          <span style="font-size: 12px; color: var(--ink-soft); font-weight: 600;">100-200 pcs MOQ Stock · 500 pcs Custom Tooling</span>
+          <span style="font-size: 12px; color: var(--ink-soft); font-weight: 600;">500 pcs MOQ (Stock & Custom Tooling)</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 680px;">
           <thead>
@@ -371,10 +370,10 @@ const formatMatrix = [
       <div class="card" style="margin-top: 32px; text-align: center; padding: 36px 28px; background: #fff;">
         <h3 style="font-size: 22px; margin-bottom: 10px;">Ready to test our anhydrous or SPF lip balm bases?</h3>
         <p style="color: var(--ink-soft); max-width: 620px; margin: 0 auto 10px;">
-          Start with <strong>100-200 pcs MOQ</strong> using our in-stock sticks, jars, squeeze tubes, or eco tins — or open a custom mold from 500 pcs.
+          Start with <strong>500 pcs MOQ</strong> using our in-stock sticks, jars, squeeze tubes, or eco tins — or open a custom mold from 500 pcs.
         </p>
         <p class="note" style="margin-bottom: 20px;">
-          ✓ 100-200 pcs MOQ (Stock) &nbsp;·&nbsp; ✓ 7-Day Lab Sampling (Fee Credited) &nbsp;·&nbsp; ✓ ISO 22716 / GMPC / FDA / MSDS
+          ✓ 500 pcs MOQ (Stock) &nbsp;·&nbsp; ✓ 7-Day Lab Sampling (Fee Credited) &nbsp;·&nbsp; ✓ ISO 22716 / GMPC / FDA / MSDS
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a class="btn" href="/quote/?product=Lip%20Balm&source=lip-balm-landing">Get a Lip Balm Quote &rarr;</a>
@@ -434,12 +433,12 @@ const formatMatrix = [
 
         <div class="card" style="padding: 0; overflow: hidden;">
           <div class="case-media" style="margin-bottom: 0; border-radius: 0;">
-            <img src="/factory/packaging-tubes-01.jpg" alt="In-stock lip balm sticks, jars, squeeze tubes and eco tins 100-200 pcs MOQ" width="800" height="450" loading="lazy" />
+            <img src="/factory/packaging-tubes-01.jpg" alt="In-stock lip balm sticks, jars, squeeze tubes and eco tins 500 pcs MOQ" width="800" height="450" loading="lazy" />
           </div>
           <div style="padding: 20px;">
-            <h3 style="font-size: 18px; margin: 0 0 8px;">In-Stock Packaging Library (100-200 pcs MOQ)</h3>
+            <h3 style="font-size: 18px; margin: 0 0 8px;">In-Stock Packaging Library (500 pcs MOQ)</h3>
             <p style="margin: 0; font-size: 14px; color: var(--ink-soft);">
-              Immediate access to twist-up tubes, aluminum tins, PCR sticks, and ceramic-tip squeeze tubes at 100-200 pcs MOQ — or custom injection molds from 500 pcs.
+              Immediate access to twist-up tubes, aluminum tins, PCR sticks, and ceramic-tip squeeze tubes at 500 pcs MOQ — or custom injection molds from 500 pcs.
             </p>
           </div>
         </div>
@@ -454,7 +453,7 @@ const formatMatrix = [
         <p class="eyebrow" style="color: var(--gold);">Direct-to-Lab Inquiry · Source: lip-balm-landing</p>
         <h2>Request Your Lip Balm Quote &amp; 7-Day Sample Kit</h2>
         <p class="lead" style="margin: 0 auto; max-width: 640px;">
-          Specify your format (stick, jar, tin, or squeeze tube), target MOQ (100-200 pcs stock or 500 pcs custom mold), and regulatory market (US FDA / EU CPNP).
+          Specify your format (stick, jar, tin, or squeeze tube), target MOQ (500 pcs MOQ), and regulatory market (US FDA / EU CPNP).
         </p>
       </div>
 
@@ -499,7 +498,7 @@ const formatMatrix = [
             <div class="form-row">
               <label for="lb-qty">Estimated Order Quantity</label>
               <select id="lb-qty" name="quantity">
-                <option value="100-200 pcs (Standard Stock MOQ)">100-200 pcs MOQ (Standard Stock Packaging)</option>
+                <option value="500 pcs (Standard Stock MOQ)">500 pcs MOQ (Standard Stock Packaging)</option>
                 <option value="500 pcs (Custom Mold Tooling)">500 pcs MOQ (Custom Mold Tooling)</option>
                 <option value="1000-5000 pcs">1,000–5,000 pcs</option>
                 <option value="5000+ pcs">5,000+ pcs</option>
@@ -547,7 +546,7 @@ const formatMatrix = [
       <div class="card" style="text-align: center; padding: 48px 28px; background: #fff;">
         <h2 style="margin-bottom: 10px;">Launch your private label lip balm line</h2>
         <p class="lead" style="max-width: 600px; margin: 0 auto 24px;">
-          100-200 pcs MOQ on standard packaging, 500 pcs on custom molds, 7-day rapid sampling, and full ISO 22716 / GMPC / FDA / MSDS dossiers included.
+          500 pcs MOQ on standard packaging, 500 pcs on custom molds, 7-day rapid sampling, and full ISO 22716 / GMPC / FDA / MSDS dossiers included.
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a class="btn" href="/quote/?product=Lip%20Balm&source=lip-balm-landing">Get a Lip Balm Quote &rarr;</a>

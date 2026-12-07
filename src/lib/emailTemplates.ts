@@ -43,7 +43,7 @@ ${interestBlock}
 A dedicated account manager will follow up with you within 12–24 hours (business days) with tailored pricing, packaging options, and lead times.
 
 Why beauty brands partner with MLM Lip (Beautychain Limited):
-- Flexible Low MOQ: 100–200 pcs MOQ for standard stock packaging (500 pcs MOQ for custom mold tooling)
+- Unified Low MOQ: 500 pcs MOQ per SKU across both standard stock packaging and custom OEM/ODM tooling
 - 7-Day Rapid Sampling: Fast lab bench prototypes so you can validate texture, shade, and finish early
 - Full Compliance: ISO 22716 & GMPC certified cleanrooms with US FDA MoCRA & EU CPNP documentation support
 

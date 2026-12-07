@@ -47,11 +47,10 @@ const serviceSchema = {
     {
       '@type': 'Offer',
       name: `Standard Stock Packaging ${category.name} OEM/ODM`,
-      description: '100–200 pcs MOQ per SKU for standard in-stock packaging with 7-day rapid sampling (ΔE ≤ 0.5, 100% credited).',
+      description: '500 pcs MOQ per SKU for standard in-stock packaging with 7-day rapid sampling (ΔE ≤ 0.5, 100% credited).',
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
-        minValue: 100,
-        maxValue: 200,
+        minValue: 500,
         unitCode: 'C62'
       }
     },
@@ -191,7 +190,7 @@ const serviceSchema = {
           {category.name.toLowerCase()} quotation within 24 hours.
         </p>
         <p class="note" style="margin-bottom: 20px;">
-          ✓ {site.moq} Stock MOQ · 500 pcs Custom &nbsp;·&nbsp; ✓ 7-day lab sampling (ΔE ≤ 0.5, fee credited) &nbsp;·&nbsp; ✓ 6 Intertek-verified test reports per batch
+          ✓ {site.moq} MOQ per SKU &nbsp;·&nbsp; ✓ 7-day lab sampling (ΔE ≤ 0.5, fee credited) &nbsp;·&nbsp; ✓ 6 Intertek-verified test reports per batch
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-mid`}>Get a {category.name.toLowerCase()} quote</a>
@@ -217,7 +216,7 @@ const serviceSchema = {
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Bespoke Formulation</td>
               <td style="padding: 12px 18px; color: var(--ink-soft);">Custom rheology, active peptide &amp; ceramide loading, non-sticky cushion glide, 100% clean/vegan</td>
-              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">7-Day bench samples · 100–200 pcs Stock</td>
+              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">7-Day bench samples · 500 pcs MOQ</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Pantone Color Match</td>
@@ -227,7 +226,7 @@ const serviceSchema = {
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Component Tooling</td>
               <td style="padding: 12px 18px; color: var(--ink-soft);">Library in-stock vials/cases or bespoke injection mold engineering exclusively for your brand</td>
-              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">Stock: 100–200 pcs · Mold: 500 pcs (4–8 wks)</td>
+              <td style="padding: 12px 18px; color: var(--burgundy); font-weight: 600;">500 pcs MOQ (Molds: 4–8 wks)</td>
             </tr>
             <tr>
               <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Regulatory Compliance</td>

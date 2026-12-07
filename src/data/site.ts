@@ -11,7 +11,7 @@ export const site = {
   tagline: 'Private Label Lip Cosmetics Engineered for High-Growth Beauty Brands',
   manufacturer: 'Beautychain Limited',
   operatingCompany: 'Shenzhen Meilianmei Technology Development Co., Ltd.',
-  moq: '100–200 pcs',
+  moq: '500 pcs',
   contact: {
     whatsapp: '+86 136 5238 0291',
     whatsappLink: 'https://wa.me/8613652380291',
@@ -40,7 +40,7 @@ export const ui = {
     },
     footer: {
       mfg: 'Manufacturing', touch: 'Get in touch',
-      desc: 'Private label lip cosmetics manufacturing — packaging, formulation and logo customization from 100–200 pcs per SKU (500 pcs custom tooling).',
+      desc: 'Private label lip cosmetics manufacturing — packaging, formulation and logo customization from 500 pcs per SKU.',
       categories: [
         { label: 'Lip Gloss Manufacturer', href: '/lip-gloss-manufacturer/' },
         { label: 'Lip Mud & Velvet Tint', href: '/lip-mud-manufacturer/' },
@@ -73,7 +73,7 @@ export const ui = {
     },
     footer: {
       mfg: 'Fabrication', touch: 'Contact',
-      desc: 'Fabrication de cosmétiques pour les lèvres en marque blanche — emballages standards dès 100–200 pcs (500 pcs moule sur mesure).',
+      desc: 'Fabrication de cosmétiques pour les lèvres en marque blanche — emballages standards et moules sur mesure dès 500 pcs par SKU.',
       categories: [
         { label: 'Fabricant Gloss Lèvres', href: '/fr/fabricant-gloss-levres/' },
         { label: 'Fabricant Lip Mud', href: '/fr/fabricant-lip-mud/' },
@@ -106,7 +106,7 @@ export const ui = {
     },
     footer: {
       mfg: 'Fabricación', touch: 'Contacto',
-      desc: 'Fabricación de cosméticos labiales marca blanca — envases en stock desde 100–200 uds (500 uds molde a medida).',
+      desc: 'Fabricación de cosméticos labiales marca blanca — envases en stock y moldes a medida desde 500 uds por SKU.',
       categories: [
         { label: 'Fabricante Brillo Labial', href: '/es/fabricante-brillo-labios/' },
         { label: 'Fabricante Lip Mud', href: '/es/fabricante-lip-mud/' },
@@ -201,9 +201,9 @@ export const footerCompany = [
 
 export const pillars = [
   {
-    title: 'Tiered 100–200 pcs Stock MOQ & 500 pcs Custom Tooling',
+    title: 'Unified 500 pcs MOQ Across Stock & Custom OEM/ODM',
     subtitle: 'Capital Agility Without Compromise',
-    body: 'Test viral social textures and seasonal colorways with virtually zero dead-stock risk. Start at 100–200 pcs per SKU on standard stock packaging, or scale to 500 pcs for custom mold tooling and bespoke formulas. Lab samples with ΔE ≤ 0.5 shade control ship in 7 business days, 100% credited back to bulk production.'
+    body: 'Test viral social textures and seasonal colorways with virtually zero dead-stock risk. Launch from 500 pcs per SKU across both in-stock luxury packaging and custom OEM/ODM formulations. Lab samples with ΔE ≤ 0.5 shade control ship in 7 business days, 100% credited back to bulk production.'
   },
   {
     title: 'Componentry Library & Bespoke Custom Tooling',
@@ -221,49 +221,49 @@ export const products = [
   {
     name: 'High-Impact Lip Gloss',
     body: 'Non-sticky, cushion-feel gloss in crystal clear, sheer reactive tints, and multi-dimensional coated finishes.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Thick-Walled Acrylic Tubes',
+    detail: '500 pcs MOQ · Thick-Walled Acrylic Tubes',
     image: '/lip-series/lip-glaze-hero-1.jpg',
     categoryHref: '/lip-gloss-manufacturer/'
   },
   {
     name: 'Velvet Cloud Lip Mud & Tint',
     body: 'Weightless, soft-focus matte formula delivering buildable, transfer-resistant color that blurs fine lip lines effortlessly.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Pantone Precision Shade Matching',
+    detail: '500 pcs MOQ · Pantone Precision Shade Matching',
     image: '/products/lip-mud-velvet-01.jpg',
     categoryHref: '/lip-mud-manufacturer/'
   },
   {
     name: 'Skinified Peptide Lip Oil',
     body: 'Hybrid treatment pairing botanical squalane and tripeptides with lightweight, glass-like optical shine. Features oversized doe-foot or cooling ceramic tips.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Custom Flavor & Active Story',
+    detail: '500 pcs MOQ · Custom Flavor & Active Story',
     image: '/products/peptide-lip-oil-01.jpg',
     categoryHref: '/lip-oil-manufacturer/'
   },
   {
     name: 'Precision Glide Lip Liner',
     body: 'Ultra-smooth, smudge-proof pencil formulation in cedarwood barrel or twist-up mechanical formats for crisp contouring.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Custom Barrel & Cap Finishes',
+    detail: '500 pcs MOQ · Custom Barrel & Cap Finishes',
     image: '/products/lip-liner-collection-01.jpg',
     categoryHref: '/lip-liner-manufacturer/'
   },
   {
     name: 'Signature Bullet Lipstick',
     body: 'Silky satin, velvet matte, and high-shine finishes cast in heavyweight magnetic zamac, aluminum, or custom-embossed cases.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Bullet Engraving & Tooling',
+    detail: '500 pcs MOQ · Bullet Engraving & Tooling',
     image: '/products/bullet-lipstick-magnetic-01.jpg',
     categoryHref: '/lipstick-manufacturer/'
   },
   {
     name: 'Barrier Repair Lip Mask',
     body: 'Intensive overnight treatment balms with ceramide complexes and rich plant butters for 24-hour hydration and restorative care.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Jar or Soft-Touch Squeeze Tubes',
+    detail: '500 pcs MOQ · Jar or Soft-Touch Squeeze Tubes',
     image: '/products/barrier-lip-mask-jar-01.jpg',
     categoryHref: '/lip-mask-manufacturer/'
   },
   {
     name: 'Anhydrous & SPF Lip Balm',
     body: 'Water-free organic shea, murumuru and ceramide lip balms with 65–72°C wax-base thermal stability, tinted and SPF 15–30 anti-sweating options.',
-    detail: '100–200 pcs Stock · 500 pcs Custom · Stick, Jar, Squeeze Tube & Eco Tin',
+    detail: '500 pcs MOQ · Stick, Jar, Squeeze Tube & Eco Tin',
     image: '/products/anhydrous-lip-balm-01.jpg',
     categoryHref: '/lip-balm-manufacturer/'
   }
@@ -272,7 +272,7 @@ export const products = [
 export const steps = [
   { n: '01', title: 'Consultation & Product Brief', body: 'Align on target price tier, packaging silhouette, texture profile, and market compliance parameters.' },
   { n: '02', title: '7-Day Rapid Sampling', body: 'Custom formulation and shade matching dispatched in 7 days. 100% of sampling fees are credited back upon bulk order confirmation.' },
-  { n: '03', title: 'Agile Production Run (100–200+ pcs)', body: 'Mass manufacturing executed from 100–200 pcs stock runs (500 pcs custom tooling) under certified GMPC/ISO cleanroom standards with ΔE ≤ 0.5 colorimetric control.' },
+  { n: '03', title: 'Agile Production Run (500+ pcs)', body: 'Mass manufacturing executed from 500 pcs MOQ per SKU across stock packaging and custom tooling under certified GMPC/ISO cleanroom standards with ΔE ≤ 0.5 colorimetric control.' },
   { n: '04', title: 'Global QC & Market Dossier', body: 'Final pre-shipment quality audit with comprehensive documentation ready for US FDA and European CPNP import clearance.' }
 ];
 

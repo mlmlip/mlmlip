@@ -83,11 +83,11 @@ async function runTests() {
 
     const bodyText = String(capturedPayload!['text'] || '');
     assert.ok(!/[\u4e00-\u9fff]/.test(bodyText), 'Email body must contain zero Chinese chars');
-    assert.ok(bodyText.includes('500 pcs MOQ for custom mold tooling'));
+    assert.ok(bodyText.includes('500 pcs MOQ'));
     for (const expected of [
       'Beautychain Limited',
       '12–24 hours',
-      '100–200 pcs MOQ',
+      '500 pcs MOQ per SKU',
       '7-Day Rapid Sampling',
       'ISO 22716',
       'GMPC',

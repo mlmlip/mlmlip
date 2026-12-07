@@ -9,7 +9,7 @@ tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 
 500 pieces is where many factory quotations become misleading. A supplier may call it the MOQ, then disclose after formula approval that the decorated tube starts at 5,000 units, the applicator has a separate minimum, and the quoted price assumed a stock cap. Buyers comparing the best private label lip gloss manufacturers with low MOQ should ask whether the number refers to filling, packaging, or the complete finished unit. Those are rarely the same commitment. For end-to-end OEM/ODM execution and transparent unit pricing, visit our [lip gloss contract manufacturing](/lip-gloss-manufacturer/) hub.
 
-At mlmlip, the entry route runs on 2 tracks. A buyer can test market response with 100–200 pieces using available packaging and an existing formula-colour combination, subject to stock confirmation. The second route starts at a 500-piece filling MOQ per shade for a specially adjusted texture, with exclusive mould engineering available where the commercial plan supports the component commitment. New components usually require 3,000–5,000 units, so a 500-piece pilot normally uses stock packs rather than a newly tooled package.
+At mlmlip, the entry route runs on 2 tracks. A buyer can test market response with 500 pieces using available packaging and an existing formula-colour combination, subject to stock confirmation. The second route starts at a 500-piece filling MOQ per shade for a specially adjusted texture, with exclusive mould engineering available where the commercial plan supports the component commitment. New components usually require 3,000–5,000 units, so a 500-piece pilot normally uses stock packs rather than a newly tooled package.
 
 Sampling takes 7 working days from an approved brief. If the buyer selects an existing colour card and makes no significant texture change, we can usually reduce that to 3 working days. The sample fee is refunded in full against the commercial order, which keeps the development charge tied to a real purchasing decision rather than treated as a separate design expense. Buyers can review the [sample route](/samples) before sending references.
 
@@ -35,7 +35,7 @@ The table reflects typical mlmlip planning assumptions rather than a fixed promi
 
 | Commercial factor | Pilot batch | Standard private label | Full custom ODM |
 |---|---|---|---|
-| MOQ | 100–200 finished pieces with available formula and stock packaging; 500 pieces per shade for a specially adjusted fill | Usually 500 pieces per shade, with stock components reserved against availability | 500-piece filling MOQ per shade, while exclusive components or moulded packs usually require 3,000–5,000 units |
+| MOQ | 500 finished pieces with available formula and stock packaging; 500 pieces per shade for a specially adjusted fill | Usually 500 pieces per shade, with stock components reserved against availability | 500-piece filling MOQ per shade, while exclusive components or moulded packs usually require 3,000–5,000 units |
 | Pilot lead time | About 3 working days from an existing colour card or 7 working days from an approved custom brief | Usually 7 working days after the brief and reference are approved | Commonly 10–20 working days where mould drawings, pack trials, or additional compatibility work are required |
 | Mass production lead time | Usually 20–30 working days after approval when stock packs remain available | Usually 25–35 working days after sample sign-off and deposit | Commonly 45–60 working days, with another 4–5 weeks possible for bamboo-clad ABS caps |
 | Compliance documentation | Batch COA and relevant test records for the agreed market on a qualified commercial inquiry | Formula INCI support, MSDS, COA, and applicable test reports on a qualified commercial inquiry | Market-specific technical files supported with formula data, batch records, and agreed safety testing; external CPSR fees remain separately identified |
@@ -56,9 +56,9 @@ The word “organic” is not independently regulated as a cosmetic claim under 
 
 ## Frequently Asked Questions
 
-### Q: Can I really launch a private label lip gloss with only 100–200 pieces?
+### Q: Can I really launch a private label lip gloss with only 500 pieces?
 
-Yes, in some cases, but the 100–200-piece route uses available packaging and an existing formula-colour combination. It is intended for demand testing rather than unrestricted customization. A custom texture begins at a 500-piece filling MOQ per shade, while newly produced components usually start at 3,000–5,000 units. Stock quantities must be confirmed before mlmlip accepts the order.
+Yes. mlmlip supports a unified 500-piece MOQ per shade across both in-stock packaging combinations and custom texture pilots, whereas newly produced custom components usually start at 3,000–5,000 units. Stock quantities are confirmed before mlmlip accepts the order.
 
 ### Q: What should I compare among the best private label lip gloss manufacturers with low MOQ?
 
@@ -76,7 +76,7 @@ For a qualified commercial inquiry, documentation such as MSDS, COA, formula INC
 
 A lip gloss may be positioned around cosmetic conditioning, barrier hydration, or a moisturising skin-feel where the formula and claim file support that language. It should not be presented as treating disease or providing a medical result. Claim wording is reviewed against the formula, the target market, and available substantiation before the 500-piece production batch is released.
 
-A low-MOQ launch works best when commercial risk is divided rather than hidden. The 100–200-piece stock-pack route tests colour response and price acceptance; the 500-piece pilot adds a specially adjusted texture and Delta E control, while exclusive mould work proceeds against its real 3,000–5,000-unit component requirement. Buyers ready to define shade, fill volume, and sales market can submit the [online brief desk](/quote).
+A low-MOQ launch works best when commercial risk is divided rather than hidden. The unified 500-piece pilot supports both stock-pack colour validation and specially adjusted custom textures with Delta E control, while exclusive mould work proceeds against its real 3,000–5,000-unit component requirement. Buyers ready to define shade, fill volume, and sales market can submit the [online brief desk](/quote).
 
 Request either the “500-Piece Rapid Pilot Batch Sampling Protocol (Delta E <= 0.5 Color Precision Guarantee)” or the “2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper” through [WhatsApp +86 136 5238 0291](https://wa.me/8613652380291) or the [online quotation desk](/quote). The mlmlip team will respond against a qualified commercial brief and identify which 7-day sampling route applies.
 

@@ -14,7 +14,7 @@ export interface Category {
 }
 
 const commonSpecs = [
-  { label: 'Minimum order', value: '100–200 pcs Stock Packaging MOQ per SKU · 500 pcs Custom Mold Tooling & Bespoke Formulas' },
+  { label: 'Minimum order', value: '500 pcs MOQ per SKU (Stock Packaging & Custom Mold Tooling)' },
   { label: 'Sampling & Color', value: '7 business days · X-Rite D65 color match (ΔE ≤ 0.5) · 100% fee credited to bulk order' },
   { label: 'Customization', value: 'In-stock prestige library · bespoke formula rheology · logo decoration · custom tooling' },
   { label: 'Compliance', value: 'GMPC, ISO 22716, EU CPNP / CPSR support, US FDA MoCRA-ready documentation' },
@@ -26,11 +26,11 @@ export const categories: Category[] = [
     slug: 'lip-gloss-manufacturer',
     name: 'Lip Gloss',
     h1: 'Private Label Lip Gloss Manufacturer',
-    metaTitle: 'Private Label Lip Gloss Manufacturer | 100–200 pcs Low MOQ — MLM Lip',
+    metaTitle: 'Private Label Lip Gloss Manufacturer | 500 pcs Low MOQ — MLM Lip',
     metaDescription:
-      'Private label lip gloss manufacturer from 100–200 pcs stock MOQ (500 pcs custom mold). Non-sticky plumping & tinted formulas, 7-day ΔE ≤ 0.5 samples, ISO 22716 / FDA MoCRA / EU CPNP.',
+      'Private label lip gloss manufacturer from 500 pcs MOQ. Non-sticky plumping & tinted formulas, 7-day ΔE ≤ 0.5 samples, ISO 22716 / FDA MoCRA / EU CPNP.',
     intro:
-      'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 100–200 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
+      'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 500 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
     image: '/products/lipgloss-26-01.jpg',
     highlights: [
       'Clear, tinted, jelly, shimmer and plumping gloss concepts',
@@ -44,7 +44,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the minimum order quantity for private label lip gloss?',
-        a: '100–200 pcs per SKU for standard in-stock tubes and applicators, or 500 pcs per SKU for custom mold tooling and bespoke formulas. Different shades or SKUs can be combined in one project.'
+        a: '500 pcs per SKU across stock packaging and custom mold tooling. Different shades or SKUs can be combined in one project.'
       },
       {
         q: 'How long does lip gloss sampling take?',
@@ -72,9 +72,9 @@ export const categories: Category[] = [
     slug: 'lip-mud-manufacturer',
     name: 'Lip Mud & Velvet Tint',
     h1: 'Private Label Lip Mud & Velvet Tint Manufacturer',
-    metaTitle: 'Private Label Lip Mud & Velvet Tint Manufacturer | 100 MOQ',
+    metaTitle: 'Private Label Lip Mud & Velvet Tint Manufacturer | 500 MOQ',
     metaDescription:
-      'Wholesale lip mud & airy velvet tint contract manufacturer from 100 pcs MOQ (flexible 100-200 pcs). Transfer-proof matte textures, soft-blur pigments, 7-day samples. Get pricing.',
+      'Wholesale lip mud & airy velvet tint contract manufacturer from 500 pcs MOQ. Transfer-proof matte textures, soft-blur pigments, 7-day samples. Get pricing.',
     intro:
       'Weightless, soft-focus matte colour that blurs the lip line and wears comfortably all day. Lip mud and velvet tints are the format driving social-first beauty brands — we build yours from formula to component.',
     image: '/products/lip-mud-velvet-01.jpg',
@@ -90,7 +90,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the MOQ for custom lip mud?',
-        a: '100 pcs per SKU (flexible 100-200 pcs). You can launch several shades starting from 100 pcs each and scale the winners on reorder.'
+        a: '500 pcs per SKU. You can launch several shades starting from 500 pcs each and scale the winners on reorder.'
       },
       {
         q: 'Can you make a transfer-proof lip mud?',
@@ -106,9 +106,9 @@ export const categories: Category[] = [
     slug: 'lip-liner-manufacturer',
     name: 'Lip Liner',
     h1: 'Private Label Lip Liner Manufacturer',
-    metaTitle: 'OEM Cosmetic Lip Liner Pencil Manufacturer | 100 pcs MOQ',
+    metaTitle: 'OEM Cosmetic Lip Liner Pencil Manufacturer | 500 pcs MOQ',
     metaDescription:
-      'Custom waterproof lip liner pencil factory from 100 pcs MOQ (flexible 100-200 pcs). Cedarwood & twist mechanical barrels, smudge-proof formulas, 7-day samples. Inquire today.',
+      'Custom waterproof lip liner pencil factory from 500 pcs MOQ. Cedarwood & twist mechanical barrels, smudge-proof formulas, 7-day samples. Inquire today.',
     intro:
       'Precision lip liners that hold the contour and pair with your colour range. Cedarwood or twist-up mechanical barrels, sharpening format to order, shades matched to your lipsticks and tints.',
     image: '/products/lip-liner-collection-01.jpg',
@@ -124,7 +124,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the minimum order for custom lip liners?',
-        a: '100 pcs per SKU (flexible 100-200 pcs), the same as every other lip category we manufacture.'
+        a: '500 pcs per SKU, the same as every other lip category we manufacture.'
       },
       {
         q: 'Wooden or plastic lip liner — which should I choose?',
@@ -140,9 +140,9 @@ export const categories: Category[] = [
     slug: 'lipstick-manufacturer',
     name: 'Lipstick',
     h1: 'Private Label Lipstick Manufacturer',
-    metaTitle: 'Custom Lipstick Manufacturer | Bullet & Case OEM, 100 MOQ',
+    metaTitle: 'Custom Lipstick Manufacturer | Bullet & Case OEM, 500 MOQ',
     metaDescription:
-      'Custom bullet lipstick manufacturing with low 100 pcs MOQ (flexible 100-200 pcs). Velvet matte & satin formulas, luxury magnetic zamac cases, 7-day lab samples. Contact factory.',
+      'Custom bullet lipstick manufacturing with low 500 pcs MOQ. Velvet matte & satin formulas, luxury magnetic zamac cases, 7-day lab samples. Contact factory.',
     intro:
       'A bullet lipstick signals a serious brand. We cast velvet matte, satin and high-shine finishes in heavyweight cases — stock components from our library or bespoke tooling for an unmistakable silhouette.',
     image: '/products/bullet-lipstick-magnetic-01.jpg',
@@ -158,7 +158,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the MOQ for custom lipstick?',
-        a: '100 pcs per SKU (flexible 100-200 pcs) — the lowest minimum across all lip products we produce, so you can launch one bullet shade from 100 pcs and scale on reorder.'
+        a: '500 pcs per SKU — the lowest minimum across all lip products we produce, so you can launch one bullet shade from 500 pcs and scale on reorder.'
       },
       {
         q: 'How long does it take to get custom lipstick samples?',
@@ -182,11 +182,11 @@ export const categories: Category[] = [
     slug: 'lip-oil-manufacturer',
     name: 'Lip Oil',
     h1: 'Private Label Lip Oil Manufacturer',
-    metaTitle: 'Custom Lip Oil Manufacturer for Indie Brands | 100–200 pcs MOQ',
+    metaTitle: 'Custom Lip Oil Manufacturer for Indie Brands | 500 pcs MOQ',
     metaDescription:
-      'Custom peptide & botanical squalane lip oil manufacturer for indie brands. 100–200 pcs low MOQ stock packaging (500 pcs custom mold), cooling ceramic tips, 7-day samples, FDA MoCRA & EU CPNP.',
+      'Custom peptide & botanical squalane lip oil manufacturer for indie brands. 500 pcs low MOQ stock packaging (500 pcs custom mold), cooling ceramic tips, 7-day samples, FDA MoCRA & EU CPNP.',
     intro:
-      'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 100–200 pcs stock MOQ (500 pcs custom molds) with turnkey FDA MoCRA and EU CPNP labeling data.',
+      'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 500 pcs MOQ with turnkey FDA MoCRA and EU CPNP labeling data.',
     image: '/products/peptide-lip-oil-01.jpg',
     highlights: [
       'Squalane, jojoba and meadowfoam oil bases',
@@ -200,7 +200,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the MOQ for custom lip oil?',
-        a: '100 pcs per SKU (flexible 100-200 pcs). Launch two or three shades starting from 100 pcs and reorder the winner without holding heavy inventory.'
+        a: '500 pcs per SKU. Launch two or three shades starting from 500 pcs and reorder the winner without holding heavy inventory.'
       },
       {
         q: 'How long do custom lip oil samples take?',
@@ -220,7 +220,7 @@ export const categories: Category[] = [
       },
       {
         q: 'What do I need for FDA MoCRA and EU CPNP INCI labeling to sell custom lip oil?',
-        a: 'For the US, list ingredients in INCI descending order, show net contents in fl. oz. and mL, and include a domestic adverse-event contact alongside MoCRA facility registration and product listing. For the EU, your Responsible Person files CPNP notification under Regulation (EC) No 1223/2009 and places their name and address on the pack. Our lip oil ships with complete INCI breakdowns, batch codes, and stability data from 100–200 pcs MOQ.'
+        a: 'For the US, list ingredients in INCI descending order, show net contents in fl. oz. and mL, and include a domestic adverse-event contact alongside MoCRA facility registration and product listing. For the EU, your Responsible Person files CPNP notification under Regulation (EC) No 1223/2009 and places their name and address on the pack. Our lip oil ships with complete INCI breakdowns, batch codes, and stability data from 500 pcs MOQ.'
       }
     ]
   },
@@ -228,11 +228,11 @@ export const categories: Category[] = [
     slug: 'lip-mask-manufacturer',
     name: 'Lip Mask',
     h1: 'Private Label Lip Mask & Treatment Manufacturer',
-    metaTitle: 'EU CPNP Lip Mask Manufacturer (EC 1223/2009) | 100–200 pcs MOQ',
+    metaTitle: 'EU CPNP Lip Mask Manufacturer (EC 1223/2009) | 500 pcs MOQ',
     metaDescription:
-      'EU CPNP-compliant overnight lip mask manufacturer for European & UK brands. 100–200 pcs stock MOQ (500 pcs custom), CPSR Part A/B & PIF dossiers, ceramide & hyaluronic acid repair balms.',
+      'EU CPNP-compliant overnight lip mask manufacturer for European & UK brands. 500 pcs MOQ, CPSR Part A/B & PIF dossiers, ceramide & hyaluronic acid repair balms.',
     intro:
-      'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 100–200 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
+      'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 500 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
     image: '/products/barrier-lip-mask-jar-01.jpg',
     highlights: [
       'Overnight repair masks and daily barrier balms',
@@ -246,11 +246,11 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the minimum order for a private label lip mask?',
-        a: '100 pcs per SKU (flexible 100-200 pcs), identical to our other lip categories.'
+        a: '500 pcs per SKU, identical to our other lip categories.'
       },
       {
         q: 'Can I launch a mask as my second product?',
-        a: 'Yes — many brands launch one hero colour product first, then add a mask or treatment to build routine and repeat purchase. Both run at the same 100 pcs minimum.'
+        a: 'Yes — many brands launch one hero colour product first, then add a mask or treatment to build routine and repeat purchase. Both run at the same 500 pcs minimum.'
       },
       {
         q: 'Do you support claims like 24-hour hydration?',
@@ -258,7 +258,7 @@ export const categories: Category[] = [
       },
       {
         q: 'What do European brands need for an overnight lip mask: CPNP, CPSR Part A/B, PIF and stability testing?',
-        a: 'Under EU Regulation (EC) No 1223/2009, your EU Responsible Person must file CPNP notification before sale and maintain a Product Information File (PIF) with a completed CPSR (Part A safety information and Part B safety assessment). We supply CPSR Part A/B and PIF documentation alongside 12-week 45°C accelerated stability and USP 51/61 & ISO 11930 microbiology reports from 100–200 pcs stock MOQ (500 pcs custom).'
+        a: 'Under EU Regulation (EC) No 1223/2009, your EU Responsible Person must file CPNP notification before sale and maintain a Product Information File (PIF) with a completed CPSR (Part A safety information and Part B safety assessment). We supply CPSR Part A/B and PIF documentation alongside 12-week 45°C accelerated stability and USP 51/61 & ISO 11930 microbiology reports from 500 pcs MOQ.'
       }
     ]
   },
@@ -266,9 +266,9 @@ export const categories: Category[] = [
     slug: 'lip-balm-manufacturer',
     name: 'Lip Balm',
     h1: 'Private Label Lip Balm Manufacturer',
-    metaTitle: 'Private Label Lip Balm Manufacturer | 100 MOQ — MLM Lip',
+    metaTitle: 'Private Label Lip Balm Manufacturer | 500 MOQ — MLM Lip',
     metaDescription:
-      'Private label lip balm manufacturer from 100 pcs MOQ (flexible 100-200 pcs). Shea & ceramide treatment balms, stick/jar/tin formats, 7-day samples, GMPC/ISO 22716 compliant. Request quote.',
+      'Private label lip balm manufacturer from 500 pcs MOQ. Shea & ceramide treatment balms, stick/jar/tin formats, 7-day samples, GMPC/ISO 22716 compliant. Request quote.',
     intro:
       'Daily-care and treatment lip balms that anchor your brand in the customer\'s routine — nourishing shea and butter bases, ceramide and peptide actives, in stick, jar, squeeze tube or eco tin formats chosen from our packaging library or custom tooled for your brand.',
     image: '/products/anhydrous-lip-balm-01.jpg',
@@ -284,7 +284,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the minimum order quantity for private label lip balm?',
-        a: '100 pcs per SKU (flexible 100-200 pcs), the same accessible minimum across all lip categories we manufacture. Multiple flavours or shades can be combined in one project.'
+        a: '500 pcs per SKU, the same accessible minimum across all lip categories we manufacture. Multiple flavours or shades can be combined in one project.'
       },
       {
         q: 'How long do custom lip balm samples take?',

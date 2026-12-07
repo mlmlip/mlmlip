@@ -27,8 +27,8 @@ const compare = [
 const catalogItemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "Private Label Lip Cosmetics Catalog — 100–200 pcs Low MOQ",
-  description: "Browse 70+ OEM/ODM private label lip gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm formulas. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day ΔE ≤ 0.5 sampling.",
+  name: "Private Label Lip Cosmetics Catalog — 500 pcs MOQ",
+  description: "Browse 78 OEM/ODM private label lip gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm formulas. 500 pcs MOQ per SKU, 7-day ΔE ≤ 0.5 sampling.",
   numberOfItems: pageProducts.length,
   itemListElement: pageProducts.map((p, index) => ({
     "@type": "ListItem",
@@ -41,8 +41,8 @@ const catalogItemListSchema = {
 ---
 
 <BaseLayout
-  title={`OEM Lip Products | ${allProducts.length} Low MOQ 100–200 pcs Gloss, Lip Oil & EU CPNP Lip Mask`}
-  description={`Browse ${allProducts.length} private label lip formulas: gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm. 100–200 pcs stock MOQ (500 pcs custom), 7-day ΔE ≤ 0.5 samples.`}
+  title={`OEM Lip Products | ${allProducts.length} Formulas, 500 pcs MOQ — Gloss, Lip Oil & EU CPNP Lip Mask`}
+  description={`Browse ${allProducts.length} private label lip formulas: gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm. 500 pcs MOQ per SKU, 7-day ΔE ≤ 0.5 samples.`}
 >
   <script type="application/ld+json" set:html={JSON.stringify(catalogItemListSchema)} />
 
@@ -55,7 +55,7 @@ const catalogItemListSchema = {
       </h1>
       <p class="lead" style="max-width: 680px; font-size: 18px; margin-bottom: 24px;">
         Showing the latest {PAGE_SIZE} of {allProducts.length} private label formulations across lip gloss, peptide lip oil, EU CPNP-compliant lip mask, lip balm, and color formats.
-        Every SKU supports <strong>{site.moq} stock packaging MOQ</strong> (500 pcs custom mold tooling), 7-day ΔE ≤ 0.5 shade-matching, and full FDA MoCRA / EU CPNP dossiers.
+        Every SKU starts at <strong>{site.moq} MOQ</strong> across stock packaging and custom tooling, with 7-day ΔE ≤ 0.5 shade-matching and full FDA MoCRA / EU CPNP dossiers.
       </p>
 
       <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;">
@@ -149,7 +149,7 @@ const catalogItemListSchema = {
       <p class="eyebrow">Side by side</p>
       <h2>Compare the seven lip formats</h2>
       <p class="lead" style="max-width:600px;">
-        Tiered MOQ (100–200 pcs stock packaging / 500 pcs custom tooling), same 7-day sampling, same compliance — the difference is texture, packaging and who it wins.
+        Unified 500 pcs MOQ per SKU, same 7-day sampling, same compliance — the difference is texture, packaging and who it wins.
       </p>
       <div class="card gold-line table-responsive" style="margin-top:28px; padding:0;">
         <table style="width:100%; border-collapse:collapse; font-size:14px; min-width:680px;">
@@ -169,14 +169,14 @@ const catalogItemListSchema = {
                 <td style="padding:14px 18px; color:var(--ink-soft);">{c.finish}</td>
                 <td style="padding:14px 18px; color:var(--ink-soft);">{c.pack}</td>
                 <td style="padding:14px 18px; color:var(--ink-soft);">{c.best}</td>
-                <td style="padding:14px 18px; color:var(--plum); font-weight:600;">100–200 pcs Stock · 500 pcs Custom</td>
+                <td style="padding:14px 18px; color:var(--plum); font-weight:600;">500 pcs / SKU</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p class="note" style="margin-top:14px;">
-        All seven share the same 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day sampling, and GMPC + ISO + CPNP compliance — the format you pick is about your brand story, not a manufacturing constraint.
+        All seven share the same 500 pcs MOQ per SKU, 7-day sampling, and GMPC + ISO + CPNP compliance — the format you pick is about your brand story, not a manufacturing constraint.
       </p>
     </div>
   </section>
@@ -185,7 +185,7 @@ const catalogItemListSchema = {
     <div class="wrap">
       <h2>Not sure which format fits your idea?</h2>
       <p class="lead" style="max-width:640px">
-        Tell us the market (US FDA MoCRA or EU CPNP), target MOQ (100–200 pcs stock or 500 pcs custom mold), and how you want the product to feel. Explore our flagship OEM tracks or build your custom brief.
+        Tell us the market (US FDA MoCRA or EU CPNP), target volume (from 500 pcs per SKU), and how you want the product to feel. Explore our flagship OEM tracks or build your custom brief.
       </p>
       <div style="display:flex; flex-wrap:wrap; gap:12px;">
         <a class="btn" href="/lip-gloss-manufacturer/">Lip Gloss Manufacturer →</a>

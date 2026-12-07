@@ -7,9 +7,9 @@ tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---
 
 
-200 units can tell a startup whether buyers accept a shade, but they do not usually justify a dedicated filling run. That distinction causes trouble early. A buyer may request 100–200 finished units for a concept test, while the factory interprets the request as a production MOQ with custom components, decorated caps, and reserved line time. For brands scaling this product line, partnering with a dedicated [custom lip gloss manufacturer](/lip-gloss-manufacturer/) streamlines formulation, shade matching, and bulk filling.
+200 units can tell a startup whether buyers accept a shade, but they do not usually justify a dedicated filling run. That distinction causes trouble early. A buyer may request 500 finished units for a concept test, while the factory interprets the request as a production MOQ with custom components, decorated caps, and reserved line time. For brands scaling this product line, partnering with a dedicated [custom lip gloss manufacturer](/lip-gloss-manufacturer/) streamlines formulation, shade matching, and bulk filling.
 
-After 19 years on lip filling lines, our answer is fairly direct: selected 100–200-piece test programs are possible when they draw from an existing formula, an available colour, and stock packaging. They are useful for photography or limited consumer feedback. The formal pilot MOQ is 500 pieces per shade, and that is a filling MOQ rather than a packaging MOQ. Custom components usually begin at 3,000–5,000 units.
+After 19 years on lip filling lines, our answer is fairly direct: selected 500-piece test programs are possible when they draw from an existing formula, an available colour, and stock packaging. They are useful for photography or limited consumer feedback. The formal pilot MOQ is 500 pieces per shade, and that is a filling MOQ rather than a packaging MOQ. Custom components usually begin at 3,000–5,000 units.
 
 A buyer searching for a custom lip gloss low MOQ startup brand manufacturer should therefore ask two separate questions. The first is how few units the filling line can process without unstable fill control. The second is whether the required tube, cap, applicator, decoration, and carton are available at the same quantity. In most cases, packaging sets the commercial floor before formula production does.
 
@@ -37,7 +37,7 @@ The stock [sample route](/samples) includes a 5 ml or 6 ml round PETG tube with 
 
 PCR PETG can be specified at 30% or 50%. Clarity drops visibly at 50%, so a clear berry gloss may look less bright even when the filled formula matches Delta E <= 0.5. A refillable option uses an aluminium shell around a PP inner cup; the aluminium does not touch the formula.
 
-Bamboo-clad ABS caps need a separate supplier lead time of 4–5 weeks. In our experience, that cap is the single most common cause of a slipped launch date because buyers approve the appearance before confirming component availability. Standard screen printing, colour coating, and carton production should not be scheduled as if the bamboo supplier were holding stock. Related contract manufacturing parameters are detailed in our analysis of [Private Label Lip Gloss Manufacturer 100 Units Low MOQ](/blog/private-label-lip-gloss-manufacturer-100-units-low-moq/).
+Bamboo-clad ABS caps need a separate supplier lead time of 4–5 weeks. In our experience, that cap is the single most common cause of a slipped launch date because buyers approve the appearance before confirming component availability. Standard screen printing, colour coating, and carton production should not be scheduled as if the bamboo supplier were holding stock. Related contract manufacturing parameters are detailed in our analysis of [Private Label Lip Gloss Manufacturer 500 Units Low MOQ](/blog/private-label-lip-gloss-manufacturer-100-units-low-moq/).
 
 The stability program normally includes 12 weeks at 45 °C and 3 freeze-thaw cycles between -10 °C and 25 °C, with each stage held for 24 hours. Thermal shock adds 24 hours at 50 °C followed by 24 hours at -5 °C, repeated for 3 cycles. The inspection focuses on leakage and label lift as well as formula separation.
 
@@ -57,7 +57,7 @@ The commercial route should match the purpose of the first 500 units. This compa
 
 | Commercial criterion | Pilot batch | Standard private label | Full custom ODM |
 |---|---|---|---|
-| MOQ | 500 pieces per shade for a filling run; selected 100–200-piece tests use existing formula, colour, and stock packs | Usually 1,000–3,000 pieces per shade, subject to component inventory | Usually 3,000–5,000 pieces per shade because custom components and decoration set the floor |
+| MOQ | 500 pieces per shade for a filling run; selected 500-piece tests use existing formula, colour, and stock packs | Usually 1,000–3,000 pieces per shade, subject to component inventory | Usually 3,000–5,000 pieces per shade because custom components and decoration set the floor |
 | Pilot lead time | 3 working days from an existing colour card or 7 working days from an approved brief | Usually 7–12 working days after shade and pack selection | Commonly 15–25 working days where new fragrance, texture work, or compatibility screening is required |
 | Mass production lead time | Commonly 15–20 working days after approvals and component allocation | Usually 20–30 working days after artwork and formula approval | Usually 35–50 working days, excluding tooling or the separate 4–5-week bamboo-cap supply window |
 | Compliance documentation | Batch COA, MSDS, basic test reports, and ingredient information on qualified commercial inquiry | Pilot documentation plus stability support and market-specific label data | Full technical file support for CPSR, CPNP, MoCRA records, and agreed market testing |
@@ -66,9 +66,9 @@ The commercial route should match the purpose of the first 500 units. This compa
 
 ## Frequently Asked Questions
 
-### Q: Can a startup order only 100–200 pieces of custom lip gloss?
+### Q: Can a startup order only 500 pieces of custom lip gloss?
 
-A 100–200-piece run is possible only in a restricted test program using an existing formula, available colour, and stock packaging. It is not the normal filling MOQ. The repeatable pilot starts at 500 pieces per shade, while dedicated packaging generally begins at 3,000–5,000 units.
+A 500-piece run is possible only in a restricted test program using an existing formula, available colour, and stock packaging. It is not the normal filling MOQ. The repeatable pilot starts at 500 pieces per shade, while dedicated packaging generally begins at 3,000–5,000 units.
 
 ### Q: What should I ask a custom lip gloss low MOQ startup brand manufacturer before paying for samples?
 

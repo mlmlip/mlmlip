@@ -24,7 +24,7 @@ Audience: B2B buyers in North America and Europe sourcing custom lip gloss, lip 
 
 A paragraph with no number or proper noun in it is a failed paragraph.
 
-*Sampling* — 7 working days from approved brief, 3 days off an existing colour card; pilot MOQ 100 pcs per shade (flexible 100-200 pcs), and that is a filling MOQ, not a packaging MOQ (custom components usually start at 3,000-5,000 units, so a 100-200 pc pilot runs in stock library packs); sample fee refunded against the order.
+*Sampling* — 7 working days from approved brief, 3 days off an existing colour card; pilot MOQ 500 pcs per shade, and that is a filling MOQ, not a packaging MOQ (custom components usually start at 3,000-5,000 units, so a 500 pc pilot runs in stock library packs); sample fee refunded against the order.
 
 *Tolerances* — fill weight +/-3% on a 6 ml gloss, with the declared net content holding at the lower bound; shade match Delta E <= 0.5 under D65 at approval, widening to Delta E <= 1.0 between production batches.
 
@@ -69,7 +69,7 @@ The structural gate reads these headings literally, so they must appear exactly 
   - Anchor: "..." -> /quote/
   -->
   ```
-- Close with a CTA paragraph in prose: WhatsApp +86 136 5238 0291 (https://wa.me/8613652380291) or /quote/, offering the 100–200 pcs stock / 500-piece custom pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
+- Close with a CTA paragraph in prose: WhatsApp +86 136 5238 0291 (https://wa.me/8613652380291) or /quote/, offering the 500-piece pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
 
 ## 6. Prohibitions
 
