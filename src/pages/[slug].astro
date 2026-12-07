@@ -43,13 +43,29 @@ const serviceSchema = {
     url: site.domain
   },
   areaServed: ['United States', 'Canada', 'United Kingdom', 'France', 'Germany', 'Spain', 'Italy'],
-  offers: {
-    '@type': 'Offer',
-    priceSpecification: {
-      '@type': 'PriceSpecification',
-      description: 'Minimum order 100 pcs per SKU (flexible 100-200 pcs)'
+  offers: [
+    {
+      '@type': 'Offer',
+      name: `Standard Stock Packaging ${category.name} OEM/ODM`,
+      description: '100–200 pcs MOQ per SKU for standard in-stock packaging with 7-day rapid sampling (ΔE ≤ 0.5, 100% credited).',
+      eligibleQuantity: {
+        '@type': 'QuantitativeValue',
+        minValue: 100,
+        maxValue: 200,
+        unitCode: 'C62'
+      }
+    },
+    {
+      '@type': 'Offer',
+      name: `Custom Mold Tooling & Bespoke ${category.name} OEM/ODM`,
+      description: '500 pcs MOQ per SKU for custom mold tooling and proprietary formulations, with EU CPNP / CPSR & US FDA MoCRA dossiers.',
+      eligibleQuantity: {
+        '@type': 'QuantitativeValue',
+        minValue: 500,
+        unitCode: 'C62'
+      }
     }
-  }
+  ]
 };
 ---
 

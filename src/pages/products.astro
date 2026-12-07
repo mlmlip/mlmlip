@@ -14,12 +14,12 @@ const pageProducts = allProducts.slice(0, PAGE_SIZE);
 const countForSlug = (slug: string) => productsCatalog.filter((p) => p.categorySlug === slug).length;
 
 const compare = [
-  { format: "Lip Gloss", finish: "High-shine, sheer, jelly, shimmer", pack: "Acrylic tube + doe-foot", best: "DTC, TikTok, viral launches", href: "/lip-gloss-manufacturer/" },
+  { format: "Lip Gloss", finish: "High-shine, sheer, jelly, multi-chrome pearl", pack: "Acrylic tube + doe-foot", best: "DTC, TikTok, viral launches", href: "/lip-gloss-manufacturer/" },
   { format: "Lip Mud", finish: "Soft-focus matte, velvet", pack: "Tube, jar, cushion compact", best: "K-beauty, matte lovers", href: "/lip-mud-manufacturer/" },
   { format: "Lip Liner", finish: "Matte, waterproof, precise", pack: "Wood barrel, twist-up", best: "Contour, shade pairing", href: "/lip-liner-manufacturer/" },
   { format: "Lipstick", finish: "Matte, satin, cream, shine", pack: "Zamac, aluminum, custom case", best: "Prestige, retail counter", href: "/lipstick-manufacturer/" },
-  { format: "Lip Oil", finish: "Glass-shine, treatment", pack: "Tube, ceramic-tip, roller", best: "Skinified, treatment-led", href: "/lip-oil-manufacturer/" },
-  { format: "Lip Mask", finish: "Balm, overnight repair", pack: "Jar, squeeze tube", best: "Night care, barrier repair", href: "/lip-mask-manufacturer/" },
+  { format: "Lip Oil", finish: "Glass-shine, peptide & squalane", pack: "Tube, cooling ceramic-tip, roller", best: "Skinified, treatment-led", href: "/lip-oil-manufacturer/" },
+  { format: "Lip Mask", finish: "Ceramide & HA overnight repair (EU CPNP)", pack: "Jar, squeeze tube", best: "Night care, EU/US retail", href: "/lip-mask-manufacturer/" },
   { format: "Lip Balm", finish: "Shea & ceramide treatment", pack: "Stick, jar, eco tin", best: "Daily care, repeat purchase", href: "/lip-balm-manufacturer/" }
 ];
 
@@ -27,8 +27,8 @@ const compare = [
 const catalogItemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "Private Label Lip Cosmetics Catalog",
-  description: "Browse 60+ OEM/ODM private label lip formulas across 7 categories: gloss, mud, oil, lipstick, liner, mask & lip balm. 100–200 pcs stock MOQ (500 pcs custom tooling).",
+  name: "Private Label Lip Cosmetics Catalog — 100–200 pcs Low MOQ",
+  description: "Browse 70+ OEM/ODM private label lip gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm formulas. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day ΔE ≤ 0.5 sampling.",
   numberOfItems: pageProducts.length,
   itemListElement: pageProducts.map((p, index) => ({
     "@type": "ListItem",
@@ -41,8 +41,8 @@ const catalogItemListSchema = {
 ---
 
 <BaseLayout
-  title={`OEM Lip Products | ${allProducts.length} Formulas, 7 Categories, 100–200 pcs MOQ`}
-  description={`Browse ${allProducts.length} private label lip formulas: gloss, lip mud, lip oil, lipstick, liner, mask & lip balm. 100–200 pcs stock MOQ (500 pcs custom tooling), 7-day sampling.`}
+  title={`OEM Lip Products | ${allProducts.length} Low MOQ 100–200 pcs Gloss, Lip Oil & EU CPNP Lip Mask`}
+  description={`Browse ${allProducts.length} private label lip formulas: gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm. 100–200 pcs stock MOQ (500 pcs custom), 7-day ΔE ≤ 0.5 samples.`}
 >
   <script type="application/ld+json" set:html={JSON.stringify(catalogItemListSchema)} />
 
@@ -54,8 +54,8 @@ const catalogItemListSchema = {
         Custom Lip Formulations & Finished Products
       </h1>
       <p class="lead" style="max-width: 680px; font-size: 18px; margin-bottom: 24px;">
-        Showing the latest {PAGE_SIZE} of {allProducts.length} private label formulations.
-        Every SKU supports full shade-matching, custom scent/flavoring, and bespoke component tooling from {site.moq} per SKU.
+        Showing the latest {PAGE_SIZE} of {allProducts.length} private label formulations across lip gloss, peptide lip oil, EU CPNP-compliant lip mask, lip balm, and color formats.
+        Every SKU supports <strong>{site.moq} stock packaging MOQ</strong> (500 pcs custom mold tooling), 7-day ΔE ≤ 0.5 shade-matching, and full FDA MoCRA / EU CPNP dossiers.
       </p>
 
       <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;">
@@ -184,11 +184,16 @@ const catalogItemListSchema = {
   <section style="background:var(--blush-soft)">
     <div class="wrap">
       <h2>Not sure which format fits your idea?</h2>
-      <p class="lead" style="max-width:600px">
-        Tell us the market, price point and how you want the product to feel. We will recommend the format,
-        packaging and shade direction that gets there fastest.
+      <p class="lead" style="max-width:640px">
+        Tell us the market (US FDA MoCRA or EU CPNP), target MOQ (100–200 pcs stock or 500 pcs custom mold), and how you want the product to feel. Explore our flagship OEM tracks or build your custom brief.
       </p>
-      <a class="btn" href="/quote/">Build your brief</a>
+      <div style="display:flex; flex-wrap:wrap; gap:12px;">
+        <a class="btn" href="/lip-gloss-manufacturer/">Lip Gloss Manufacturer →</a>
+        <a class="btn ghost" href="/lip-balm-manufacturer/">Lip Balm Manufacturer →</a>
+        <a class="btn ghost" href="/lip-oil-manufacturer/">Lip Oil Manufacturer →</a>
+        <a class="btn ghost" href="/lip-mask-manufacturer/">EU CPNP Lip Mask →</a>
+        <a class="btn ghost" href="/quote/">Build your brief</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

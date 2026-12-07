@@ -60,9 +60,10 @@ const relatedProducts = productsCatalog
       }
     },
     additionalProperty: [
-      { "@type": "PropertyValue", name: "MOQ", value: "100 pcs (flexible 100-200 pcs)" },
-      { "@type": "PropertyValue", name: "Lead Time", value: "7 days for samples" },
-      { "@type": "PropertyValue", name: "Certifications", value: "GMPC, ISO22716, CPNP, FDA, MoCRA" },
+      { "@type": "PropertyValue", name: "MOQ", value: "100–200 pcs Stock Packaging MOQ (500 pcs Custom Mold Tooling)" },
+      { "@type": "PropertyValue", name: "Lead Time", value: "7 business days for samples; 15–25 business days bulk" },
+      { "@type": "PropertyValue", name: "Color Accuracy", value: "Delta E <= 0.5 (X-Rite D65 spectrophotometer)" },
+      { "@type": "PropertyValue", name: "Certifications", value: "ISO 22716:2007, GMPC, EU CPNP / CPSR Part A & B, US FDA MoCRA" },
       { "@type": "PropertyValue", name: "Shade Count", value: product.shadeCount.toString() },
       { "@type": "PropertyValue", name: "Viscosity", value: product.formulaSpecs.viscosity },
       { "@type": "PropertyValue", name: "Key Actives", value: product.formulaSpecs.actives },
@@ -164,7 +165,7 @@ const relatedProducts = productsCatalog
           </div>
 
           <p class="note" style="margin: 0; font-size: 13px; color: var(--ink-soft);">
-            ✓ Sample fee 100% credited to bulk order &nbsp;·&nbsp; ✓ Free shade matching &nbsp;·&nbsp; ✓ ISO 22716 Cleanroom
+            ✓ 100–200 pcs stock MOQ (500 pcs custom mold) &nbsp;·&nbsp; ✓ Sample fee 100% credited &nbsp;·&nbsp; ✓ EU CPNP &amp; US FDA MoCRA dossiers &nbsp;·&nbsp; <a href={`/${product.categorySlug}/`} style="color: var(--burgundy); font-weight: 600; text-decoration: underline;">Full {product.category} OEM Specs &rarr;</a>
           </p>
         </div>
       </div>

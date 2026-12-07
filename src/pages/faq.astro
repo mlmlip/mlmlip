@@ -19,8 +19,12 @@ const faqCategories: FAQCategory[] = [
     "category": "Orders & Production",
     "items": [
       {
-        "q": "What is the minimum order quantity (MOQ) for lip cosmetics?",
-        "a": "Our standard minimum order quantity is flexible from 100-200 pcs per shade across all lip cosmetic categories, including lip gloss, lip mud, lip oil, lipstick, lip liner, and lip mask. This accessible threshold allows emerging beauty brands to test commercial collections without holding heavy capital or facing inventory write-offs."
+        "q": "What is the minimum order quantity (MOQ) for private label lip gloss, lip oil, and lip masks?",
+        "a": "Our standard stock packaging MOQ is 100–200 pcs per SKU across all seven lip cosmetic categories: lip gloss, peptide lip oil, velvet lip mud, bullet lipstick, lip liner, lip balm, and overnight lip mask. Custom mold tooling and bespoke proprietary formulations start at 500 pcs per SKU (4–8 weeks mold lead time). This dual-track threshold lets emerging beauty brands test shades at low capital risk and scale into exclusive hardware."
+      },
+      {
+        "q": "Can indie brands order private label lip gloss at 100–200 pcs per SKU, and how does that differ from 500 pcs custom mold MOQ?",
+        "a": "Yes. Standard stock packaging private label lip gloss starts at 100–200 pcs per SKU using existing tubes and applicators with customized shade, fragrance, and logo decoration. Custom mold tooling and bespoke formulas have an MOQ of 500 pcs per SKU (4–8 weeks mold lead time). Sampling takes 7 business days matched to Delta E <= 0.5 under an X-Rite D65 spectrophotometer, with 100% of sample fees credited toward bulk production. Indicative stock pricing is USD 1.20–1.80 per unit on selected runs (full range USD 0.85–3.60 depending on volume and components)."
       },
       {
         "q": "How long does sample development take?",
@@ -49,7 +53,11 @@ const faqCategories: FAQCategory[] = [
       },
       {
         "q": "What lip cosmetics formats do you manufacture?",
-        "a": "We engineer six core lip cosmetic formats: high-shine lip gloss, soft-blur velvet lip mud, long-wear lip tint, precision glide lip liner pencils, nourishing botanical lip balm, and intensive overnight lip mask treatments. All formulations are filled across semi-automated or automated lines tailored to specific bulk viscosities."
+        "a": "We engineer seven core lip cosmetic formats: high-shine lip gloss, custom peptide & botanical squalane lip oil, soft-blur velvet lip mud, bullet lipstick, precision glide lip liner pencils, nourishing anhydrous lip balm, and EU CPNP-compliant overnight lip mask treatments. All formulations are filled across semi-automated or automated ISO 22716 cleanroom lines tailored to specific bulk viscosities."
+      },
+      {
+        "q": "What should indie brands know when choosing a custom private label lip oil manufacturer?",
+        "a": "Check viscosity control, applicator pairing, and regulatory support. Our lip oil is formulated at 2,000–3,000 mPa·s for a cushioned, non-sticky glass shine using botanical squalane, jojoba esters, and tripeptides, paired with oversized doe-foot or cooling cryo-alloy/ceramic applicators. Stock packaging MOQ is 100–200 pcs per SKU (500 pcs for custom molds/formulas). We supply full INCI data for labeling, US FDA MoCRA facility registration and product listing support, and EU CPNP notification dossiers under Regulation (EC) No 1223/2009."
       },
       {
         "q": "Do you offer vegan and cruelty-free formulations?",
@@ -79,6 +87,10 @@ const faqCategories: FAQCategory[] = [
       {
         "q": "Can you handle EU CPNP notifications?",
         "a": "Yes. We prepare turn-key regulatory dossiers required for European Cosmetic Product Notification Portal (CPNP) filing. Our team provides complete Product Information Files (PIF), full INCI quantitative declarations, safety data sheets (MSDS), toxicological assessments, and CPSR support to ensure frictionless customs entry throughout the European Union and UK."
+      },
+      {
+        "q": "Do you manufacture EU CPNP-compliant overnight lip masks for European brands, and what is the MOQ?",
+        "a": "Yes. Overnight lip masks are available from 100–200 pcs per SKU in stock packaging (500 pcs per SKU for custom molds or bespoke formulas). For European brands under Regulation (EC) No 1223/2009, we supply CPSR Part A and Part B and the PIF dossier required by your EU Responsible Person for CPNP notification. Our ceramide 3:1:1, hyaluronic acid microsphere, and shea/murumuru butter formulas undergo 12-week 45°C accelerated stability validation and USP 51/61 & ISO 11930 microbiology testing inside ISO 22716:2007 GMPC cleanrooms."
       },
       {
         "q": "What heavy metal testing standards do you follow?",
@@ -131,8 +143,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="FAQ | Private Label Lip Cosmetics Manufacturing — MLM Lip"
-  description="B2B lip cosmetics FAQ: 100 pcs flexible MOQ per shade, 7-day lab sampling, 3-4 week lead time, ISO 22716 / FDA MoCRA / EU CPNP compliance, and AQL 1.5 QC standard."
+  title="FAQ | Low MOQ 100–200 pcs Lip Gloss, Lip Oil & EU CPNP Lip Mask OEM — MLM Lip"
+  description="B2B lip cosmetics FAQ: 100–200 pcs low MOQ stock packaging (500 pcs custom mold), custom peptide lip oil, EU CPNP/CPSR lip mask compliance, 7-day samples (ΔE ≤ 0.5)."
 >
 
   <section>
@@ -171,11 +183,12 @@ const faqSchema = {
           Send us your target shade, active ingredients, or packaging benchmark. Our senior cosmetic engineers respond with precise technical feasibility and tiered volume pricing from {site.moq} per shade.
         </p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-          <a class="btn" href="/contact/">Contact Formulation Team</a>
+          <a class="btn" href="/lip-gloss-manufacturer/">Explore Lip Gloss OEM &rarr;</a>
+          <a class="btn ghost" href="/lip-balm-manufacturer/">Explore Lip Balm OEM &rarr;</a>
           <a class="btn ghost" href="/samples/">Request Physical Samples</a>
         </div>
       </div>
     </div>
   </section>
-<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faqCategories.flatMap(c=>c.items).map(f=>({ "@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))})} />
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 </BaseLayout>

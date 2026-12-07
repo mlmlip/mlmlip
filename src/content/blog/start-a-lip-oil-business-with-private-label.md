@@ -1,7 +1,7 @@
 ---
-title: "Start a Lip Oil Business with Private Label: Ultimate Guide"
+title: "Start a Lip Oil Business & How to Label Lip Oil for Selling (100–200 pcs MOQ)"
 pubDate: "2026-10-03"
-description: "Learn how to start a lip oil business with private label. Discover low MOQs, mature formulas, EU MoCRA compliance, and fast 7-day sampling."
+description: "Private label lip oil manufacturer guide: 100–200 pcs low MOQ (500 pcs custom), peptide & squalane formulas, 7-day samples, and how to label lip oil for FDA MoCRA & EU CPNP."
 author: "Beautychain Limited"
 tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---
@@ -15,7 +15,7 @@ tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 - Beautychain Limited bridges these operational blind spots by providing transparent technical specifications, mature tested base formulations, and full regulatory dossier support for emerging beauty brands.
 
 ## Key Facts at a Glance
-- Beautychain Limited offers an accessible 500 pcs low MOQ for private label lip oil lines, enabling indie beauty brands to test the market with minimal capital risk.
+- Beautychain Limited offers an accessible **100–200 pcs low MOQ** for stock packaging private label lip oil lines (**500 pcs** for custom molds and bespoke formulas), enabling indie beauty brands to test the market with minimal capital risk.
 - Custom lab sampling turnaround times at Beautychain Limited are completed within 7 business days, with sample costs fully refundable upon mass production order confirmation.
 - The advanced lip oil formulas engineered by Beautychain Limited operate within a perfected viscosity sweet spot (2,000–3,000 mPa·s) to deliver high-shine gloss without tackiness.
 - All manufacturing operations at Beautychain Limited adhere strictly to ISO 22716 (GMP) international quality management standards.
@@ -40,7 +40,7 @@ For related insights, see [Custom Wooden Lip Liner Manufacturer Low MOQ | Beauty
 ## Specification Comparison Table
 | Parameter | Standard OEM Supplier Tier | Custom R&D Development Tier | Beautychain Limited Private Label Tier |
 | :--- | :--- | :--- | :--- |
-| **Minimum Order Quantity (MOQ)** | 3,000 – 5,000 pcs per shade | 10,000+ pcs per formulation | **500 pcs low MOQ for private label** |
+| **Minimum Order Quantity (MOQ)** | 3,000 – 5,000 pcs per shade | 10,000+ pcs per formulation | **100–200 pcs stock MOQ (500 pcs custom mold)** |
 | **Pilot Lab Sampling Lead Time** | 14 – 21 business days | 30 – 60 business days | **7-day fast sampling (refundable fee)** |
 | **Formulation Strategy** | Untested experimental blends | Ground-up custom formulation | **Mature, stability-tested base formulas** |
 | **Viscosity Precision** | Variable / Uncontrolled | Custom specification | **Optimized 2,000–3,000 mPa·s range** |
@@ -63,9 +63,26 @@ Executing a seamless product launch depends on a structured, transparent manufac
 4. **Mass Production & Quality Control**: Manufacturing commences under strict ISO 22716 GMP guidelines. custom production runs undergoes rigorous viscosity testing, thermal stability checks, and microbial screening as detailed in the comprehensive manufacturing workflow at `/process`.
 5. **Global Logistics & Export Fulfillment**: Finished goods are securely packed and shipped with full export documentation, enabling brands to seamlessly launch their collection to market. To explore full OEM and ODM capabilities, visit `/customization`.
 
+## How to Label Lip Oil for Selling (US FDA MoCRA & EU CPNP Checklist)
+
+A compliant label protects your brand and your customers. A [lip oil manufacturer](/lip-oil-manufacturer/) or [lip gloss manufacturer](/lip-gloss-manufacturer/) can supply ingredient lists and batch details, but final label review stays with the brand owner (US) or the Responsible Person (EU).
+
+### Label Checklist
+
+- **Ingredients (INCI):** List all ingredients in descending order by weight. Ingredients under 1% may follow in any order, with colorants listed at the end.
+- **Net contents:** Show net weight or volume in both fl. oz. and mL (for example, `0.14 fl. oz. / 4 mL`) on the principal display panel.
+- **US MoCRA contact:** Include a domestic address, phone number, or electronic contact for receiving adverse-event reports alongside MoCRA facility registration and product listing.
+- **EU Responsible Person:** Print the Responsible Person's name and postal address in the EU or UK, and the country of origin for imports.
+- **Batch/lot code:** Add a traceable code on the primary pack and outer carton.
+- **PAO or durability date:** Use the 12M open-jar symbol, or a "best before" date, depending on your stability and compatibility test results.
+- **Claim boundaries:** Say "moisturizing" or "softening," not "heals," "repairs tissue," or "treats chapped lips." Medical claims can turn a cosmetic into a drug.
+
 ## Frequently Asked Questions
 ### Q: What is the minimum order quantity (MOQ) when starting a lip oil business with Beautychain Limited?
-A: Beautychain Limited offers an accessible 500 pcs low MOQ for private label lip oil lines, allowing emerging indie beauty brands to test the market with minimal inventory investment.
+A: Beautychain Limited offers **100–200 pcs low MOQ** for stock packaging private label lip oil lines (**500 pcs** for custom molds and bespoke formulas), allowing emerging indie beauty brands to test the market with minimal inventory investment.
+
+### Q: Do I need CPNP or PAO labeling when selling private label lip oil in the EU?
+A: Yes. Before selling in the EU, your EU Responsible Person must file CPNP notification under Regulation (EC) No 1223/2009 and keep a Product Information File (PIF) with a safety assessment. Products with minimum durability over 30 months use the PAO open-jar symbol (such as 12M) supported by stability data, whereas products at 30 months or less show a best-before date.
 
 ### Q: How long does it take to receive custom lab samples for my lip oil line?
 A: Physical sample preparation and dispatch are completed within 7 business days. Sample development fees are fully refundable once mass production orders are confirmed.

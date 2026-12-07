@@ -24,8 +24,8 @@ export const cases: CaseItem[] = [
       { label: 'Market', value: 'North America' }
     ],
     links: [
-      { label: 'Request shade card', href: '/contact' },
-      { label: 'See full range', href: '/products' }
+      { label: 'Explore Lip Gloss OEM', href: '/lip-gloss-manufacturer/' },
+      { label: 'See full range', href: '/products/' }
     ]
   },
   {
@@ -40,7 +40,8 @@ export const cases: CaseItem[] = [
       { label: 'Market', value: 'DTC / TikTok' }
     ],
     links: [
-      { label: 'Request sample', href: '/contact' }
+      { label: 'Explore Lip Gloss OEM', href: '/lip-gloss-manufacturer/' },
+      { label: 'Request sample', href: '/samples/' }
     ]
   },
   {
@@ -55,7 +56,8 @@ export const cases: CaseItem[] = [
       { label: 'Market', value: 'United States' }
     ],
     links: [
-      { label: 'Request sample', href: '/contact' }
+      { label: 'Explore Lip Gloss OEM', href: '/lip-gloss-manufacturer/' },
+      { label: 'Request sample', href: '/samples/' }
     ]
   },
   {
@@ -87,7 +89,8 @@ export const cases: CaseItem[] = [
       { label: 'Deliverable', value: 'Set + display' }
     ],
     links: [
-      { label: 'Start your project', href: '/contact' }
+      { label: 'Explore Lip Gloss OEM', href: '/lip-gloss-manufacturer/' },
+      { label: 'Explore Lip Balm OEM', href: '/lip-balm-manufacturer/' }
     ]
   },
   {

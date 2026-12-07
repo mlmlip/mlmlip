@@ -26,11 +26,11 @@ export const categories: Category[] = [
     slug: 'lip-gloss-manufacturer',
     name: 'Lip Gloss',
     h1: 'Private Label Lip Gloss Manufacturer',
-    metaTitle: 'Private Label Lip Gloss Manufacturer | 100 MOQ — MLM Lip',
+    metaTitle: 'Private Label Lip Gloss Manufacturer | 100–200 pcs Low MOQ — MLM Lip',
     metaDescription:
-      'Private label lip gloss manufacturer from 100 pcs MOQ (flexible 100-200 pcs). Non-sticky plumping & tinted formulas, custom tubes, 7-day samples, FDA compliant. Request quote.',
+      'Private label lip gloss manufacturer from 100–200 pcs stock MOQ (500 pcs custom mold). Non-sticky plumping & tinted formulas, 7-day ΔE ≤ 0.5 samples, ISO 22716 / FDA MoCRA / EU CPNP.',
     intro:
-      'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional shimmer. Tube, cap and applicator chosen from our packaging library, or tooled exclusively for your brand.',
+      'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 100–200 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
     image: '/products/lipgloss-26-01.jpg',
     highlights: [
       'Clear, tinted, jelly, shimmer and plumping gloss concepts',
@@ -44,7 +44,7 @@ export const categories: Category[] = [
     faqs: [
       {
         q: 'What is the minimum order quantity for private label lip gloss?',
-        a: '100 pcs per SKU (flexible 100-200 pcs), the same accessible minimum across every lip category we manufacture. Different shades or SKUs can be combined in one project.'
+        a: '100–200 pcs per SKU for standard in-stock tubes and applicators, or 500 pcs per SKU for custom mold tooling and bespoke formulas. Different shades or SKUs can be combined in one project.'
       },
       {
         q: 'How long does lip gloss sampling take?',
@@ -182,11 +182,11 @@ export const categories: Category[] = [
     slug: 'lip-oil-manufacturer',
     name: 'Lip Oil',
     h1: 'Private Label Lip Oil Manufacturer',
-    metaTitle: 'Plumping Lip Oil Factory & OEM Manufacturer | 100 pcs MOQ',
+    metaTitle: 'Custom Lip Oil Manufacturer for Indie Brands | 100–200 pcs MOQ',
     metaDescription:
-      'Direct peptide & plumping lip oil manufacturing from 100 pcs MOQ (flexible 100-200 pcs). Botanical squalane formulas, cooling ceramic tips, 7-day samples. Get an instant quote.',
+      'Custom peptide & botanical squalane lip oil manufacturer for indie brands. 100–200 pcs low MOQ stock packaging (500 pcs custom mold), cooling ceramic tips, 7-day samples, FDA MoCRA & EU CPNP.',
     intro:
-      'Lip care and colour in one: botanical squalane bases, peptide and ceramide actives, finished with a cushioned, glass-like shine. The format that turns a makeup brand into a routine brand.',
+      'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 100–200 pcs stock MOQ (500 pcs custom molds) with turnkey FDA MoCRA and EU CPNP labeling data.',
     image: '/products/peptide-lip-oil-01.jpg',
     highlights: [
       'Squalane, jojoba and meadowfoam oil bases',
@@ -216,7 +216,11 @@ export const categories: Category[] = [
       },
       {
         q: 'How do lip oils differ from lip gloss in production?',
-        a: 'Oil bases need different filling and viscosity handling than gloss. Both are produced in-house, so we advise on the right base and component for your target feel and price point.'
+        a: 'Oil bases need different filling and viscosity handling (2,000–3,000 mPa·s) than gloss. Both are produced in-house, so we advise on the right base and component for your target feel and price point.'
+      },
+      {
+        q: 'What do I need for FDA MoCRA and EU CPNP INCI labeling to sell custom lip oil?',
+        a: 'For the US, list ingredients in INCI descending order, show net contents in fl. oz. and mL, and include a domestic adverse-event contact alongside MoCRA facility registration and product listing. For the EU, your Responsible Person files CPNP notification under Regulation (EC) No 1223/2009 and places their name and address on the pack. Our lip oil ships with complete INCI breakdowns, batch codes, and stability data from 100–200 pcs MOQ.'
       }
     ]
   },
@@ -224,11 +228,11 @@ export const categories: Category[] = [
     slug: 'lip-mask-manufacturer',
     name: 'Lip Mask',
     h1: 'Private Label Lip Mask & Treatment Manufacturer',
-    metaTitle: 'Lip Mask & Butter ODM Manufacturer | 100 MOQ — MLM Lip',
+    metaTitle: 'EU CPNP Lip Mask Manufacturer (EC 1223/2009) | 100–200 pcs MOQ',
     metaDescription:
-      'Private label lip mask & repair butter ODM from 100 pcs MOQ (flexible 100-200 pcs). Rich ceramide barrier balms, 7-day custom lab sampling, FDA/CPNP compliant. Request a quote.',
+      'EU CPNP-compliant overnight lip mask manufacturer for European & UK brands. 100–200 pcs stock MOQ (500 pcs custom), CPSR Part A/B & PIF dossiers, ceramide & hyaluronic acid repair balms.',
     intro:
-      'Overnight and daily-care lip treatments that extend your brand into the customer’s routine. Rich butter and ceramide formulas in jars or soft-touch tubes, scented and positioned to your brief.',
+      'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 100–200 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
     image: '/products/barrier-lip-mask-jar-01.jpg',
     highlights: [
       'Overnight repair masks and daily barrier balms',
@@ -251,6 +255,10 @@ export const categories: Category[] = [
       {
         q: 'Do you support claims like 24-hour hydration?',
         a: 'We can formulate and document for substantiated hydration claims, and provide the supporting batch and stability documentation for your market.'
+      },
+      {
+        q: 'What do European brands need for an overnight lip mask: CPNP, CPSR Part A/B, PIF and stability testing?',
+        a: 'Under EU Regulation (EC) No 1223/2009, your EU Responsible Person must file CPNP notification before sale and maintain a Product Information File (PIF) with a completed CPSR (Part A safety information and Part B safety assessment). We supply CPSR Part A/B and PIF documentation alongside 12-week 45°C accelerated stability and USP 51/61 & ISO 11930 microbiology reports from 100–200 pcs stock MOQ (500 pcs custom).'
       }
     ]
   },
