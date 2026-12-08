@@ -35,9 +35,9 @@
 | start a lip oil business with private label | 商业起步 | 新手小白、内容创作者变现 | 拿着我们的成熟配方直接贴牌, 免去研发烦恼, 快速上市 | `[已发布]` |
 | private label nourishing lip oil manufacturer with peptide formula | 产品研发、寻源 | 追求功效唇妆的品牌主 | 成熟多肽配方, 不粘腻, 500 pcs 起订 | `[已发布]` |
 | custom overnight lip sleeping mask manufacturer private label | 扩充修护品类 | 护肤唇护结合的品牌方 | 深度修护配方, 7天打样 | `[已发布]` |
-| waterproof wooden barrel lip liner pencil private label supplier | 找经典木杆唇线笔代工 | 专业彩妆品牌 | 防晕染木杆, 500 pcs 超低起订 | `[已发布]` |
+| waterproof wooden barrel lip liner pencil private label supplier | 找经典木杆唇线笔代工 | 专业彩妆品牌 | 防晕染木杆, 500 pcs 超低起订 | `[已收录 GSC 2026-12-08]` |
 | retractable mechanical lip liner private label manufacturer | 采购旋转唇线笔 | 欧美电商品牌 | 精密机械旋出, 防断芯配方 | `[已发布]` |
-| velvet matte lip mud manufacturer custom soft blur formula | 寻找雾面唇泥工厂 | 紧跟流行的彩妆创客 | 丝绒柔焦不拔干, 打样费可抵扣 | `[已发布]` |
+| velvet matte lip mud manufacturer custom soft blur formula | 寻找雾面唇泥工厂 | 紧跟流行的彩妆创客 | 丝绒柔焦不拔干, 打样费可抵扣 | `[已收录 GSC 2026-12-08]` |
 | transfer proof liquid lipstick private label factory low moq | 采购不沾杯唇釉 | 亚马逊卖家 | 长效不沾杯, 500 pcs 试单 | `[已发布]` |
 | plumping peptide lip oil supplier private label custom packaging | 找丰唇效果唇油工厂 | TikTok美妆红人 | 温和丰唇配方, 特色包材库 | `[已发布]` |
 | hydrating non sticky clear lip gloss wholesale custom logo | 经典透明唇蜜贴牌 | 美妆初创者 | 不粘发配方, 500 pcs 快速印Logo | `[已发布]` |
@@ -51,7 +51,7 @@
 | bulk lip gloss manufacturer fdc dc colorant certified b2b usa | 采购FDA合规色粉唇蜜 | 欧美彩妆配方师、代工寻源经理 | 严选美国FDA认可FD&C/D&C安全色粉清单(21 CFR), 无非法添加染料 | `[已发布]` |
 | custom lipstick oem 500 pcs moq ddp shipping united states | 小批量定制口红到岸 | 欧美电商卖家、Amazon FBA品牌创始人 | 500 pcs极低开线起订量, 私模定制膏体, DDP美国双清包税送仓 | `[已发布]` |
 | private label lip plumper oem manufacturer pif documentation eu | 功效丰唇蜜欧洲出口 | 欧洲功效彩妆品牌主理人 | 提供完整PIF档案: CPSR安全评估报告、微生物与稳定性测试数据 | `[已发布]` |
-| vegan cruelty free lip gloss oem manufacturer usa uk b2b | 纯素零残忍唇彩代工 | 欧美纯素Clean Beauty品牌、Leaping Bunny申请者 | 100%纯植物配方, 零动物源成分, 附带无动物测试声明, 适合欧美主流零售 | `[已发布]` |
+| vegan cruelty free lip gloss oem manufacturer usa uk b2b | 纯素零残忍唇彩代工 | 欧美纯素Clean Beauty品牌、Leaping Bunny申请者 | 100%纯植物配方, 零动物源成分, 附带无动物测试声明, 适合欧美主流零售 | `[已收录 GSC 2026-12-08]` |
 | oem tinted lip balm spf manufacturer fda otc sunscreen compliant | 防晒润唇膏合规代工 | 欧美药房/防晒护理线品牌采购经理 | 严格遵循美国FDA OTC防晒专论(21 CFR 352), 稳定SPF防晒指数测试支持 | `[已发布]` |
 | private label liquid lipstick oem b2b supplier eu regulation 1223 2009 | 哑光液体唇膏欧洲代工 | 欧洲专业彩妆分销商、沙龙品牌 | 严格符合欧盟法规1223/2009, 零违禁物质, 支持全成分INCI标签规范 | `[已发布]` |
 | oem lip scrub manufacturer fda mocra registered facility b2b | 唇部磨砂膏合规代工 | 欧美SPA沙龙、轻奢个护品牌 | 天然植物/糖基磨砂微粒, 拒绝微塑料, MoCRA备案车间, 500件快速上市 | `[已发布]` |
@@ -62,7 +62,7 @@
 | most profitable lip cosmetics to private label in 2026 | 高利润品类分析 | 做选品决策的创业者 | 唇油利润率最高, 成熟配方直出 | `[已发布]` |
 | clean beauty lip cosmetics manufacturing trends for indie brands | 清洁美妆趋势 | 主打天然成分的品牌 | 提供天然植物基配方, CPNP合规 | `[已发布]` |
 | korean style gradient lip tint private label manufacturer | 韩式渐变唇妆代工 | 受韩妆影响的欧美品牌 | 水润渐变配方, 亚洲流行趋势 | `[已发布]` |
-| sustainable lip cosmetics packaging options for eco brands | 环保包材需求 | 走可持续路线的品牌 | PCR回收管/竹质管包材, 开模定制 | `[已发布]` |
+| sustainable lip cosmetics packaging options for eco brands | 环保包材需求 | 走可持续路线的品牌 | PCR回收管/竹质管包材, 开模定制 | `[已收录 GSC 2026-12-08]` |
 | lip gloss manufacturer with in stock packaging components | 现成包材快速出货 | 追求快速上市的DTC品牌 | 现货包材库免开模, 45天交付 | `[已发布]` |
 | lip gloss private label supplier with fast lead times | 快速交付 | 有档期压力的电商卖家 | 成熟产线, 7天打样+快速大货 | `[已发布]` |
 | vegan lip gloss oem supplier with cruelty free certificates | 纯素认证贴牌 | 主打零残忍的品牌 | 纯素配方+零残忍声明文件 | `[已发布]` |
