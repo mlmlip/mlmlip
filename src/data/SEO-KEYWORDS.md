@@ -81,7 +81,7 @@
 | private label lip balm 500 pcs moq | 低起订润唇膏 | 初创美妆与试单品牌 | 现成包材500 pcs超低起订, 7天打样费100%抵扣 | `[已收录 GSC 2026-12-07]` |
 | tinted lip balm manufacturer low moq | 有色润唇膏代工 | 独立彩妆与试单品牌 | Pantone精准调色+高滋润度, 现成管材500 pcs低门槛起订 | `[已收录 GSC 2026-12-07]` |
 | overnight lip mask manufacturer with hyaluronic acid | 玻尿酸夜间唇膜 | 护肤品牌延伸线 | 玻尿酸保湿体系 | `[已发布]` |
-| spf 30 mineral lip balm manufacturer private label | 物理防晒润唇膏定制 | 户外运动与药妆护肤品牌 | 非纳米氧化锌矿物防晒, 无白痕不油腻, 支持FDA OTC备案 | `[已发布]` |
+| spf 30 mineral lip balm manufacturer private label | 物理防晒润唇膏定制 | 户外运动与药妆护肤品牌 | 非纳米氧化锌矿物防晒, 无白痕不油腻, 支持FDA OTC备案 | `[已收录 GSC 2026-12-08]` |
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[待撰写]` |
 | lip liner pencil manufacturer with custom ferrule options | 定制笔管 | 专业彩妆品牌 | 金属箍包材定制 | `[待撰写]` |
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[待撰写]` |
