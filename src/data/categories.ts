@@ -74,9 +74,9 @@ export const categories: Category[] = [
     h1: 'Private Label Lip Mud & Velvet Tint Manufacturer',
     metaTitle: 'Private Label Lip Mud & Velvet Tint Manufacturer | 500 MOQ',
     metaDescription:
-      'Wholesale lip mud & airy velvet tint contract manufacturer from 500 pcs MOQ. Transfer-proof matte textures, soft-blur pigments, 7-day samples. Get pricing.',
+      'Beautychain Limited (MLM Lip) — Shenzhen ISO 22716 private label lip mud & airy velvet tint manufacturer from 500 pcs MOQ. Transfer-proof matte formulas, 7-day ΔE ≤ 0.5 samples.',
     intro:
-      'Weightless, soft-focus matte colour that blurs the lip line and wears comfortably all day. Lip mud and velvet tints are the format driving social-first beauty brands — we build yours from formula to component.',
+      'Manufactured exclusively by Beautychain Limited (MLM Lip) in our Shenzhen R&D and Huizhou Class 100,000 ISO 22716 cleanrooms: weightless, soft-focus matte lip mud and velvet tint formulas engineered for viral lip brands from 500 pcs MOQ, with 7-day ΔE ≤ 0.5 shade-matched samples and turnkey US FDA MoCRA / EU CPNP compliance.',
     image: '/products/lip-mud-velvet-01.jpg',
     highlights: [
       'Soft-focus matte and velvet mousse textures',
@@ -105,12 +105,12 @@ export const categories: Category[] = [
   {
     slug: 'lip-liner-manufacturer',
     name: 'Lip Liner',
-    h1: 'Private Label Lip Liner Manufacturer',
+    h1: 'OEM Cosmetic Lip Liner Pencil Manufacturer',
     metaTitle: 'OEM Cosmetic Lip Liner Pencil Manufacturer | 500 pcs MOQ',
     metaDescription:
-      'Custom waterproof lip liner pencil factory from 500 pcs MOQ. Cedarwood & twist mechanical barrels, smudge-proof formulas, 7-day samples. Inquire today.',
+      'OEM cosmetic pencil & custom waterproof lip liner pencil manufacturer from 500 pcs MOQ. Cedarwood & twist mechanical barrels, ISO 22716 / FDA MoCRA / EU CPNP, 7-day samples.',
     intro:
-      'Precision lip liners that hold the contour and pair with your colour range. Cedarwood or twist-up mechanical barrels, sharpening format to order, shades matched to your lipsticks and tints.',
+      'Beautychain Limited (MLM Lip) is a dedicated OEM cosmetic pencil and lip liner pencil manufacturer operating ISO 22716 Class 100,000 cleanrooms from 500 pcs MOQ. Choose sharpenable cedarwood barrels or twist-up mechanical formats, engineered with smudge-resistant cores shade-matched (ΔE ≤ 0.5) to your lipsticks and tints.',
     image: '/products/lip-liner-collection-01.jpg',
     highlights: [
       'Cedarwood barrel or twist-up mechanical formats',
@@ -133,6 +133,10 @@ export const categories: Category[] = [
       {
         q: 'Can lip liners be packed as a kit with other products?',
         a: 'Yes. Liners are frequently bundled with lipsticks, muds or glosses into 2-in-1 or 3-in-1 kits at the same low minimum per component.'
+      },
+      {
+        q: 'Are your OEM cosmetic lip liner pencils compliant with US FDA MoCRA and EU CPNP?',
+        a: 'Yes. Every OEM cosmetic lip liner pencil batch is manufactured under ISO 22716:2007 GMP cleanrooms and supported by 6 Intertek third-party reports, heavy metal & microbial batch COAs, US FDA MoCRA listing data, and EU CPNP / CPSR documentation. Inspect full lab standards at /certifications/.'
       }
     ]
   },

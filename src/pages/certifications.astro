@@ -3,20 +3,87 @@ export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { site } from '../data/site';
+
+const certificationsFaqs = [
+  {
+    q: 'How can buyers verify an ISO 22716 and FDA MoCRA lip cosmetics factory in China?',
+    a: 'Verify three independent records before placing a deposit: (1) an active ISO 22716:2007 Cosmetics GMP cleanroom certificate scoped to lip color filling, (2) US FDA Cosmetic Product Facility Registration records (MoCRA Section 607) via the official FDA facility search portal, and (3) accredited third-party lab testing dossiers (such as Intertek ICP-MS heavy metals and USP <51>/<61>/<62> microbiology reports).'
+  },
+  {
+    q: 'Are 500 pcs pilot orders eligible for full COA, Intertek testing, and FDA MoCRA dossiers?',
+    a: 'Yes. Every 500 pcs pilot batch per SKU at Beautychain Limited (MLM Lip) is produced inside our audited Class 100,000 ISO 22716 cleanrooms and released with batch-specific COA, INCI breakdowns, SDS/MSDS, and MoCRA Section 607/608 safety substantiation documentation.'
+  },
+  {
+    q: 'What EU CPNP and CPSR Part A & B documentation do you supply for European lip cosmetics brands?',
+    a: 'We prepare quantitative formula breakdowns, 12-week 45°C accelerated stability summaries, microbiological release reports (ISO 21149 / ISO 11930 where applicable), and packaging compatibility files so your European Responsible Person can complete CPSR Part A & B sign-off and EU CPNP / UK SCPN portal notifications.'
+  }
+];
+
+const certificationsSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${site.domain}/certifications/#webpage`,
+      url: `${site.domain}/certifications/`,
+      name: 'ISO 22716 & FDA MoCRA Certified Lip Cosmetics Factory China | MLM Lip',
+      description: 'Audited ISO 22716:2007 GMP cleanroom & US FDA MoCRA compliant lip cosmetics manufacturer in China (Beautychain Limited). 6 Intertek test dossiers, EU CPNP / CPSR Part A & B, 500 pcs MOQ.',
+      isPartOf: { '@id': `${site.domain}/#website` },
+      about: { '@id': `${site.domain}/#organization` }
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: certificationsFaqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a
+        }
+      }))
+    }
+  ]
+};
 ---
 
 <BaseLayout
-  title="Quality Certifications & Regulatory Compliance Standards — Beautychain Limited"
-  description="Official compliance specifications for Beautychain Limited (mlmlip.com): ISO 22716, US FDA GMPC, FDA MoCRA listing, EU CPNP notifications, heavy metal testing limits, and microbiology safety."
+  title="ISO 22716 & FDA MoCRA Certified Lip Cosmetics Factory China | MLM Lip"
+  description="Audited ISO 22716:2007 GMP cleanroom & US FDA MoCRA compliant lip cosmetics manufacturer in China (Beautychain Limited). 6 Intertek test dossiers, EU CPNP / CPSR Part A & B, 500 pcs MOQ."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(certificationsSchema)} />
+
   <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-bottom: 40px;">
     <div class="wrap">
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Certifications & Compliance' }]} />
       <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Enterprise E-E-A-T &amp; Quality Engineering</p>
-      <h1>Regulatory Certifications &amp; Quality Assurance</h1>
+      <h1>ISO 22716 &amp; FDA MoCRA Certified Lip Cosmetics Factory</h1>
       <p class="lead" style="max-width: 760px;">
-        Beautychain Limited operates dedicated cleanroom cosmetic manufacturing facilities certified to international standards. We supply turnkey OEM/ODM lip cosmetics fully compliant with US FDA MoCRA and European Union Cosmetics Regulation (EC) No 1223/2009.
+        Beautychain Limited (MLM Lip) operates dedicated Class 100,000 cleanroom lip cosmetics manufacturing facilities in Shenzhen &amp; Huizhou, China, certified to ISO 22716:2007 GMP and engineered for turnkey US FDA MoCRA and EU CPNP / CPSR compliance from 500 pcs MOQ.
       </p>
+
+      <!-- Quick Compliance & Audit Summary -->
+      <div class="card" style="margin-top: 28px; border-left: 4px solid var(--burgundy); background: #fff; box-shadow: var(--shadow-sm);">
+        <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 8px;">Quick Compliance &amp; Audit Summary</p>
+        <div class="grid two" style="gap: 16px; margin-bottom: 16px;">
+          <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: var(--ink);">
+            <li><strong>Manufacturer Entity:</strong> Beautychain Limited / MLM Lip (Shenzhen &amp; Huizhou Class 100,000 Cleanrooms)</li>
+            <li><strong>Plant Quality Standards:</strong> ISO 22716:2007 Cosmetics GMP &amp; US FDA GMPC Guidelines</li>
+            <li><strong>US Regulatory Readiness:</strong> US FDA MoCRA Section 607/608 (FEI Facility Registration, Product Listing &amp; Safety Substantiation)</li>
+          </ul>
+          <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: var(--ink);">
+            <li><strong>EU / UK Regulatory Readiness:</strong> EU Regulation (EC) No 1223/2009 CPNP &amp; CPSR Part A &amp; B / UK SCPN</li>
+            <li><strong>Pilot Economics:</strong> Unified 500 pcs MOQ per SKU | 7-Day &Delta;E &le; 0.5 Sampling (100% credited to bulk)</li>
+            <li><strong>Third-Party Testing:</strong> 6 Hosted Intertek Lab Dossiers (ICP-MS Heavy Metals + USP &lt;51&gt;/&lt;61&gt;/&lt;62&gt; + MSDS)</li>
+          </ul>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px 18px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 600;">
+          <a href="/compliance-checklist/" style="color: var(--burgundy);">Interactive 2026 Compliance Self-Audit &rarr;</a>
+          <a href="https://appexternal.fda.gov/datasets/?set=Cosmetic-Product-Facility-Data" target="_blank" rel="noopener noreferrer" style="color: var(--plum);">FDA Facility Registration Portal &nearr;</a>
+          <a href="https://github.com/mlmlip/mlmlip-lip-cosmetics-compliance-checklist" target="_blank" rel="noopener noreferrer" style="color: var(--plum);">Open-Source 2026 Compliance Checklist (GitHub) &nearr;</a>
+          <a href="https://clutch.co/profile/beautychain-mlm-lip" target="_blank" rel="noopener noreferrer" style="color: var(--plum);">Verified Clutch Profile &nearr;</a>
+          <a href="https://www.crunchbase.com/organization/beautychain-limited" target="_blank" rel="noopener noreferrer" style="color: var(--plum);">Crunchbase Entity &nearr;</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -170,6 +237,65 @@ import { site } from '../data/site';
             </tr>
           </tbody>
         </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified Third-Party & Regulatory Dossier Library -->
+  <section class="tint">
+    <div class="wrap">
+      <p class="eyebrow" style="color: var(--gold);">Downloadable Lab Proof</p>
+      <h2>Verified Third-Party &amp; Regulatory Dossier Library (6 Hosted PDFs)</h2>
+      <p class="lead" style="max-width: 740px; margin-bottom: 28px;">
+        Inspect our public EU CPNP, CPSR, USP microbiology, and clean raw-material compliance reports directly before requesting custom samples.
+      </p>
+      <div class="grid three" style="gap: 18px;">
+        <a class="card" href="/certificates/eu-cpnp-notification-dossier.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">EU Portal Filing</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">EU CPNP Notification Dossier (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">EC No 1223/2009 CPNP submission dossier reference for lip formulations.</p>
+        </a>
+        <a class="card" href="/certificates/eu-cpsr-cosmetic-safety-report.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">Toxicology</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">EU CPSR Cosmetic Safety Report (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">CPSR Part A &amp; Part B toxicological evaluation reference report.</p>
+        </a>
+        <a class="card" href="/certificates/eu-cpsa-compliance-audit.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">Audit Dossier</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">EU Compliance Audit Report (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">Third-party product safety and Annex II/III verification audit.</p>
+        </a>
+        <a class="card" href="/certificates/fda-usp-51-antimicrobial-test.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">US FDA / USP &lt;51&gt;</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">FDA USP &lt;51&gt; Antimicrobial Effectiveness (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">Preservative efficacy challenge testing report for US retail compliance.</p>
+        </a>
+        <a class="card" href="/certificates/fda-usp-61-62-microbiology-test.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">US FDA / USP &lt;61&gt;/&lt;62&gt;</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">FDA USP &lt;61&gt;/&lt;62&gt; Microbiology Test (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">Microbial enumeration and absence of specified pathogens test file.</p>
+        </a>
+        <a class="card" href="/certificates/clean-raw-material-msds-report.pdf" target="_blank" rel="noopener noreferrer" style="display: block; color: inherit; text-decoration: none;">
+          <p class="eyebrow" style="color: var(--burgundy); margin-bottom: 6px;">Material Safety</p>
+          <h3 style="font-size: 17px; margin-bottom: 6px;">Clean Raw Material MSDS Report (PDF) &nearr;</h3>
+          <p style="margin: 0; font-size: 13px; color: var(--ink-soft);">Safety Data Sheet documentation for export air/ocean transport &amp; customs.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Regulatory Verification FAQ -->
+  <section>
+    <div class="wrap" style="max-width: 900px;">
+      <p class="eyebrow" style="color: var(--gold);">Compliance FAQ</p>
+      <h2>ISO 22716, FDA MoCRA &amp; EU CPNP Verification Questions</h2>
+      <div style="display: grid; gap: 16px; margin-top: 24px;">
+        {certificationsFaqs.map((item) => (
+          <div class="card" style="padding: 22px 24px;">
+            <h3 style="font-size: 18px; margin-bottom: 8px; color: var(--plum);">{item.q}</h3>
+            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink-soft);">{item.a}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
