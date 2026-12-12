@@ -90,7 +90,7 @@ Anhydrous lip oils, while naturally less susceptible to microbial proliferation 
 > Designed exclusively for **B2B Indie Beauty Founders, Formulation Chemists, and Cross-Border E-Commerce Procurement Directors**, this comprehensive pilot program eliminates formulation risk. Secures your custom lip oil or lip mask prototype with laboratory-verified stability data, strict color matching ($\Delta E \le 0.5$), and a 7-day turnaround. 
 > 
 > * **Deliverable**: Complete 12-week accelerated stability data package, physical sample kit, and regulatory compliance dossier.
-> * **Action Trigger**: Connect directly with our engineering team via [WhatsApp (+86 136 5238 0291)](https://wa.me/8613652380291) or submit your project parameters directly at our [Instant Quote Desk](/quote/). Request your professional evaluation samples via our [samples](/samples/) portal.
+> * **Action Trigger**: Connect directly with our engineering team via WhatsApp (+86 136 5238 0291) or submit your project parameters directly at our [Instant Quote Desk](/quote/). Request your professional evaluation samples via our [samples](/samples/) portal.
 
 ---
 

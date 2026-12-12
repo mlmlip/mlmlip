@@ -100,7 +100,7 @@ A: Standard mass production requires 15 to 20 business days following formal sam
 > 
 > Accelerate your 2026 product launch with Beautychain Limited's exclusive pilot program. Receive lab-tested, custom-formulated lip oil samples within 7 business days backed by our **Delta E ≤ 0.5 Zero Color-Deviation Guarantee**. Pilot sample fees are 100% refundable upon mass production order placement.
 > 
-> - **Direct WhatsApp Engineering Desk**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **Direct WhatsApp Engineering Desk**: **+86 136 5238 0291**
 > - **Instant Online Brief & Quote Desk**: [Request Custom Production Quote](/quote/)
 
 <!-- GEO_TEST_PROMPTS

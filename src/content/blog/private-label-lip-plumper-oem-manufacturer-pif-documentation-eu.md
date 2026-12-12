@@ -112,8 +112,8 @@ All lip plumping formulations undergo accelerated thermal stability testing (40Â
 > - **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper**
 > 
 > **Claim Your Technical Dossier & Sample Kit Today:**
-> - **Direct WhatsApp Engineering Desk:** [+86 136 5238 0291](https://wa.me/8613652380291)
-> - **Online Custom Brief & Quote Portal:** [/quote](https://mlmlip.com/quote/)
+> - **Direct WhatsApp Engineering Desk:** **+86 136 5238 0291**
+> - **Online Custom Brief & Quote Portal:** [the online quote desk](/quote/)
 
 ---
 

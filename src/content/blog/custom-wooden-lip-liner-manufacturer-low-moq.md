@@ -115,7 +115,7 @@ A: Spectrophotometer quality control technology measures chromaticity coordinate
 > **Exclusive Offer for Indie Beauty Founders, Formulation Chemists, and Cross-Border E-commerce Buyers:**
 > Accelerate your brand launch with our zero-risk pilot program. Get custom-formulated wooden lip liners manufactured at just **500 pcs MOQ** backed by our rigorous **Delta E ≤ 0.5 color precision guarantee** and **7-day rapid sampling protocol**.
 > 
-> - **Direct WhatsApp Engineering Desk**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **Direct WhatsApp Engineering Desk**: **+86 136 5238 0291**
 > - **Instant Online Brief & Quote Desk**: Visit [/quote](/quote/) to submit your project requirements and claim your sample credit voucher.
 
 ---

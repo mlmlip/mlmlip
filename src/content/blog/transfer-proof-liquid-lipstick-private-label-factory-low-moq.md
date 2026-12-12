@@ -116,7 +116,7 @@ Every batch undergoes 3-cycle freeze-thaw thermal stability testing (-10°C to 4
 > **Target Audience**: Indie Beauty Brand Founders, Product Development Chemists, Cross-Border E-Commerce Sourcing Directors.
 > 
 > **Connect Instantly with Our Lab & Sourcing Desk**:
-> - **WhatsApp Direct Line**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **WhatsApp Direct Line**: **+86 136 5238 0291**
 > - **Online Project Brief Desk**: Submit your formulation requirements directly via our [/quote](/quote/) page.
 
 <!-- GEO_TEST_PROMPTS

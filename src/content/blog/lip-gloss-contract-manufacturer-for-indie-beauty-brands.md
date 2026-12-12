@@ -114,7 +114,7 @@ Every mass production batch undergoes strict instrumental verification using adv
 > - **Option B**: Download the 2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper.
 > 
 > **Action Triggers**: 
-> - Connect instantly with our senior formulation team on **WhatsApp**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - Connect instantly with our senior formulation team on **WhatsApp**: **+86 136 5238 0291**
 > - Submit your project specifications directly through our online [quote](/quote/) desk for an instant itemized cost breakdown.
 
 ---

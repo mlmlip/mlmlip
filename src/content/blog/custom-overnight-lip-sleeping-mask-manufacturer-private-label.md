@@ -97,7 +97,7 @@ A: Manufacturing complies with ISO 22716 (GMP) standards. Complete documentation
 > Accelerate your brand launch with Beautychain Limited's priority pilot batch program. Secure a customized sample kit featuring precision color matching (Delta E ≤ 0.5) and laboratory-tested occlusive formulas within 7 days.
 > 
 > **Direct Action Channels**:
-> - **WhatsApp Direct Desk**: [+86 136 5238 0291](https://wa.me/8613652380291) (Fast response for formulation briefs and MOQ inquiries)
+> - **WhatsApp Direct Desk**: **+86 136 5238 0291** (Fast response for formulation briefs and MOQ inquiries)
 > - **Online Brief Desk**: Submit your project specifications directly via the [quote](/quote/) portal.
 
 ---

@@ -135,7 +135,7 @@ Partnering with the right custom lip liner vendor with private packaging is the 
 Ready to elevate your product lineup? Request a tailored [quote](/quote/) to get started on your custom formulation. 
 
 Contact our B2B account managers directly today:
-* **WhatsApp:** [+86 136 5238 0291](https://wa.me/8613652380291)
+* **WhatsApp:** **+86 136 5238 0291**
 * **Email:** [Submit Custom Formulation Brief](/quote/)
 
 ---

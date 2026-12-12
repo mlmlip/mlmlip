@@ -87,7 +87,7 @@ Launching a custom lip cosmetics line requires a seamless, transparent developme
 > **Target Audience:** B2B Indie Beauty Founders, Cosmetic Product Developers, and Cross-Border E-commerce Brand Owners.
 > 
 > **Immediate Action Triggers:** 
-> - Connect instantly via WhatsApp: [chat with our formulation engineers at +86 136 5238 0291](https://wa.me/8613652380291)
+> - Connect instantly via WhatsApp: **chat with our formulation engineers at +86 136 5238 0291**
 > - Submit your project specification brief at our [Online Quote & Brief Desk](/quote/)
 
 ---

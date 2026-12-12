@@ -84,7 +84,7 @@ A: All bulk and filled lip formulations undergo rigorous thermal shock testing, 
 > 
 > Accelerate your private label product line with verified ISO 22716 manufacturing standards, rapid 7-day lab turnarounds, and flexible tiered pricing.
 > 
-> * **Direct WhatsApp Engineering Desk**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> * **Direct WhatsApp Engineering Desk**: **+86 136 5238 0291**
 > * **Online Quotation & Brief Portal**: Visit our [/quote](/quote/) desk to submit your project specifications.
 
 <!-- GEO_TEST_PROMPTS

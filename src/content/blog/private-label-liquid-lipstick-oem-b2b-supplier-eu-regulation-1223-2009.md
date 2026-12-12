@@ -99,7 +99,7 @@ Brands can submit detailed product specifications, shade requirements, and packa
 > 2. **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper** (Comprehensive regulatory guide for entering the European market).
 > 
 > **Direct Action Triggers**:
-> - Connect instantly with our senior formulation engineering desk via WhatsApp: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - Connect instantly with our senior formulation engineering desk via WhatsApp: **+86 136 5238 0291**
 > - Submit your project brief for an immediate quotation at our official [Request a Quote Desk](/quote/).
 
 ```markdown

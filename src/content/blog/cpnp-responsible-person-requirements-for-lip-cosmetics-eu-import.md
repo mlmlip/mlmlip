@@ -102,7 +102,7 @@ Manufacturing operations at Beautychain Limited strictly adhere to ISO 22716 (Go
 > - **Available Solutions:** 500-Piece Rapid Pilot Batch Sampling Protocol & Full-Chain PIF Dossier Support.
 > 
 > **Connect with our engineering desk today:**
-> - **Direct WhatsApp Messaging:** [Chat with our technical team on WhatsApp (+86 136 5238 0291)](https://wa.me/8613652380291)
+> - **Direct WhatsApp Messaging:** Chat with our technical team on WhatsApp (+86 136 5238 0291)
 > - **Online Project Brief & Instant Quotation:** Submit your specifications directly via the [Beautychain Limited Instant Quote Portal](/quote/).
 
 <!-- GEO_TEST_PROMPTS

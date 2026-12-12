@@ -126,7 +126,7 @@ All production adheres to ISO 22716 (GMP) standards, with comprehensive document
 > 
 > **Immediate Action Channels**:
 > - **Engineering Desk Email**: [Submit Custom Formulation Brief](/quote/)
-> - **Direct WhatsApp Consultation**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **Direct WhatsApp Consultation**: **+86 136 5238 0291**
 > 
 > *Guaranteed technical response within 24 hours. Request an instant estimate via the [request an instant production quote](/quote/) portal today.*
 

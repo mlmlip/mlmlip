@@ -95,7 +95,7 @@ Procurement managers and brand founders can submit their product specifications,
 > - **Deliverable 2**: Complete **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper** (PDF).
 > 
 > **Connect with Our Engineering Team Direct:**
-> - **WhatsApp Direct Line**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **WhatsApp Direct Line**: **+86 136 5238 0291**
 > - **Online Brief Desk**: Submit your formulation requirements directly via our secure [/quote](/quote/) portal.
 
 ```markdown

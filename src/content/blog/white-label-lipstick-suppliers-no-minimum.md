@@ -111,7 +111,7 @@ A: Custom formulation matching and physical sample dispatch take precisely 7 bus
 > 
 > **Target Audience:** Indie Beauty Founders, Formulation Chemists, Cross-Border E-commerce Brand Owners.  
 > **Direct Engineering Desk Contact:**  
-> - **WhatsApp / Direct Line:** [+86 136 5238 0291](https://wa.me/8613652380291)  
+> - **WhatsApp / Direct Line:** **+86 136 5238 0291**  
 > - **Email Inquiries:** [Submit Custom Formulation Brief](/quote/)  
 > 
 > *Guaranteed technical response and consultation scheduling within 24 business hours.*

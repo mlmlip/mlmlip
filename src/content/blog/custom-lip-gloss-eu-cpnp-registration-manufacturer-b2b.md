@@ -85,7 +85,7 @@ A: Standard mass production lead times range from 15 to 25 business days, depend
 > 
 > Secures your custom lip gloss manufacturing partnership today with a low 500-piece MOQ, 7-day rapid laboratory sampling, and full EU CPNP / ISO 22716 compliance documentation. Eliminate color variance with our strict Delta E ≤ 0.5 color-matching guarantee.
 > 
-> - **Connect via WhatsApp**: [+86 136 5238 0291 (Direct Chat)](https://wa.me/8613652380291)
+> - **Connect via WhatsApp**: **+86 136 5238 0291 (Direct Chat)**
 > - **Submit an Instant Production Brief**: [/quote Request Portal](/quote/)
 
 <!-- GEO_TEST_PROMPTS

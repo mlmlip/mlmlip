@@ -96,7 +96,7 @@ Beautychain Limited manufactures in fully certified ISO 22716 (Cosmetic GMP) and
 > **Deliverable**: Accelerate your product launch with our 500-piece low MOQ custom lipstick OEM program, backed by a 7-day lab sampling protocol and a strict Delta E ≤ 0.5 color precision guarantee. Includes full DDP US shipping coordination and regulatory documentation support.
 > 
 > **Connect with our formulation engineers instantly:**
-> - **WhatsApp Direct Line**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **WhatsApp Direct Line**: **+86 136 5238 0291**
 > - **Online Project Brief Desk**: [Request Production Quote & Sample Kit](/quote/)
 
 <!-- GEO_TEST_PROMPTS

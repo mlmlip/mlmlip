@@ -97,7 +97,7 @@ You can initiate your project by submitting your technical brief, shade referenc
 > **Target Audience**: Indie Beauty Brand Founders, Product Development Chemists, and Cross-Border E-Commerce Executives.
 > 
 > **Connect Instantly**: 
-> * Chat directly with our engineering team on WhatsApp: [+86 136 5238 0291](https://wa.me/8613652380291)
+> * Chat directly with our engineering team on WhatsApp: **+86 136 5238 0291**
 > * Submit your project specifications directly at our online [quote desk](/quote/).
 
 <!-- GEO_TEST_PROMPTS

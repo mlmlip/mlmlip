@@ -93,7 +93,7 @@ Brand founders and procurement directors can request an itemized cost estimate i
 > 
 > Partner with Beautychain Limited today to accelerate your product launch. Claim your priority lab sample allocation featuring our **Delta E ≤ 0.5 Zero Color-Deviation Guarantee** and request the **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper**.
 > 
-> - **Direct WhatsApp Engineering Desk**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **Direct WhatsApp Engineering Desk**: **+86 136 5238 0291**
 > - **Instant Online Brief & Cost Estimation**: Visit [/quote](/quote/) to submit your project specifications.
 
 ---

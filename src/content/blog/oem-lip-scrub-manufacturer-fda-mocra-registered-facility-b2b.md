@@ -98,7 +98,7 @@ Every commercial batch produced by Beautychain Limited is accompanied by a compr
 > - Direct consultation with senior cosmetic formulation chemists.
 > 
 > **Connect With Our Engineering Desk Today:**
-> - **Instant WhatsApp Direct Messaging**: [Chat with an OEM Specialist on WhatsApp (+86 136 5238 0291)](https://wa.me/8613652380291)
+> - **Instant WhatsApp Direct Messaging**: Chat with an OEM Specialist on WhatsApp (+86 136 5238 0291)
 > - **Submit Your Project Brief Online**: Visit our official [Custom Quote & Brief Submission Desk](/quote/) to request your pilot batch specification review.
 
 <!-- GEO_TEST_PROMPTS

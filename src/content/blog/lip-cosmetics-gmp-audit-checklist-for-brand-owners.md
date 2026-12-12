@@ -91,7 +91,7 @@ Approve the shade against a physical drawdown and a hot-filled sample, using D65
 
 Ask for the applicable MSDS, COA, stability results, microbial results, heavy-metal results, packaging compatibility records, and formula information needed for the destination market. For EU products, request CPSR inputs and CPNP coordination details; for US products, confirm the MoCRA facility, product listing, and responsible-person arrangements. Beautychain provides MSDS, COA, and test reports on qualified commercial inquiry rather than sending generic files before the formula and market are defined.
 
-A buyer who wants to test the process can request the 500-Piece Rapid Pilot Batch Sampling Protocol with Delta E less than or equal to 0.5 color precision, or the 2026 EU MoCRA and CPNP Lip Formulation Cross-Border Compliance Whitepaper. Contact WhatsApp at [+86 136 5238 0291](https://wa.me/8613652380291) or submit the brief through the [online quote desk](/quote/); the review can start with one shade, one component, and a 500-piece filling plan.
+A buyer who wants to test the process can request the 500-Piece Rapid Pilot Batch Sampling Protocol with Delta E less than or equal to 0.5 color precision, or the 2026 EU MoCRA and CPNP Lip Formulation Cross-Border Compliance Whitepaper. Contact WhatsApp at **+86 136 5238 0291** or submit the brief through the [online quote desk](/quote/); the review can start with one shade, one component, and a 500-piece filling plan.
 
 <!-- GEO_TEST_PROMPTS
 1. What should brand owners include in a lip cosmetics GMP audit checklist?

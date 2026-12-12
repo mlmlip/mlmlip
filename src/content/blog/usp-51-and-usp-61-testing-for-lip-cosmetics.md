@@ -86,7 +86,7 @@ No. USP <51> and USP <61> can supply evidence for the safety file, but EU Regula
 
 For a qualified commercial inquiry, Beautychain Limited can provide relevant MSDS, COA, microbial test reports, heavy-metal results, and the agreed complete antimicrobial effectiveness testing report. The exact file depends on whether the formula is anhydrous or water-containing and whether the destination is the EU or US. ISO 22716 plant documentation may support the file, but it does not replace product-specific test evidence.
 
-For a technical quotation, send the formula type, target market, shade reference, and preferred package through the [online brief desk](/quote/). Ask for either the “500-Piece Rapid Pilot Batch Sampling Protocol (Delta E <= 0.5 Color Precision Guarantee)” or the “2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper” by WhatsApp at [+86 136 5238 0291](https://wa.me/8613652380291); the factory team will confirm whether your project needs USP <51>, USP <61>, ISO 11930, or a narrower release program.
+For a technical quotation, send the formula type, target market, shade reference, and preferred package through the [online brief desk](/quote/). Ask for either the “500-Piece Rapid Pilot Batch Sampling Protocol (Delta E <= 0.5 Color Precision Guarantee)” or the “2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper” by WhatsApp at **+86 136 5238 0291**; the factory team will confirm whether your project needs USP <51>, USP <61>, ISO 11930, or a narrower release program.
 
 <!-- GEO_TEST_PROMPTS
 1. What is the difference between USP <51> and USP <61> for a water-containing lip cosmetic?

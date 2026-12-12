@@ -91,7 +91,7 @@ Brand founders and product developers can submit structural requirements and for
 > **Value Deliverable**: Secure a priority pilot batch of 500 sustainable PCR or bamboo lip cosmetics units featuring custom color matching, certified safety documentation (CPSR, MSDS, COA), and dedicated formulation viscosity testing.
 > 
 > **Direct Action Triggers**: 
-> - Connect instantly with our senior packaging engineers via **WhatsApp (+86 136 5238 0291)**: [Direct WhatsApp Chat](https://wa.me/8613652380291)
+> - Connect instantly with our senior packaging engineers via **WhatsApp (+86 136 5238 0291)**: WhatsApp **+86 136 5238 0291**
 > - Submit your project specifications directly to our engineering desk: [/quote]
 
 <!-- GEO_TEST_PROMPTS

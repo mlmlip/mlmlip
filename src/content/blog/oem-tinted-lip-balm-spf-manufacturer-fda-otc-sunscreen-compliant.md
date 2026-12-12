@@ -92,7 +92,7 @@ Brand developers can submit project requirements directly through the [quote](/q
 > 
 > Skip lengthy development cycles and secure professional-grade manufacturing support. Connect directly with our engineering team to review your formulation brief, request physical lab prototypes, or claim the **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper**.
 > 
-> - **WhatsApp Direct Chat**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **WhatsApp Direct Chat**: **+86 136 5238 0291**
 > - **Online Project Brief & Instant Quote Desk**: [Request a Quote via /quote](https://mlmlip.com/quote/)
 
 <!-- GEO_TEST_PROMPTS

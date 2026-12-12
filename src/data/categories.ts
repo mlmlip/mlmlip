@@ -232,9 +232,9 @@ export const categories: Category[] = [
     slug: 'lip-mask-manufacturer',
     name: 'Lip Mask',
     h1: 'Private Label Lip Mask & Treatment Manufacturer',
-    metaTitle: 'EU CPNP Lip Mask Manufacturer (EC 1223/2009) | 500 pcs MOQ',
+    metaTitle: 'EU CPNP Lip Mask Manufacturer (Soft-Touch Jar & Tube) | 500 MOQ',
     metaDescription:
-      'EU CPNP-compliant overnight lip mask manufacturer for European & UK brands. 500 pcs MOQ, CPSR Part A/B & PIF dossiers, ceramide & hyaluronic acid repair balms.',
+      'EU CPNP-compliant overnight lip mask manufacturer in soft-touch custom label jars & squeeze tubes. 500 pcs MOQ, CPSR Part A/B & PIF dossiers, 7-day samples, ceramide & hyaluronic balms.',
     intro:
       'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 500 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
     image: '/products/barrier-lip-mask-jar-01.jpg',

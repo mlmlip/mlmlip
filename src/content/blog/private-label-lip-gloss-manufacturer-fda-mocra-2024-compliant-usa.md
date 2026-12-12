@@ -111,7 +111,7 @@ Yes. All color additives utilized in our formulations are 100% US FDA certified 
 > **Deliverable**: Secures a rapid 500-piece pilot batch sample kit featuring custom color matching (Delta E ≤ 0.5 precision guarantee), fully compliant with US FDA MoCRA 2024 regulations and backed by complete heavy metal and microbial COA documentation.
 > 
 > **Action Triggers**:
-> - Connect instantly with our formulation engineering desk via WhatsApp: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - Connect instantly with our formulation engineering desk via WhatsApp: **+86 136 5238 0291**
 > - Submit your product brief and request laboratory samples directly through our [online quote desk](/quote/).
 
 <!-- GEO_TEST_PROMPTS

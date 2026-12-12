@@ -97,7 +97,7 @@ A: Yes. Beautychain Limited offers full-chain customization services covering cu
 > **Target Audience**: B2B Indie Beauty Founders, Cosmetic Product Developers, and Cross-Border E-commerce Brand Owners.
 > 
 > **Connect with Our Formulation Desk Directly**:
-> - **WhatsApp Direct Line**: [+86 136 5238 0291](https://wa.me/8613652380291)
+> - **WhatsApp Direct Line**: **+86 136 5238 0291**
 > - **Online Brief & Quotation Desk**: Visit our [quote](/quote/) portal to submit your project parameters.
 
 <!-- GEO_TEST_PROMPTS

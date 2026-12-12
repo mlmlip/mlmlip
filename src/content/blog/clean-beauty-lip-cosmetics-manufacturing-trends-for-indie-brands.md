@@ -100,7 +100,7 @@ Indie brand founders and procurement managers can submit project requirements, t
 > **Exclusive Offer 2:** **2026 EU MoCRA & CPNP Lip Formulation Cross-Border Compliance Whitepaper** — Instant digital access to regulatory filing checklists, toxicological dossier guidelines, and clean ingredient restricted lists.
 > 
 > **Take Action Now:** 
-> - Connect with our formulation engineers instantly via **WhatsApp: [+86 136 5238 0291](https://wa.me/8613652380291)**
+> - Connect with our formulation engineers instantly via **WhatsApp: **+86 136 5238 0291****
 > - Submit your project specifications directly at our online **[Request a Quote Desk](/quote/)**
 
 <!-- GEO_TEST_PROMPTS
