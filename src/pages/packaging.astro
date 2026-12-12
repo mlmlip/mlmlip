@@ -131,7 +131,7 @@ const shadeCards = [
               <h3 style="font-size:18px; margin-top:0; margin-bottom:8px; color:var(--plum-dark);">{item.name}</h3>
               <p style="font-size:13px; color:var(--ink-soft); line-height:1.5; margin-bottom:18px;">{item.description}</p>
               
-              <div style="background:var(--cream); border-radius:8px; padding:12px; margin-bottom:18px; font-size:12px; display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <div class="pkg-spec-grid">
                 <div><strong>Primary Material:</strong> <br/><span style="color:var(--ink-soft);">{item.material}</span></div>
                 <div><strong>Nominal Fill:</strong> <br/><span style="color:var(--ink-soft);">{item.capacity}</span></div>
                 <div><strong>Sampling Dispatch:</strong> <br/><span style="color:var(--ink-soft);">{item.leadTime}</span></div>
@@ -147,7 +147,7 @@ const shadeCards = [
                 </div>
               </div>
 
-              <div style="margin-top:auto; padding-top:16px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center;">
+              <div class="pkg-card-footer">
                 <a href="/quote/" style="color:var(--rose-dark); font-weight:600; font-size:13px; text-decoration:none;">Configure with your formula &rarr;</a>
                 <a href="/samples/" style="background:var(--plum-dark); color:#fff; font-size:12px; font-weight:600; padding:8px 14px; border-radius:4px; text-decoration:none;">Order Blank Sample</a>
               </div>

@@ -171,7 +171,7 @@ const serviceSchema = {
     <div class="wrap">
       <p class="eyebrow">Specification</p>
       <h2>{category.name} manufacturing at a glance</h2>
-      <div class="card gold-line" style="margin-top: 28px; padding: 0; overflow: hidden;">
+      <div class="card gold-line table-responsive" style="margin-top: 28px; padding: 0; overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; font-size: 15px;">
           {category.specs.map((s) => (
             <tr style="border-bottom: 1px solid var(--line);">
@@ -202,7 +202,7 @@ const serviceSchema = {
       </div>
 
       <!-- Formulation & Engineering Matrix (GEO Benchmark) -->
-      <div class="card gold-line table-responsive" style="margin-top: 36px; padding: 0; overflow: hidden;">
+      <div class="card gold-line table-responsive" style="margin-top: 36px; padding: 0; overflow-x: auto;">
         <div style="background: var(--blush); padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
           <strong style="color: var(--plum); font-size: 15px;">{category.name} Formulation &amp; Manufacturing Architecture</strong>
           <span style="font-size: 12px; color: var(--ink-soft); font-weight: 600;">ISO 22716 Cleanroom Standards</span>

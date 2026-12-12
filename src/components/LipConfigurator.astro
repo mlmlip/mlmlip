@@ -41,9 +41,9 @@ const t = {
     ticketPrice: 'Estimated Unit Price Range:',
     fldName: 'Your Name', fldEmail: 'Corporate Work Email', fldBrand: 'Brand / Company Name', fldWa: 'WhatsApp Number (Optional, for instant direct chat)', fldNotes: 'Specific Shade / Benchmark Notes (Optional)',
     hintEmail: 'Official lab benchmark report & pricing breakdown will be delivered here.',
-    submit: '{L.submit}',
-    waBtn: '{L.waBtn}',
-    privacy: '{L.privacy}',
+    submit: 'Submit Brief & Request Engineering Quote →',
+    waBtn: 'Send Brief via WhatsApp Desk',
+    privacy: 'Protected under standard B2B NDA · Direct R&D lab review · Zero spam.',
     redirecting: '✓ Opening WhatsApp & Dispatching to Lab...'
   },
   fr: {
@@ -219,6 +219,18 @@ const L = t[lang];
               <h4>Overnight Lip Mask</h4>
               <p>Biomimetic 3:1:1 ceramide barrier salve, deep nourishment & hydration</p>
               <span class="tile-tag">Barrier Repair</span>
+            </div>
+          </div>
+        </label>
+
+        <label class="choice-tile">
+          <input type="radio" name="category" value="Lip Balm" />
+          <div class="tile-card">
+            <div class="tile-icon">🌿</div>
+            <div class="tile-info">
+              <h4>Lip Balm</h4>
+              <p>Anhydrous botanical salve, barrier stick, or SPF 15–30 protective balm</p>
+              <span class="tile-tag">Anhydrous / SPF Stick · MOQ 500 pcs</span>
             </div>
           </div>
         </label>
@@ -1438,7 +1450,8 @@ const L = t[lang];
         emailInput?.reportValidity();
         return;
       }
-      if (!brandInput || !brandInput.value.trim()) {
+      if (!brandInput || !brandInput.value.trim() || !brandInput.checkValidity()) {
+        brandInput?.reportValidity();
         brandInput?.focus();
         return;
       }
@@ -1473,6 +1486,58 @@ const L = t[lang];
         redirectingText: '✓ Opening WhatsApp & Dispatching to Lab...',
       });
     });
+
+    // URL Query Parameter Prefill (?product=, ?category=, ?track=, ?source=)
+    const params = new URLSearchParams(window.location.search);
+    const rawProduct = (params.get('product') || params.get('category') || '').trim();
+    if (rawProduct) {
+      const normalized = rawProduct.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      let mappedCategory = '';
+      let mappedEmailSelect = '';
+
+      if (normalized.includes('balm') || normalized.includes('baume') || normalized.includes('balsamo')) {
+        mappedCategory = 'Lip Balm';
+        mappedEmailSelect = 'Lip Balm';
+      } else if (normalized.includes('mask') || normalized.includes('masque') || normalized.includes('mascarilla')) {
+        mappedCategory = 'Overnight Lip Mask';
+        mappedEmailSelect = 'Lip Mask';
+      } else if (normalized.includes('oil') || normalized.includes('huile') || normalized.includes('aceite')) {
+        mappedCategory = 'Peptide Lip Oil';
+        mappedEmailSelect = 'Lip Oil';
+      } else if (normalized.includes('liner') || normalized.includes('pencil') || normalized.includes('crayon') || normalized.includes('delineador')) {
+        mappedCategory = 'Lip Liner';
+        mappedEmailSelect = 'Lip Liner';
+      } else if (normalized.includes('mud') || normalized.includes('velvet') || normalized.includes('clay') || normalized.includes('tint')) {
+        mappedCategory = 'Velvet Lip Mud';
+        mappedEmailSelect = 'Lip Mud';
+      } else if (normalized.includes('lipstick') || normalized.includes('bullet') || normalized.includes('rouge') || normalized.includes('lapiz labial')) {
+        mappedCategory = 'Bullet Lipstick';
+        mappedEmailSelect = 'Lipstick';
+      } else if (normalized.includes('gloss') || normalized.includes('glaze') || normalized.includes('plump') || normalized.includes('brillo')) {
+        mappedCategory = 'Lip Gloss';
+        mappedEmailSelect = 'Lip Gloss';
+      }
+
+      if (mappedCategory) {
+        const targetRadio = form.querySelector(`input[name="category"][value="${mappedCategory}"]`) as HTMLInputElement | null;
+        if (targetRadio) targetRadio.checked = true;
+      }
+
+      const eqProductSelect = document.getElementById('eq-product') as HTMLSelectElement | null;
+      if (eqProductSelect && mappedEmailSelect) {
+        for (let i = 0; i < eqProductSelect.options.length; i++) {
+          if (eqProductSelect.options[i].value === mappedEmailSelect) {
+            eqProductSelect.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+
+    if (params.get('track') === 'custom') {
+      const customPkgRadio = form.querySelector('input[name="packaging_style"][value="Bespoke Private Mold Tooling"]') as HTMLInputElement | null;
+      if (customPkgRadio) customPkgRadio.checked = true;
+    }
 
     // Initial estimation
     updateEstimateSummary();

@@ -139,7 +139,7 @@ const relatedProducts = productsCatalog
           </p>
 
           <!-- Core B2B Parameters Fast Grid -->
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px;">
+          <div class="product-kpi-grid">
             <div style="background: white; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; text-align: center;">
               <span style="display: block; font-size: 11px; color: var(--ink-soft); text-transform: uppercase; font-weight: 600;">Minimum Order</span>
               <strong style="display: block; font-size: 16px; color: var(--plum); margin-top: 2px;">{product.moq}</strong>
@@ -184,7 +184,7 @@ const relatedProducts = productsCatalog
             {product.description}
           </p>
 
-          <div class="card gold-line" style="padding: 0; overflow: hidden; border-radius: 8px;">
+          <div class="card gold-line table-responsive" style="padding: 0; overflow-x: auto; border-radius: 8px;">
             <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
               <tbody>
                 <tr style="border-bottom: 1px solid var(--line);">
@@ -242,7 +242,7 @@ const relatedProducts = productsCatalog
   <!-- One-Click Sample & Fast Inquiry Form -->
   <section class="tint">
     <div class="wrap">
-      <div style="max-width: 760px; margin: 0 auto; background: white; border-radius: 12px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); border: 1px solid var(--line);">
+      <div class="inquiry-card-shell">
         <p class="eyebrow" style="text-align: center; color: var(--gold);">Instant Inquiry</p>
         <h2 style="text-align: center; font-size: 28px; margin-bottom: 12px; color: var(--plum);">
           Request Samples or OEM Quote for {product.name}
@@ -251,24 +251,24 @@ const relatedProducts = productsCatalog
           Direct communication with our senior cosmetics formulation engineers. Turnaround time &lt; 12 hours.
         </p>
 
-        <form id="product-inquiry-form" action="/api/contact" method="POST" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <form id="product-inquiry-form" action="/api/contact" method="POST" class="inquiry-grid-2col">
           <input type="hidden" name="source" value="product_detail_page" />
           <input type="hidden" name="product_item" value={product.id + " - " + product.name} />
           <input type="hidden" name="category" value={product.category} />
           <!-- Honeypot -->
           <input type="text" name="botcheck" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;" />
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Your Name *</label>
             <input type="text" name="name" required placeholder="e.g. Sarah Jenkins" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px;" />
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Business Email *</label>
             <input type="email" name="email" required placeholder="sarah@yourbrand.com" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px;" />
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Estimated Volume</label>
             <select name="volume" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; background: white;">
               <option value="500-1000">500 – 1,000 pcs (Standard Pilot MOQ)</option>
@@ -278,7 +278,7 @@ const relatedProducts = productsCatalog
             </select>
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Request Type</label>
             <select name="request_type" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; background: white;">
               <option value="samples">Order Physical Lab Samples</option>
@@ -287,18 +287,18 @@ const relatedProducts = productsCatalog
             </select>
           </div>
 
-          <div style="grid-column: span 2;">
+          <div class="col-span-2">
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Project Notes & Requirements</label>
             <textarea name="message" rows="3" placeholder={"Tell us your target shade count, packaging direction, or launch timeline for " + product.name + "..."} style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; resize: vertical;"></textarea>
           </div>
 
-          <div style="grid-column: span 2; margin-top: 8px;">
+          <div class="col-span-2" style="margin-top: 8px;">
             <button id="pi-submit-btn" type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 16px; cursor: pointer; text-align: center;">
               Submit Inquiry for {product.name} →
             </button>
           </div>
 
-          <div id="pi-status" style="display: none; grid-column: span 2; padding: 14px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; text-align: center;"></div>
+          <div id="pi-status" class="col-span-2" style="display: none; padding: 14px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; text-align: center;"></div>
         </form>
       </div>
     </div>

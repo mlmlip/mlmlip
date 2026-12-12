@@ -56,6 +56,7 @@ import { site } from '../data/site';
                 <option>Lipstick</option>
                 <option>Lip oil</option>
                 <option>Lip mask</option>
+                <option value="Lip balm">Lip balm</option>
                 <option>Full lip collection / bundle</option>
                 <option>Not sure yet</option>
               </select>
@@ -122,6 +123,39 @@ import { site } from '../data/site';
     const errorBox = document.getElementById('form-error');
     const mailLink = document.getElementById('contact-mail-link');
     const contactEmail = mailLink?.getAttribute('data-email') || 'nancy@mlmlip.com';
+    const productSelect = document.getElementById('product') as HTMLSelectElement | null;
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const prefillRaw = (urlParams.get('product') || urlParams.get('category') || '').trim();
+    if (prefillRaw && productSelect) {
+      const lower = prefillRaw.toLowerCase();
+      let matched = false;
+      for (let i = 0; i < productSelect.options.length; i++) {
+        if (productSelect.options[i].text.toLowerCase().includes(lower)) {
+          productSelect.selectedIndex = i;
+          matched = true;
+          break;
+        }
+      }
+      if (!matched) {
+        let keyword = '';
+        if (lower.includes('balm')) keyword = 'lip balm';
+        else if (lower.includes('mask')) keyword = 'lip mask';
+        else if (lower.includes('oil')) keyword = 'lip oil';
+        else if (lower.includes('liner') || lower.includes('pencil')) keyword = 'lip liner';
+        else if (lower.includes('mud') || lower.includes('velvet') || lower.includes('tint')) keyword = 'lip mud';
+        else if (lower.includes('lipstick') || lower.includes('bullet')) keyword = 'lipstick';
+        else if (lower.includes('gloss') || lower.includes('glaze')) keyword = 'lip gloss';
+        if (keyword) {
+          for (let i = 0; i < productSelect.options.length; i++) {
+            if (productSelect.options[i].text.toLowerCase().includes(keyword)) {
+              productSelect.selectedIndex = i;
+              break;
+            }
+          }
+        }
+      }
+    }
 
     function getContactLines() {
       if (!form) return [];

@@ -7,7 +7,8 @@ import verifiedDirectories from '../data/verifiedDirectories.json';
 
 import '../styles/global.css';
 
-const { title, description } = Astro.props;
+const { title, description, image } = Astro.props;
+const socialImage = image ? new URL(image, site.domain).href : `${site.domain}/og-image.png`;
 const currentPath = Astro.url.pathname;
 const currentLang = currentPath.startsWith('/fr') ? 'fr' : currentPath.startsWith('/es') ? 'es' : 'en';
 const locale = currentLang === 'fr' ? 'fr_FR' : currentLang === 'es' ? 'es_ES' : 'en_US';
@@ -372,13 +373,13 @@ const schemaData = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical.href} />
-    <meta property="og:image" content={`${site.domain}/og-image.png`} />
+    <meta property="og:image" content={socialImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="MLM Lip — Private label lip cosmetics manufacturer. 500 pcs MOQ per SKU, 7-day sampling, GMPC + ISO + CPNP." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@mlmlip" />
-    <meta name="twitter:image" content={`${site.domain}/og-image.png`} />
+    <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
@@ -433,9 +434,9 @@ const schemaData = {
               return (
                 <>
                   <a href={targetLink} class={isActive ? 'is-active' : ''}>{t.nav[key]}</a>
-                  <div style="padding-left: 14px; display: flex; flex-direction: column;">
+                  <div class="nav-drawer-sub">
                     {dropdownItems.slice(1).map((item) => (
-                      <a href={item.href} style="font-size: 13px; padding: 7px 0;">↳ {item.label}</a>
+                      <a href={item.href}>↳ {item.label}</a>
                     ))}
                   </div>
                 </>
@@ -445,8 +446,8 @@ const schemaData = {
               <a href={targetLink} class={isActive ? 'is-active' : ''}>{t.nav[key]}</a>
             );
           })}
-          <a class="btn" href={localizedQuoteLink} style="margin-top: 8px; display: inline-block;">{t.nav.quote}</a>
-          <div style="display:flex; gap:12px; margin-top:16px; padding-top:12px; border-top:1px solid var(--line); font-size:14px; font-weight:600; align-items:center;">
+          <a class="btn" href={localizedQuoteLink}>{t.nav.quote}</a>
+          <div class="nav-drawer-lang">
             <span>{t.nav.lang}</span>
             <a href={getLangUrl('en')} style={`color: ${currentLang === 'en' ? 'var(--gold)' : 'var(--ink-soft)'}; font-weight: ${currentLang === 'en' ? '700' : '600'}; ${currentLang === 'en' ? 'text-decoration: underline;' : ''}`}>English</a>
             <a href={getLangUrl('fr')} style={`color: ${currentLang === 'fr' ? 'var(--gold)' : 'var(--ink-soft)'}; font-weight: ${currentLang === 'fr' ? '700' : '600'}; ${currentLang === 'fr' ? 'text-decoration: underline;' : ''}`}>Français</a>
@@ -524,6 +525,11 @@ const schemaData = {
     <script is:inline>
       const toggle = document.getElementById('nav-toggle');
       const drawer = document.getElementById('nav-drawer');
+      function closeDrawer() {
+        drawer?.setAttribute('hidden', '');
+        toggle?.setAttribute('aria-expanded', 'false');
+        toggle?.setAttribute('aria-label', 'Open menu');
+      }
       toggle?.addEventListener('click', () => {
         const open = drawer?.hasAttribute('hidden');
         if (open) {
@@ -531,9 +537,15 @@ const schemaData = {
           toggle.setAttribute('aria-expanded', 'true');
           toggle.setAttribute('aria-label', 'Close menu');
         } else {
-          drawer?.setAttribute('hidden', '');
-          toggle.setAttribute('aria-expanded', 'false');
-          toggle.setAttribute('aria-label', 'Open menu');
+          closeDrawer();
+        }
+      });
+      drawer?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', closeDrawer);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && drawer && !drawer.hasAttribute('hidden')) {
+          closeDrawer();
         }
       });
     </script>

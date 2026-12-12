@@ -294,7 +294,7 @@ const sampleSchema = {
 
               <!-- Card Action Button -->
               <a 
-                href={`#request-form?kit=${encodeURIComponent(kit.name)}`} 
+                href="#request-form" 
                 class="btn kit-select-btn" 
                 data-kit-name={kit.name}
                 style="width: 100%; text-align: center; padding: 12px 18px; font-size: 14px;"
@@ -459,9 +459,13 @@ const sampleSchema = {
             <div class="form-row">
               <label for="sample-kit-choice" style="font-weight: 600; font-size: 13px; color: var(--ink);">Target Sample Kit <span style="color: var(--burgundy);">*</span></label>
               <select id="sample-kit-choice" name="selected_kit" required style="width: 100%;">
+                <option value="Mirror & Plumping Lip Gloss Kit ($50)">Mirror &amp; Plumping Lip Gloss Kit ($50)</option>
                 <option value="Clean Beauty Lip Oil Kit ($50)">Clean Beauty Lip Oil Kit ($50)</option>
                 <option value="Velvet Matte Lip Mud Kit ($50)">Velvet Matte Lip Mud Kit ($50)</option>
                 <option value="Precision Lip Liner Kit ($50)">Precision Lip Liner Kit ($50)</option>
+                <option value="Satin & Matte Bullet Lipstick Kit ($50)">Satin &amp; Matte Bullet Lipstick Kit ($50)</option>
+                <option value="Overnight Barrier Lip Mask Kit ($50)">Overnight Barrier Lip Mask Kit ($50)</option>
+                <option value="Anhydrous & SPF Lip Balm Kit ($50)">Anhydrous &amp; SPF Lip Balm Kit ($50)</option>
                 <option value="Custom Multi-Category Sample Request">Custom Multi-Category Lip Kit</option>
               </select>
             </div>
@@ -548,22 +552,50 @@ const sampleSchema = {
     // Auto-fill kit choice from URL params or card click
     document.addEventListener('DOMContentLoaded', () => {
       const urlParams = new URLSearchParams(window.location.search);
-      const prefillProduct = urlParams.get('product');
-      const selectEl = document.getElementById('sample-kit-choice');
+      const rawCategoryOrProduct = (urlParams.get('category') || urlParams.get('product') || urlParams.get('kit') || '').trim();
+      const rawProductParam = (urlParams.get('product') || '').trim();
+      const selectEl = document.getElementById('sample-kit-choice') as HTMLSelectElement | null;
+      const specsEl = document.getElementById('sample-specs') as HTMLTextAreaElement | null;
 
-      if (prefillProduct && selectEl) {
+      if (rawCategoryOrProduct && selectEl) {
+        const lower = rawCategoryOrProduct.toLowerCase();
+        let matched = false;
         for (let i = 0; i < selectEl.options.length; i++) {
-          if (selectEl.options[i].text.toLowerCase().includes(prefillProduct.toLowerCase())) {
+          if (selectEl.options[i].text.toLowerCase().includes(lower)) {
             selectEl.selectedIndex = i;
+            matched = true;
             break;
           }
         }
+        if (!matched) {
+          let keyword = '';
+          if (lower.includes('balm')) keyword = 'lip balm';
+          else if (lower.includes('mask')) keyword = 'lip mask';
+          else if (lower.includes('oil')) keyword = 'lip oil';
+          else if (lower.includes('liner') || lower.includes('pencil')) keyword = 'lip liner';
+          else if (lower.includes('mud') || lower.includes('velvet') || lower.includes('tint')) keyword = 'lip mud';
+          else if (lower.includes('lipstick') || lower.includes('bullet')) keyword = 'lipstick';
+          else if (lower.includes('gloss') || lower.includes('glaze') || lower.includes('plump')) keyword = 'lip gloss';
+
+          if (keyword) {
+            for (let i = 0; i < selectEl.options.length; i++) {
+              if (selectEl.options[i].text.toLowerCase().includes(keyword)) {
+                selectEl.selectedIndex = i;
+                break;
+              }
+            }
+          }
+        }
+      }
+
+      if (rawProductParam && specsEl && !specsEl.value.trim()) {
+        specsEl.value = `Requested reference formula: ${rawProductParam}`;
       }
 
       // Link card click to kit selection
       const kitButtons = document.querySelectorAll('.kit-select-btn');
       kitButtons.forEach(btn => {
-        btn.addEventListener('click', (e) => {
+        btn.addEventListener('click', () => {
           const kitName = btn.getAttribute('data-kit-name');
           if (kitName && selectEl) {
             for (let i = 0; i < selectEl.options.length; i++) {
@@ -581,8 +613,8 @@ const sampleSchema = {
       });
 
       // AJAX form submission feedback
-      const form = document.getElementById('sample-request-form');
-      const submitBtn = document.getElementById('sample-submit-btn');
+      const form = document.getElementById('sample-request-form') as HTMLFormElement | null;
+      const submitBtn = document.getElementById('sample-submit-btn') as HTMLButtonElement | null;
       const statusMsg = document.getElementById('sample-status-msg');
 
       if (form) {
