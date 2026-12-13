@@ -39,7 +39,7 @@
 | retractable mechanical lip liner private label manufacturer | 采购旋转唇线笔 | 欧美电商品牌 | 精密机械旋出, 防断芯配方 | `[已发布]` |
 | velvet matte lip mud manufacturer custom soft blur formula | 寻找雾面唇泥工厂 | 紧跟流行的彩妆创客 | 丝绒柔焦不拔干, 打样费可抵扣 | `[已收录 GSC 2026-12-08]` |
 | transfer proof liquid lipstick private label factory low moq | 采购不沾杯唇釉 | 亚马逊卖家 | 长效不沾杯, 500 pcs 试单 | `[已发布]` |
-| plumping peptide lip oil supplier private label custom packaging | 找丰唇效果唇油工厂 | TikTok美妆红人 | 温和丰唇配方, 特色包材库 | `[已发布]` |
+| plumping peptide lip oil supplier private label custom packaging | 找丰唇效果唇油工厂 | TikTok美妆红人 | 温和丰唇配方, 特色包材库 | `[已收录 GSC 2026-12-13]` |
 | hydrating non sticky clear lip gloss wholesale custom logo | 经典透明唇蜜贴牌 | 美妆初创者 | 不粘发配方, 500 pcs 快速印Logo | `[已发布]` |
 | custom bullet lipstick manufacturer with private tooling case | 固体口红开模定制 | 中大型独立品牌 | 磁吸浮雕私模, 哑光缎光质地 | `[已发布]` |
 | collagen lip treatment mask manufacturer for daily lip care | 胶原蛋白日用唇膜代工 | 轻奢美妆品牌 | 活性滋润, GMPC洁净车间 | `[已发布]` |
@@ -84,7 +84,7 @@
 | spf 30 mineral lip balm manufacturer private label | 物理防晒润唇膏定制 | 户外运动与药妆护肤品牌 | 非纳米氧化锌矿物防晒, 无白痕不油腻, 支持FDA OTC备案 | `[已收录 GSC 2026-12-08]` |
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[已收录 GSC 2026-12-10]` |
 | lip liner pencil manufacturer with custom ferrule options | 定制笔管 | 专业彩妆品牌 | 金属箍包材定制 | `[已发布]` |
-| uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已发布]` |
+| uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已收录 GSC 2026-12-13]` |
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[待撰写]` |
 | refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[待撰写]` |
 | custom lip gloss tube molds manufacturer | 开模注塑 | 差异化管型品牌 | 私模开模一条龙 | `[待撰写]` |
