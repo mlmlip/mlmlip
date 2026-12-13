@@ -40,7 +40,7 @@ At mlmlip, the accelerated stability program runs 12 weeks at 45 °C, with 3 fre
 
 ### Q: Can I launch with 500 pieces per shade in my own pack?
 
-The 500-piece pilot is normally filled in a stock pack. A dedicated component usually starts at 3,000–5,000 units, so a pilot in your own pack depends on having enough compatible components available and passing the fit check. If the date is fixed, I would do the first run in stock packaging and keep the dedicated tooling on a separate schedule. You can approve the texture and shade without waiting for a custom cap.
+The 500-piece pilot is normally filled in a stock pack. A dedicated component usually starts at 3,000–5,000 units, so a pilot in your own pack depends on having enough compatible components available and passing the fit check. If the date is fixed, I would do the first run in stock packaging and keep the dedicated tooling on a separate schedule. You can approve the texture and shade without waiting for a custom cap. Product developers contrasting matte whipped textures with aqueous stains can inspect our [Korean-style lip tint OEM guide](/blog/korean-lip-tint-manufacturing-oem-guide/).
 
 ### Q: Does starting anhydrous change the testing schedule?
 
@@ -48,7 +48,7 @@ It can simplify the preservation work, which is one practical reason to launch a
 
 ### Q: What documents do I need before selling one formula in the EU and US?
 
-ISO 22716 covers the plant’s cosmetics GMP, not the product. In the EU, CPSR Part A contains the safety information and Part B records the assessor’s safety assessment; the plant GMP statement is a separate record. Part A alone is not enough. The EU Responsible Person files the CPNP notification before placing the product on the market. The portal itself is free; the CPSR typically costs roughly EUR 400–900 per formula. In the US, plan for MoCRA facility registration and product listing where applicable, and verify the responsible person’s name and required contact information on the label. We provide MSDS, COA and test reports on qualified commercial inquiry.
+ISO 22716 covers the plant’s cosmetics GMP, not the product. In the EU, CPSR Part A contains the safety information and Part B records the assessor’s safety assessment; the plant GMP statement is a separate record. Part A alone is not enough. The EU Responsible Person files the CPNP notification before placing the product on the market. The portal itself is free; the CPSR typically costs roughly EUR 400–900 per formula. In the US, plan for MoCRA facility registration and product listing where applicable, and verify the responsible person’s name and required contact information on the label. We provide MSDS, COA and test reports on qualified commercial inquiry. For precise matte lip-contour pairings across K-beauty shade collections, coordinate directly with our [lip liner vendor](/lip-liner-manufacturer/) team.
 
 ### Q: Can an ISO certificate support a COSMOS or organic claim?
 

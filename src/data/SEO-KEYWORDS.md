@@ -85,12 +85,16 @@
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[已收录 GSC 2026-12-10]` |
 | lip liner pencil manufacturer with custom ferrule options | 定制笔管 | 专业彩妆品牌 | 金属箍包材定制 | `[已发布]` |
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已收录 GSC 2026-12-13]` |
+| lip tint manufacturer for water based formulas | 水基唇染液配方与代工 | 水感妆效与Clean Beauty品牌 | 水基与植物色素染色稳定技术, 500 pcs起订, 7天色差ΔE≤0.5打样 | `[待撰写]` |
+| lip mask oem supplier with natural ingredient sourcing | 天然果萃唇膜代工 | 天然护肤与DTC唇护品牌 | 西瓜与浆果植物果萃溯源文件及Soft-Touch定制包材, 500 pcs起订, EU CPNP合规 | `[待撰写]` |
+| private label lip product unit economics and moq tiers | 唇妆代工起订量与阶梯价 | 初创品牌财务规划者 | 500 pcs现成包材 vs 500 pcs私模单支BOM成本拆解(1.20-1.80区间), 7天打样费100%抵扣大货 | `[待撰写]` |
+| how to label lip oil for retail fda mocra eu cpnp compliance | 唇油零售合规标签指南 | 北美与欧盟跨境独立美妆品牌 | 3ml-8ml小管折叠标签INCI排序与FDA净含量双标及CPNP责任人规范, 500 pcs定制丝印彩盒 | `[待撰写]` |
+| custom label watermelon lip mask manufacturer private label | 定制标签西瓜果味睡眠唇膜代工 | 欧美DTC护肤与礼盒品牌 | 西瓜果萃与多肽修护配方, Soft-Touch磨砂罐定制标签丝印, 500 pcs起订7天出样 | `[待撰写]` |
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[待撰写]` |
 | refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[待撰写]` |
 | custom lip gloss tube molds manufacturer | 开模注塑 | 差异化管型品牌 | 私模开模一条龙 | `[待撰写]` |
 | lip cosmetics manufacturer 500 minimum order | 500起订直搜 | 极小体量创业者 | 500 pcs行业罕见起订 | `[待撰写]` |
 | private label lip sleeping mask for beauty salons | 美容院线 | 美容机构自有品牌 | 院线大规格定制 | `[待撰写]` |
-| lip mask oem supplier with natural ingredient sourcing | 天然原料 | 天然护肤品牌 | 植物原料溯源文件 | `[待撰写]` |
 | vegan peptide lip butter balm private label oem | 纯素多肽唇霜贴牌 | 功效修护与Clean Beauty品牌 | 植物小烛树蜡+棕榈酰三肽复合配方, 柔性打样抵扣 | `[待撰写]` |
 | low moq lip mud manufacturer for small cosmetics brands | 低起订 | 小体量品牌 | 500 pcs起, 支持混色 | `[待撰写]` |
 | private label lip liner with vegan formula certification | 纯素唇线笔 | 零残忍品牌 | 纯素蜡基配方文件支持 | `[待撰写]` |
@@ -184,7 +188,6 @@
 | lipstick refill pan manufacturer for refillable palette systems | 替换芯色板 | 色板体系品牌 | 金属磁吸替换芯规格 | `[待撰写]` |
 | heavy wall acrylic vs pcr lip gloss tube packaging | 厚壁亚克力与PCR管对比 | 包装采购与可持续团队 | 奢侈品级厚壁PMMA与消费后回收PCR管材现货库对比 | `[待撰写]` |
 | what are typical lead times for custom lip gloss manufacturing | 交期参考 | 排期决策者 | 7天打样+45天大货时间表 | `[待撰写]` |
-| lip tint manufacturer for water based formulas | 水基唇染液 | 水感妆效品牌 | 水基染色技术 | `[待撰写]` |
 | private label beeswax lip balm supplier low moq | 蜂蜡润唇膏贴牌 | 天然护理及礼品品牌 | 天然蜂蜡/小烛树蜡双选, 500 pcs现成管型起订 | `[待撰写]` |
 | cosmos organic certification support for lip care brands | 有机认证流程 | 天然定位品牌 | COSMOS有机认证文件支持 | `[待撰写]` |
 | lip oil manufacturer for cross border ecommerce sellers | 跨境电商供货 | 跨境卖家 | DDP双清+多语言标签 | `[待撰写]` |
@@ -237,7 +240,6 @@
 | berry peptide lip sleeping mask oem factory | 浆果多肽睡眠唇膜 | 欧美DTC与TikTok品牌 | 植物果萃+三肽复合配方, EU CPNP与CPSR全套备案 | `[待撰写]` |
 | private label lip gloss pricing breakdown per unit | 唇釉贴牌单价成本核算 | 核算毛利的品牌创始人 | 透明阶梯报价(500 pcs试单至万件量产), 无隐性费用 | `[待撰写]` |
 | contract manufacturing turnkey service for lip lines | 唇妆整线一站式代工服务 | 拓展产品线的成熟品牌主 | 配方研发+包材开模+质检备案+DDP跨境物流全包一站式交钥匙服务 | `[待撰写]` |
-| private label lip product unit economics and moq tiers | 唇妆代工起订量与阶梯价 | 初创品牌财务规划者 | 500 pcs现成包材 vs 500 pcs私模成本与回本测算 | `[待撰写]` |
 
 ## AI 创作指令约束 (Prompt Rules for this Site)
 *(n8n 调用 AI 时，必须带上以下规则)*

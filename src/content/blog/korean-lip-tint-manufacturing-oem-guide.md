@@ -96,6 +96,17 @@ Clean-label brands frequently request 100% natural colorants, such as anthocyani
 * **The Technical Trade-off:** While natural colorants provide clean beauty credentials, their molecular structure is highly susceptible to pH shifts. Anthocyanins turn blue-purple at neutral pH and degrade rapidly above pH 4.5. Betanins undergo hydrolytic cleavage under ambient thermal stress.
 * **The Hybrid Solution:** For commercial export to competitive markets, Beautychain's R&D team frequently formulates an optimized hybrid matrix: using low concentrations of stable synthetic dyes for transfer-proof longevity, augmented with botanical extracts for narrative and conditioning claims. Explore our custom development capabilities on our [products page](/products/).
 
+### Natural Lip Tint Formulation Benchmarks: Botanical vs. Hybrid Stain Systems (500 pcs MOQ)
+
+| Lip Tint System | Optimal pH Buffer Window | Thermal Stability (`45°C / 90 Days`) | Wear Longevity | Color Precision | Pilot OEM MOQ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **100% Botanical Anthocyanin Stain** (Elderberry / Black Carrot) | pH 3.8 – 4.3 (Citrate buffer) | Moderate (UV opaque vial recommended) | 3 – 5 hrs subtle flush | `Delta E ≤ 0.5` master calibration | **500 pcs per shade** |
+| **Beetroot Betanin + Berry Ester Cushion** | pH 4.2 – 4.8 (Antioxidant stabilized) | Moderate-High in low-water ester carrier | 4 – 6 hrs conditioned tint | `Delta E ≤ 0.5` master calibration | **500 pcs per shade** |
+| **Clean-Chroma Hybrid Stain** (Trace FD&C + Plant Extracts) | pH 4.8 – 5.4 | High (`< 3%` absorbance drift) | 8 – 10 hrs kiss-proof stain | `Delta E ≤ 0.5` spectrophotometer | **500 pcs per shade** |
+| **High-Chroma Seoul Water Stain** | pH 4.8 – 5.5 (EDTA chelated) | Very High (36-month target shelf life) | 10 – 14 hrs transfer-resistant | `Delta E ≤ 0.5` spectrophotometer | **500 pcs per shade** |
+
+Because unbuffered botanical dyes brown or shift toward violet above pH 4.5, our formulation team validates natural and hybrid lip tint matrices side-by-side during [7-day custom lip tint lab sampling](/samples/) before scaling to a 500 pcs MOQ commercial run.
+
 ---
 
 ## 3. Performance & Durability Testing: Standardizing "Kiss-Proof" and "Drink-Proof"
