@@ -190,8 +190,18 @@ const formatMatrix = [
     </div>
   </section>
 
+  <nav class="section-jump-nav" aria-label="Lip balm section navigation">
+    <div class="wrap">
+      <a href="#overview">Overview</a>
+      {lipBalmProducts.length > 0 && <a href="#lip-balm-skus">Formulations ({lipBalmProducts.length})</a>}
+      <a href="#specs">Technical Matrix</a>
+      <a href="#lip-balm-inquiry">Request Quote</a>
+      <a href="#lip-balm-faq">FAQ</a>
+    </div>
+  </nav>
+
   <!-- Commercial Alignment Pillars -->
-  <section style="padding: 48px 0 24px;">
+  <section id="overview" style="padding: 48px 0 24px; scroll-margin-top: 132px;">
     <div class="wrap">
       <div class="grid three" style="gap: 24px;">
         <div class="card gold-line" style="padding: 24px;">
@@ -230,10 +240,11 @@ const formatMatrix = [
             <img
               height="600"
               width="800"
-              src="/products/anhydrous-lip-balm-01.jpg"
+              src="/products/anhydrous-lip-balm-01.webp"
               alt="Private label lip balm manufacturer custom tubes and formulas"
               style="aspect-ratio: 4 / 3; height: auto;"
               loading="lazy"
+              decoding="async"
             />
           </div>
         </div>
@@ -257,7 +268,7 @@ const formatMatrix = [
   </section>
 
   {lipBalmProducts.length > 0 && (
-    <section class="tint">
+    <section id="lip-balm-skus" class="tint" style="scroll-margin-top: 132px;">
       <div class="wrap">
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; flex-wrap: wrap; gap: 12px;">
           <div>
@@ -274,7 +285,7 @@ const formatMatrix = [
             <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; border-radius: 8px; padding: 20px; background: white;">
               <div>
                 <div class="case-media" style="margin-bottom: 14px; border-radius: 6px; overflow: hidden;">
-                  <img src={p.heroImage} alt={p.name} width="600" height="450" style="width: 100%; aspect-ratio: 4/3; object-fit: cover;" loading="lazy" />
+                  <img src={p.heroImage} alt={p.name} width="600" height="450" style="width: 100%; aspect-ratio: 4/3; object-fit: cover;" loading="lazy" decoding="async" />
                 </div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                   <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">
@@ -310,7 +321,7 @@ const formatMatrix = [
   )}
 
   <!-- Hardcore Technical Parameter Comparison Table -->
-  <section class="tint">
+  <section id="specs" class="tint" style="scroll-margin-top: 132px;">
     <div class="wrap">
       <p class="eyebrow" style="color: var(--gold);">Formulation &amp; Engineering Matrix</p>
       <h2>Technical Specifications &amp; Commercial Standards</h2>
@@ -400,7 +411,7 @@ const formatMatrix = [
       <div class="grid two" style="gap: 24px;">
         <div class="card" style="padding: 0; overflow: hidden;">
           <div class="case-media" style="margin-bottom: 0; border-radius: 0;">
-            <img src="/factory/cleanroom-01.jpg" alt="ISO 22716 GMPC cleanroom compounding facility for lip balm" width="800" height="450" loading="lazy" />
+            <img src="/factory/cleanroom-01.webp" alt="ISO 22716 GMPC cleanroom compounding facility for lip balm" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 18px; margin: 0 0 8px;">Class 100,000 Cleanroom Compounding</h3>
@@ -412,7 +423,7 @@ const formatMatrix = [
 
         <div class="card" style="padding: 0; overflow: hidden;">
           <div class="case-media" style="margin-bottom: 0; border-radius: 0;">
-            <img src="/factory/production-line-01.jpg" alt="Automated lip balm hot-pour filling and cooling tunnel" width="800" height="450" loading="lazy" />
+            <img src="/factory/production-line-01.webp" alt="Automated lip balm hot-pour filling and cooling tunnel" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 18px; margin: 0 0 8px;">Precision Hot-Pour &amp; Cooling Tunnel</h3>
@@ -424,7 +435,7 @@ const formatMatrix = [
 
         <div class="card" style="padding: 0; overflow: hidden;">
           <div class="case-media" style="margin-bottom: 0; border-radius: 0;">
-            <img src="/factory/sampling-packaging-01.jpg" alt="7-day lip balm lab sampling and 45C thermal stability testing" width="800" height="450" loading="lazy" />
+            <img src="/factory/lab-microscope-qc.webp" alt="7-day lip balm lab sampling and 45C thermal stability testing" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 18px; margin: 0 0 8px;">7-Day Prototyping &amp; Thermal Drop-Point QC</h3>
@@ -436,7 +447,7 @@ const formatMatrix = [
 
         <div class="card" style="padding: 0; overflow: hidden;">
           <div class="case-media" style="margin-bottom: 0; border-radius: 0;">
-            <img src="/factory/packaging-tubes-01.jpg" alt="In-stock lip balm sticks, jars, squeeze tubes and eco tins 500 pcs MOQ" width="800" height="450" loading="lazy" />
+            <img src="/factory/packaging-tubes-01.webp" alt="In-stock lip balm sticks, jars, squeeze tubes and eco tins 500 pcs MOQ" width="800" height="450" loading="lazy" decoding="async" />
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 18px; margin: 0 0 8px;">In-Stock Packaging Library (500 pcs MOQ)</h3>
@@ -527,16 +538,16 @@ const formatMatrix = [
   </section>
 
   <!-- Dedicated FAQ Module -->
-  <section>
+  <section id="lip-balm-faq" style="scroll-margin-top: 132px;">
     <div class="wrap">
       <p class="eyebrow">Frequently asked</p>
       <h2>Private Label Lip Balm — Technical &amp; Commercial FAQ</h2>
-      <div class="grid two" style="margin-top: 28px; gap: 20px;">
-        {faqs.map((f) => (
-          <div class="card">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">{f.q}</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65;">{f.a}</p>
-          </div>
+      <div style="display: grid; gap: 14px; margin-top: 28px;">
+        {faqs.map((f, idx) => (
+          <details class="faq-item" open={idx < 2}>
+            <summary>{f.q}</summary>
+            <div class="faq-answer">{f.a}</div>
+          </details>
         ))}
       </div>
       <p style="margin-top: 28px;"><a href="/faq/">Explore all manufacturing FAQs &rarr;</a></p>

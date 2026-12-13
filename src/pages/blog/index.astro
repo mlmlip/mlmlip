@@ -27,11 +27,25 @@ const fmt = (d: Date) =>
     </div>
   </section>
 
-  <section class="tint" style="padding-top:0; background:transparent">
+  <section class="tint" style="padding-top:20px; background:transparent">
     <div class="wrap">
-      <div class="grid two">
+      <div class="topic-filter-bar" role="group" aria-label="Filter articles by topic">
+        <button type="button" class="filter-pill is-active" data-topic="all" aria-pressed="true">All ({posts.length})</button>
+        <button type="button" class="filter-pill" data-topic="formulation" aria-pressed="false">Formulation &amp; R&amp;D</button>
+        <button type="button" class="filter-pill" data-topic="moq" aria-pressed="false">MOQ &amp; Pricing</button>
+        <button type="button" class="filter-pill" data-topic="compliance" aria-pressed="false">Compliance (MoCRA / CPNP)</button>
+        <button type="button" class="filter-pill" data-topic="packaging" aria-pressed="false">Packaging</button>
+        <button type="button" class="filter-pill" data-topic="guide" aria-pressed="false">Product Guides</button>
+      </div>
+      <div class="grid two" id="blog-grid">
         {posts.map((post) => (
-          <a class="card" href={`/blog/${post.id}/`} style="display:block; color:inherit">
+          <a
+            class="card blog-card"
+            href={`/blog/${post.id}/`}
+            data-tags={post.data.tags.join(',').toLowerCase()}
+            data-title={`${post.data.title} ${post.data.description}`.toLowerCase()}
+            style="display:block; color:inherit"
+          >
             <p class="post-meta" style="margin:0 0 6px">{fmt(post.data.pubDate)}</p>
             <h2 style="font-size:21px; margin-bottom:8px">{post.data.title}</h2>
             <p>{post.data.description}</p>
@@ -43,4 +57,37 @@ const fmt = (d: Date) =>
       </div>
     </div>
   </section>
+
+  <script>
+    const pills = document.querySelectorAll<HTMLButtonElement>('.topic-filter-bar .filter-pill');
+    const cards = document.querySelectorAll<HTMLAnchorElement>('#blog-grid .blog-card');
+
+    const TOPIC_KEYWORDS: Record<string, string[]> = {
+      formulation: ['formul', 'peptide', 'squalane', 'ceramide', 'pigment', 'viscosity', 'matte', 'shea', 'stability', 'anhydrous', 'spf'],
+      moq: ['moq', '500', 'cost', 'pricing', 'price', 'budget', 'lead time', 'startup', 'brand'],
+      compliance: ['fda', 'mocra', 'cpnp', 'cpsr', 'iso', 'gmpc', 'compliance', 'regulatory', 'heavy metal', 'microplastic'],
+      packaging: ['packag', 'tube', 'vial', 'mold', 'tooling', 'applicator', 'doe-foot', 'jar', 'tin', 'aluminum', 'zamac'],
+      guide: ['guide', 'gloss', 'oil', 'mud', 'liner', 'lipstick', 'mask', 'balm']
+    };
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const topic = pill.dataset.topic || 'all';
+        pills.forEach((b) => {
+          const active = b === pill;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        const kws = TOPIC_KEYWORDS[topic] || [];
+        cards.forEach((card) => {
+          if (topic === 'all') {
+            card.style.display = 'block';
+            return;
+          }
+          const hay = `${card.dataset.tags || ''} ${card.dataset.title || ''}`;
+          card.style.display = kws.some((k) => hay.includes(k)) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
 </BaseLayout>

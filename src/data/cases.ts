@@ -16,7 +16,7 @@ export const cases: CaseItem[] = [
     title: '26-Shade Rose-Gold Lip Gloss Line',
     category: 'Lip Gloss',
     summary: 'Full-range nude-to-berry lip gloss collection in heavyweight rose-gold capped tubes, color-matched across 26 market-ready shades.',
-    image: '/products/nas-sync-39-3.jpg',
+    image: '/products/nas-sync-39-3.webp',
     specs: [
       { label: 'Shades', value: '26' },
       { label: 'MOQ', value: '500 pcs' },
@@ -32,7 +32,7 @@ export const cases: CaseItem[] = [
     title: 'Slim-Tube Nude Lip Collection',
     category: 'Lip Gloss',
     summary: 'Minimalist slim tubes with silver caps and a matching carton — ideal for DTC and TikTok Shop launches at low MOQ.',
-    image: '/products/nas-sync-img-0295.jpg',
+    image: '/products/nas-sync-img-0295.webp',
     specs: [
       { label: 'Shades', value: '6' },
       { label: 'MOQ', value: '500 pcs' },
@@ -48,7 +48,7 @@ export const cases: CaseItem[] = [
     title: 'Nude & Gloss Lip Gloss Series',
     category: 'Lip Gloss',
     summary: 'Neutral wearable gloss range developed for a private-label US brand, with custom box and Pantone-matched caps.',
-    image: '/products/nas-sync-img-0291.jpg',
+    image: '/products/nas-sync-img-0291.webp',
     specs: [
       { label: 'Shades', value: '4' },
       { label: 'MOQ', value: '500 pcs' },
@@ -65,7 +65,7 @@ export const cases: CaseItem[] = [
     category: 'Lip Gloss',
     summary: 'Prismatic diamond-cut tubes filled with shimmer gloss — a packaging-forward SKU built for social-driven beauty brands.',
     videoUrl: '/cases/case-diamond-tube.mp4',
-    poster: '/cases/case-diamond-tube-poster.jpg',
+    poster: '/cases/case-diamond-tube-poster.webp',
     specs: [
       { label: 'Shades', value: '3' },
       { label: 'MOQ', value: '500 pcs' },
@@ -81,7 +81,7 @@ export const cases: CaseItem[] = [
     category: 'Custom Project',
     summary: 'End-to-end custom development for a 12-color lip gloss set: shade matching, component selection, labeling and production-ready samples.',
     videoUrl: '/cases/case-lp10-custom.mp4',
-    poster: '/cases/case-lp10-custom-poster.jpg',
+    poster: '/cases/case-lp10-custom-poster.webp',
     specs: [
       { label: 'Shades', value: '12' },
       { label: 'MOQ', value: '500 pcs' },
@@ -97,7 +97,7 @@ export const cases: CaseItem[] = [
     title: 'Private Label Packaging Library',
     category: 'Packaging',
     summary: 'In-stock premium tubes, caps and applicators ready for your logo — or brief us for bespoke custom tooling.',
-    image: '/factory/packaging-tubes-01.jpg',
+    image: '/factory/packaging-tubes-01.webp',
     specs: [
       { label: 'Components', value: '200+ in library' },
       { label: 'MOQ', value: '500 pcs' },
@@ -116,17 +116,17 @@ export const factoryVideos = [
     title: 'Automated Production & Assembly',
     note: 'High-speed precision filling and capping line for lip components.',
     videoUrl: '/factory/factory-production.mp4',
-    poster: '/factory/production-line-01.jpg'
+    poster: '/factory/production-line-01.webp'
   },
   {
     title: 'GMPC Cleanroom Operation',
     note: 'Standardized sterile cleanroom production meeting international cosmetics standards.',
     videoUrl: '/factory/factory-cleanroom.mp4',
-    poster: '/factory/cleanroom-01.jpg'
+    poster: '/factory/cleanroom-01.webp'
   },
   {
     title: 'Precision Quality Inspection',
     note: 'Full pre-shipment QC check on formulation stability, shade consistency and tube airtightness.',
-    image: '/factory/sampling-packaging-01.jpg'
+    image: '/factory/lab-microscope-qc.webp'
   }
 ];

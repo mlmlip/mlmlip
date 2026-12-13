@@ -94,19 +94,23 @@ import { site } from '../data/site';
         </div>
 
         <div>
-          <div class="card" style="margin-bottom:24px">
+          <div class="card gold-line" style="margin-bottom:24px">
+            <span style="display:inline-block; background:var(--blush-soft); color:var(--burgundy); font-size:11px; font-weight:700; letter-spacing:0.06em; padding:4px 10px; border-radius:4px; margin-bottom:10px; text-transform:uppercase;">24-Hour Engineering SLA</span>
             <h3>Direct contact</h3>
-            <p style="margin:0">
+            <p style="margin:0 0 16px;">
               WhatsApp: <button type="button" class="wa-inline-trigger" data-wa-url={site.contact.whatsappLink}>{site.contact.whatsapp}</button><br />
               Email: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a><br />
               Location: {site.contact.address}
             </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button type="button" class="btn" data-wa-url={site.contact.whatsappLink} style="padding:10px 18px; font-size:13.5px; background:#128c4b; border-color:#128c4b;">WhatsApp Engineering Desk</button>
+              <a class="btn ghost" href={`mailto:${site.contact.email}?subject=Lip%20Cosmetics%20OEM%20Brief`} style="padding:10px 18px; font-size:13.5px;">Email {site.contact.email}</a>
+            </div>
           </div>
           <div class="card">
             <h3>What happens next</h3>
             <p style="margin:0">
-              We review your brief and reply with the practical options — recommended format, packaging route,
-              sampling plan and pricing for your quantity.
+              Our formulation engineers and packaging sourcing specialists review every brief within 24 hours and reply with recommended formats, stock or custom tooling options, 7-day sample schedules, and tiered unit pricing.
             </p>
           </div>
         </div>

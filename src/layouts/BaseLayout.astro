@@ -351,7 +351,7 @@ const schemaData = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#4a1525" />
+    <meta name="theme-color" content="#481323" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
@@ -364,9 +364,9 @@ const schemaData = {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" /></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" /></noscript>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content={locale} />
@@ -391,26 +391,38 @@ const schemaData = {
       <div class="wrap">
         <a class="brand" href={localizedBrandLink}>MLM<span>Lip</span></a>
         <nav class="nav" id="primary-nav">
-          {navKeys.map((key) => {
-            const targetLink = localizedNavLinks[key];
-            const isActive = cleanPath === targetLink.replace(/\/$/, '');
-            if (key === 'products') {
-              const dropdownItems = navProductCategories[currentLang];
-              return (
-                <div class="nav-item">
-                  <a href={targetLink} class={isActive ? 'is-active' : ''} aria-haspopup="true">{t.nav[key]} ▾</a>
-                  <div class="nav-dropdown" role="menu">
-                    {dropdownItems.map((item) => (
-                      <a href={item.href} role="menuitem">{item.label}</a>
-                    ))}
-                  </div>
-                </div>
-              );
-            }
-            return (
-              <a href={targetLink} class={isActive ? 'is-active' : ''}>{t.nav[key]}</a>
-            );
-          })}
+          <div class="nav-item">
+            <a href={localizedNavLinks.products} class={cleanPath === localizedNavLinks.products.replace(/\/$/, '') ? 'is-active' : ''} aria-haspopup="true">{t.nav.products} ▾</a>
+            <div class="nav-dropdown" role="menu">
+              {navProductCategories[currentLang].map((item) => (
+                <a href={item.href} role="menuitem">{item.label}</a>
+              ))}
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href={localizedNavLinks.customization} class={['/packaging', '/customization', '/process', '/samples'].includes(cleanPath) ? 'is-active' : ''} aria-haspopup="true">
+              {currentLang === 'fr' ? 'Solutions' : currentLang === 'es' ? 'Soluciones' : 'Solutions'} ▾
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href={localizedNavLinks.packaging} role="menuitem">{t.nav.packaging}</a>
+              <a href={localizedNavLinks.customization} role="menuitem">{t.nav.customization}</a>
+              <a href={localizedNavLinks.process} role="menuitem">{t.nav.process}</a>
+              <a href={localizedNavLinks.samples} role="menuitem">{t.nav.samples}</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href={localizedNavLinks.about} class={['/about', '/fr/a-propos', '/es/nosotros', '/cases', '/certifications', '/compliance-checklist', '/faq', '/fr/faq', '/es/faq'].includes(cleanPath) ? 'is-active' : ''} aria-haspopup="true">
+              {currentLang === 'fr' ? 'Entreprise' : currentLang === 'es' ? 'Empresa' : 'Company'} ▾
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href={localizedNavLinks.about} role="menuitem">{t.nav.about}</a>
+              <a href={localizedNavLinks.cases} role="menuitem">{t.nav.cases}</a>
+              <a href="/certifications/" role="menuitem">ISO 22716 &amp; FDA MoCRA</a>
+              <a href="/compliance-checklist/" role="menuitem">{currentLang === 'fr' ? 'Checklist Conformité' : currentLang === 'es' ? 'Checklist Normativo' : 'Compliance Checklist'}</a>
+              <a href={currentLang === 'fr' ? '/fr/faq/' : currentLang === 'es' ? '/es/faq/' : '/faq/'} role="menuitem">FAQ</a>
+            </div>
+          </div>
+          <a href={localizedNavLinks.blog} class={cleanPath === '/blog' ? 'is-active' : ''}>{t.nav.blog}</a>
           <a class="btn" href={localizedQuoteLink}>{t.nav.quote}</a>
           <div class="lang-switch" style="display:flex; gap:6px; margin-left:8px; font-size:12px; font-weight:700; color:var(--ink-soft); align-items:center;">
             <a href={getLangUrl('en')} style={`color: ${currentLang === 'en' ? 'var(--gold)' : 'var(--ink-soft)'}; font-weight: ${currentLang === 'en' ? '700' : '600'}; ${currentLang === 'en' ? 'border-bottom: 2px solid var(--gold);' : ''}`}>EN</a>

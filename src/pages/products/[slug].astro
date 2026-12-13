@@ -112,7 +112,7 @@ const relatedProducts = productsCatalog
                   data-img={img}
                   style="border: 2px solid var(--line); border-radius: 6px; overflow: hidden; padding: 0; background: white; cursor: pointer; flex: 1; max-width: 90px; aspect-ratio: 1; transition: border-color 0.2s;"
                 >
-                  <img src={img} alt="" style="width: 100%; height: 100%; object-fit: cover;" />
+                  <img src={img} alt={`${product.name} — view ${idx + 1}`} width="160" height="120" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
                 </button>
               ))}
             </div>

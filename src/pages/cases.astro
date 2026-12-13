@@ -174,7 +174,7 @@ const casesJsonLd = {
                 <div class="video-embed"><video src={v.videoUrl} poster={v.poster} autoplay loop muted playsinline preload="metadata" controls></video></div>
               )
             ) : v.image ? (
-              <div class="case-media"><img height="600" width="800" src={v.image} alt={v.title} style="aspect-ratio: 16 / 9; height: auto;" loading="lazy" /></div>
+              <div class="case-media"><img height="600" width="800" src={v.image} alt={v.title} style="aspect-ratio: 16 / 9; height: auto;" loading="lazy" decoding="async" /></div>
             ) : (
               <div class="media-slot">{v.note}</div>
             )}
@@ -190,18 +190,6 @@ const casesJsonLd = {
     </div>
   </section>
 
-  <!-- Bottom CTA: Have a similar project? -->
-  <section style="background:var(--burgundy); color:#fff; padding:64px 0;">
-    <div class="wrap" style="text-align:center;">
-      <h2 style="color:#fff; margin-bottom:16px;">Have a similar project?</h2>
-      <p class="lead" style="max-width:600px; margin:0 auto 28px; color:rgba(255,255,255,0.88);">
-        From agile 500 pcs stock launches and 500-unit custom pilot batches to full CPNP-compliant retail lines, we engineer and package your lip cosmetic vision on time and within budget.
-      </p>
-      <a class="btn" href="/quote/" style="background:var(--gold); color:var(--plum-dark); font-weight:700; border:none; padding:14px 28px; font-size:16px; border-radius:8px; display:inline-block; text-decoration:none;">
-        Get Your Custom Quote &rarr;
-      </a>
-    </div>
-  </section>
 <!-- Deep Case Studies -->
 <section style="padding: 60px 0; background: var(--cream);">
   <div class="wrap">
@@ -271,4 +259,17 @@ const casesJsonLd = {
     </div>
   </div>
 </section>
+
+  <!-- Bottom CTA: Have a similar project? -->
+  <section style="background:var(--burgundy); color:#fff; padding:64px 0;">
+    <div class="wrap" style="text-align:center;">
+      <h2 style="color:#fff; margin-bottom:16px;">Have a similar project?</h2>
+      <p class="lead" style="max-width:600px; margin:0 auto 28px; color:rgba(255,255,255,0.88);">
+        From agile 500 pcs stock launches and 500-unit custom pilot batches to full CPNP-compliant retail lines, we engineer and package your lip cosmetic vision on time and within budget.
+      </p>
+      <a class="btn" href="/quote/" style="background:var(--gold-on-dark); color:var(--plum-dark); font-weight:700; border:none; padding:14px 28px; font-size:16px; border-radius:8px; display:inline-block; text-decoration:none;">
+        Get Your Custom Quote &rarr;
+      </a>
+    </div>
+  </section>
 </BaseLayout>

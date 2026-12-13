@@ -8,6 +8,7 @@ export interface Props {
 }
 
 const { context = "general", productName = "" } = Astro.props;
+const pLower = productName.toLowerCase();
 ---
 
 <div class="lead-capture-form lead-form-card">
@@ -48,13 +49,13 @@ const { context = "general", productName = "" } = Astro.props;
       <label for="productType">Interested Product Category</label>
       <select id="productType" name="productType">
         <option value="" disabled selected={!productName}>Select a category...</option>
-        <option value="Lip Gloss" selected={productName.includes('Gloss')}>Lip Gloss</option>
-        <option value="Lip Balm" selected={productName.includes('Balm')}>Lip Balm &amp; Treatment Balm</option>
-        <option value="Lip Tint/Stain" selected={productName.includes('Tint') || productName.includes('Stain')}>Lip Tint / Stain</option>
-        <option value="Lip Oil" selected={productName.includes('Oil')}>Lip Oil</option>
-        <option value="Lip Stick" selected={productName.includes('Stick')}>Lip Stick</option>
-        <option value="Lip Liner" selected={productName.includes('Liner')}>Lip Liner</option>
-        <option value="Lip Mask" selected={productName.includes('Mask')}>Lip Mask</option>
+        <option value="Lip Gloss" selected={pLower.includes('gloss')}>Lip Gloss</option>
+        <option value="Lip Balm" selected={pLower.includes('balm')}>Lip Balm &amp; Treatment Balm</option>
+        <option value="Lip Tint/Stain" selected={pLower.includes('tint') || pLower.includes('stain') || pLower.includes('mud')}>Lip Tint / Stain</option>
+        <option value="Lip Oil" selected={pLower.includes('oil')}>Lip Oil</option>
+        <option value="Lip Stick" selected={pLower.includes('stick')}>Lip Stick</option>
+        <option value="Lip Liner" selected={pLower.includes('liner')}>Lip Liner</option>
+        <option value="Lip Mask" selected={pLower.includes('mask')}>Lip Mask</option>
         <option value="Other">Other Custom Formulation</option>
       </select>
     </div>

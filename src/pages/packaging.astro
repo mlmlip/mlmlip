@@ -13,7 +13,7 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 15-day bulk',
     finishes: ['High-Gloss Clear', 'Soft-Touch Matte Frosted', 'Custom Gradient Spray', 'Hot-Stamping Foil'],
-    image: '/packaging/crystal-lip-glaze-vials.jpg',
+    image: '/packaging/crystal-lip-glaze-vials.webp',
     description: 'Engineered specifically for viscous lip oils and high-pigment lip muds. Anti-leak double-threaded silicone wiper with ultra-plush flocked doe-foot applicator.'
   },
   {
@@ -24,7 +24,7 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 15-day bulk',
     finishes: ['Velvet Frosted Base', 'Metallic Electroplated Cap', 'Silk-Screened Typography'],
-    image: '/products/barrier-lip-mask-jar-01.jpg',
+    image: '/products/barrier-lip-mask-jar-01.webp',
     description: 'Luxury heavyweight pot engineered for airy whipped lip muds and deep-conditioning overnight lip treatment butters. Includes internal airtight seal.'
   },
   {
@@ -35,7 +35,7 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 18-day bulk',
     finishes: ['Brushed Champagne Gold', 'Gunmetal Mirror', 'Piano Lacquer Noir'],
-    image: '/products/bullet-lipstick-magnetic-01.jpg',
+    image: '/packaging/magnetic-matte-case.webp',
     description: 'Satisfying 350g magnetic snap tactile closure. Smooth mechanical swivel with zero rattle and airtight oxidation protection for clean formulations.'
   },
   {
@@ -46,7 +46,7 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 14-day bulk',
     finishes: ['Matte Anodized Body', 'Tonal Color Match', 'UV Gloss Brand Logo'],
-    image: '/products/auto-01-1.jpg',
+    image: '/packaging/dual-chamber-lip-tube.webp',
     description: 'Ultra-slim 1.5mm micro-lead dispensing for razor-sharp lip contouring, paired with an integrated ergonomic silicone smudger wand.'
   },
   {
@@ -57,7 +57,7 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 15-day bulk',
     finishes: ['Ceramic Soft Touch', 'Clear Airless Window', 'Metallic Gold Collar'],
-    image: '/packaging/lip-component-dimensions-spec.jpg',
+    image: '/packaging/airless-vacuum-pen.webp',
     description: 'Piston-driven vacuum dispensing mechanism completely isolates peptide, active vitamin C, and hyaluronic lip serums from ambient air oxidation.'
   },
   {
@@ -68,15 +68,15 @@ const packagingItems = [
     moq: '500 pcs',
     leadTime: '7-day sample / 18-day bulk',
     finishes: ['Porcelain Glaze Tip', 'Frosted Gradient Barrel'],
-    image: '/factory/packaging-tubes-01.jpg',
+    image: '/packaging/cooling-alloy-tip-tube.webp',
     description: 'Cold-touch ceramic contour applicator tip glides effortlessly across lip curves, de-puffing and distributing glossy nourishing oils evenly.'
   }
 ];
 
 const shadeCards = [
-  { title: 'Velvet Lip Mud Master Pantone Shade Palette', file: '/packaging/shade-card-1.jpg', count: '39 Standard Formulation Benchmarks' },
-  { title: 'High-Luster Glass Lip Oil Core Pigment & Shimmer Range', file: '/packaging/shade-card-4.jpg', count: 'Custom Shimmer & Tint Tiers' },
-  { title: 'Nude, Mauve & Deep Berry Contour Line Index', file: '/packaging/shade-card-5.jpg', count: 'Full Undertone Coverage (Warm/Cool/Neutral)' }
+  { title: 'Velvet Lip Mud Master Pantone Shade Palette', file: '/packaging/shade-card-1.webp', count: '39 Standard Formulation Benchmarks' },
+  { title: 'High-Luster Glass Lip Oil Core Pigment & Shimmer Range', file: '/packaging/shade-card-4.webp', count: 'Custom Shimmer & Tint Tiers' },
+  { title: 'Nude, Mauve & Deep Berry Contour Line Index', file: '/packaging/shade-card-5.webp', count: 'Full Undertone Coverage (Warm/Cool/Neutral)' }
 ];
 ---
 
@@ -123,7 +123,7 @@ const shadeCards = [
         {packagingItems.map(item => (
           <div class="card" style="background:#fff; border-radius:12px; overflow:hidden; border:1px solid var(--line); display:flex; flex-direction:column; box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);">
             <div style="height:260px; overflow:hidden; background:var(--blush); position:relative;">
-              <img src={item.image} alt={item.name} style="width:100%; height:100%; object-fit:cover; transition:transform 0.3s ease;" />
+              <img src={item.image} alt={item.name} width="600" height="400" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover; transition:transform 0.3s ease;" />
               <span style="position:absolute; top:12px; left:12px; background:rgba(47,12,23,0.88); color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:4px; text-transform:uppercase; letter-spacing:0.05em;">{item.category}</span>
               <span style="position:absolute; top:12px; right:12px; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:4px;">MOQ: {item.moq}</span>
             </div>
@@ -171,7 +171,7 @@ const shadeCards = [
         {shadeCards.map(sc => (
           <div style="border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--cream);">
             <div style="height:220px; overflow:hidden;">
-              <img src={sc.file} alt={sc.title} style="width:100%; height:100%; object-fit:cover;" />
+              <img src={sc.file} alt={sc.title} width="600" height="400" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover;" />
             </div>
             <div style="padding:16px;">
               <h4 style="font-size:15px; margin:0 0 6px 0; color:var(--plum-dark);">{sc.title}</h4>

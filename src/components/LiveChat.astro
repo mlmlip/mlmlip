@@ -27,17 +27,17 @@ const i18n = {
     headerTitle: 'Technical Formulation Desk',
     headerSub: 'Instant FAQ & Message Box · Typical reply within 4 business hours',
     quickTitle: 'Frequently Consulted Topics:',
-    faqMoq: '📦 What is the MOQ across products?',
-    faqSampling: '⚡ How fast are custom lab samples made?',
-    faqLeaks: '🛡️ How do you prevent lip oil packaging leaks?',
-    faqCompliance: '📜 What EU CPNP & US FDA documents do you provide?',
-    faqQuote: '🎯 How do I get an exact production quote?',
-    formTitle: '⚡ Request Lab Sample & Formula Dossier',
+    faqMoq: 'What is the MOQ across products?',
+    faqSampling: 'How fast are custom lab samples made?',
+    faqLeaks: 'How do you prevent lip oil packaging leaks?',
+    faqCompliance: 'What EU CPNP & US FDA documents do you provide?',
+    faqQuote: 'How do I get an exact production quote?',
+    formTitle: 'Request Lab Sample & Formula Dossier',
     emailPlaceholder: 'Enter your work email...',
     emailAria: 'Work Email',
     submit: 'Submit',
-    waFallback: '💬 WhatsApp Live Chat',
-    emailFallback: '✉️ Email: nancy@mlmlip.com',
+    waFallback: 'WhatsApp Live Chat',
+    emailFallback: 'Email: nancy@mlmlip.com',
     statusSending: 'Transmitting to lab chemist...',
     statusOk: '✓ Received! Lab dossier sent to ',
     statusFailPrefix: 'Submission delayed. Reach us on '
@@ -51,17 +51,17 @@ const i18n = {
     headerTitle: 'Bureau Technique de Formulation',
     headerSub: 'FAQ instantanée & messagerie · Réponse sous 4 heures ouvrées',
     quickTitle: 'Sujets fréquemment consultés :',
-    faqMoq: '📦 Qu\'est-ce que la MOQ par produit ?',
-    faqSampling: '⚡ En combien de temps les échantillons labo sont-ils faits ?',
-    faqLeaks: '🛡️ Comment prévenez-vous les fuites d\'emballage des huiles à lèvres ?',
-    faqCompliance: '📜 Quels documents UE CPNP & US FDA fournissez-vous ?',
-    faqQuote: '🎯 Comment obtenir un devis de production exact ?',
-    formTitle: '⚡ Demander un échantillon labo & dossier de formule',
+    faqMoq: 'Qu\'est-ce que la MOQ par produit ?',
+    faqSampling: 'En combien de temps les échantillons labo sont-ils faits ?',
+    faqLeaks: 'Comment prévenez-vous les fuites d\'emballage des huiles à lèvres ?',
+    faqCompliance: 'Quels documents UE CPNP & US FDA fournissez-vous ?',
+    faqQuote: 'Comment obtenir un devis de production exact ?',
+    formTitle: 'Demander un échantillon labo & dossier de formule',
     emailPlaceholder: 'Saisissez votre e-mail professionnel...',
     emailAria: 'E-mail professionnel',
     submit: 'Envoyer',
-    waFallback: '💬 Chat WhatsApp en direct',
-    emailFallback: '✉️ E-mail : nancy@mlmlip.com',
+    waFallback: 'Chat WhatsApp en direct',
+    emailFallback: 'E-mail : nancy@mlmlip.com',
     statusSending: 'Transmission au chimiste du laboratoire...',
     statusOk: '✓ Reçu ! Dossier labo envoyé à ',
     statusFailPrefix: 'Envoi retardé. Contactez-nous sur '
@@ -75,17 +75,17 @@ const i18n = {
     headerTitle: 'Escritorio Técnico de Formulación',
     headerSub: 'FAQ instantánea & buzón de mensajes · Respuesta típica en 4 horas laborables',
     quickTitle: 'Temas consultados con frecuencia:',
-    faqMoq: '📦 ¿Cuál es la MOQ por producto?',
-    faqSampling: '⚡ ¿Qué tan rápido se elaboran las muestras de laboratorio?',
-    faqLeaks: '🛡️ ¿Cómo previenen las fugas en el empaquetado de aceites labiales?',
-    faqCompliance: '📜 ¿Qué documentos UE CPNP y US FDA proporcionan?',
-    faqQuote: '🎯 ¿Cómo obtengo una cotización de producción exacta?',
-    formTitle: '⚡ Solicitar muestra de laboratorio y dosificar fórmula',
+    faqMoq: '¿Cuál es la MOQ por producto?',
+    faqSampling: '¿Qué tan rápido se elaboran las muestras de laboratorio?',
+    faqLeaks: '¿Cómo previenen las fugas en el empaquetado de aceites labiales?',
+    faqCompliance: '¿Qué documentos UE CPNP y US FDA proporcionan?',
+    faqQuote: '¿Cómo obtengo una cotización de producción exacta?',
+    formTitle: 'Solicitar muestra de laboratorio y dosificar fórmula',
     emailPlaceholder: 'Ingrese su correo de trabajo...',
     emailAria: 'Correo de trabajo',
     submit: 'Enviar',
-    waFallback: '💬 Chat en vivo de WhatsApp',
-    emailFallback: '✉️ Correo: nancy@mlmlip.com',
+    waFallback: 'Chat en vivo de WhatsApp',
+    emailFallback: 'Correo: nancy@mlmlip.com',
     statusSending: 'Transmitiendo al químico del laboratorio...',
     statusOk: '✓ ¡Recibido! Dosificar enviado a ',
     statusFailPrefix: 'Envío retrasado. Contáctenos en '
@@ -99,7 +99,9 @@ const L = i18n[lang];
   <button class="chat-launcher-btn" id="chat-launcher" aria-label="Open 24/7 Lip Formulation Support">
     <div class="launcher-avatar">
       <span class="avatar-ring"></span>
-      <span class="avatar-icon">🔬</span>
+      <span class="avatar-icon" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5l-4 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-9V3"/></svg>
+      </span>
     </div>
     <div class="launcher-text">
       <span class="status-indicator"></span>
@@ -115,7 +117,9 @@ const L = i18n[lang];
     <header class="drawer-header">
       <div class="drawer-specialist-info">
         <div class="specialist-avatar">
-          <span>🔬</span>
+          <span aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5l-4 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-9V3"/></svg>
+          </span>
           <span class="online-dot"></span>
         </div>
         <div>
@@ -176,10 +180,9 @@ const L = i18n[lang];
 <style>
   .mlm-livechat-widget {
     position: fixed;
-    /* Positioned side-by-side to the left of WhatsApp float button without vertical pile-up */
-    bottom: 16px;
-    right: 166px;
-    z-index: 9999;
+    bottom: 20px;
+    right: 20px;
+    z-index: 95;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
 
@@ -523,8 +526,8 @@ const L = i18n[lang];
 
   @media (max-width: 640px) {
     .mlm-livechat-widget {
-      bottom: 14px;
-      right: 68px;
+      bottom: 16px;
+      right: 16px;
     }
     .chat-launcher-btn {
       padding: 0;

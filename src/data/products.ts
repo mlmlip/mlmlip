@@ -47,11 +47,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Ultra-glassy crystal gloss",
     "headline": "High-refraction glassy shine with micro-hyaluronic spheres & menthol",
     "description": "Custom B2B manufacturing for Crystal Mirror Plumping Lip Gloss. Featuring Cross-linked HA, Menthol, Squalane with non-sticky mirror. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-26-01.jpg",
+    "heroImage": "/products/lipgloss-26-01.webp",
     "galleryImages": [
-      "/products/lipgloss-26-01.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-26-01.webp",
+      "/factory/cleanroom-01.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -80,11 +80,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Prismatic multi-chrome shine",
     "headline": "Multi-dimensional prismatic pearls in a sheer suspension gel",
     "description": "Custom B2B manufacturing for Holographic Multi-Chrome Lip Topper. Featuring Synthetic fluorphlogopite, Vitamin E with sparkling duochrome. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/packaging/crystal-lip-glaze-vials.jpg",
+    "heroImage": "/packaging/crystal-lip-glaze-vials.webp",
     "galleryImages": [
-      "/packaging/crystal-lip-glaze-vials.jpg",
-      "/products/lg-11-stack.jpg",
-      "/products/lg-11-detail.jpg"
+      "/packaging/crystal-lip-glaze-vials.webp",
+      "/products/lg-11-stack.webp",
+      "/products/lg-11-detail.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -113,11 +113,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Juicy tinted dewy sheen",
     "headline": "Translucent juicy tint with organic jojoba & camellia seed oil",
     "description": "Custom B2B manufacturing for Sheer Tinted Nourishing Lip Lacquer. Featuring Jojoba oil, Camellia oil, Rosa canina with sheer juicy tint. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-nude-01.jpg",
+    "heroImage": "/products/lipgloss-nude-01.webp",
     "galleryImages": [
-      "/products/lipgloss-nude-01.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-nude-01.webp",
+      "/factory/production-line-01.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -146,11 +146,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Weightless cushion glaze",
     "headline": "Polymer barrier matrix delivering zero tackiness and all-day comfort",
     "description": "Custom B2B manufacturing for Glass-Shine Non-Sticky Lip Glaze. Featuring Hydrogenated polyisobutene, Shea butter with zero-tack glass finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-slim-01.jpg",
+    "heroImage": "/products/lipgloss-slim-01.webp",
     "galleryImages": [
-      "/products/lipgloss-slim-01.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-slim-01.webp",
+      "/factory/lab-microscope-qc.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -179,11 +179,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Color-shifting optical sheen",
     "headline": "Color-shifting optical pigments engineered for editorial impact",
     "description": "Custom B2B manufacturing for Duochrome Pearl Liquid Lip Gloss. Featuring Interference mica, Meadowfoam seed oil with duochrome pearl. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-shades.jpg",
+    "heroImage": "/products/lipgloss-shades.webp",
     "galleryImages": [
-      "/products/lipgloss-shades.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-shades.webp",
+      "/factory/cleanroom-filler-02.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -212,11 +212,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Lip-smoothing plumper",
     "headline": "Marine peptide & soluble collagen matrix to smooth vertical lip lines",
     "description": "Custom B2B manufacturing for Collagen-Infused Volumizing Lip Gloss. Featuring Marine collagen, Palmitoyl tripeptide-38 with plump cushion sheen. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-39-01.jpg",
+    "heroImage": "/products/lipgloss-39-01.webp",
     "galleryImages": [
-      "/products/lipgloss-39-01.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-39-01.webp",
+      "/factory/production-line-02.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -245,11 +245,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Molten liquid metal gloss",
     "headline": "Molten liquid metal foil suspension for stage & party collections",
     "description": "Custom B2B manufacturing for Metallic Foil High-Impact Lip Gloss. Featuring Aluminum borosilicate, Argan oil with high-voltage metallic foil. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-26-03.jpg",
+    "heroImage": "/products/lipgloss-26-03.webp",
     "galleryImages": [
-      "/products/lipgloss-26-03.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-26-03.webp",
+      "/factory/cleanroom-01.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -278,11 +278,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Water-break staining gloss",
     "headline": "Water-break technology that deposits an indelible stain beneath gloss",
     "description": "Custom B2B manufacturing for Jelly Tint Long-Wear Staining Gloss. Featuring Water-dispersed pigment, Hyaluronic acid with dewy stain finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-39-02.jpg",
+    "heroImage": "/products/lipgloss-39-02.webp",
     "galleryImages": [
-      "/products/lipgloss-39-02.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-39-02.webp",
+      "/factory/production-line-01.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -311,11 +311,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Skin-repair botanical gloss",
     "headline": "Herbal lipid complex with bisabolol & sunflower seed wax",
     "description": "Custom B2B manufacturing for Botanical Calming Lip Nectar Gloss. Featuring Bisabolol, Sunflower wax, Vitamin C ester with conditioning soft gloss. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-39-03.jpg",
+    "heroImage": "/products/lipgloss-39-03.webp",
     "galleryImages": [
-      "/products/lipgloss-39-03.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-39-03.webp",
+      "/factory/lab-microscope-qc.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -344,11 +344,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Custom personalized pink bloom",
     "headline": "Thermo-reactive dyes adapting to individual lip chemistry within 60s",
     "description": "Custom B2B manufacturing for pH Color-Changing Glow Lip Gloss. Featuring Red 27 (CI 45410), Squalane, Tocopherol with ph-reactive crystal glow. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lipgloss-slim-06.jpg",
+    "heroImage": "/products/lipgloss-slim-06.webp",
     "galleryImages": [
-      "/products/lipgloss-slim-06.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lipgloss-slim-06.webp",
+      "/factory/cleanroom-filler-02.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -377,11 +377,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Micro-blur velvet mud",
     "headline": "Whipped micro-silicone powder clay delivering instant blurred soft-focus",
     "description": "Custom B2B manufacturing for Airy Velvet Matte Lip Mud. Featuring Dimethicone crosspolymer, Silica microspheres with soft-focus powdery matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lip-mud-velvet-01.jpg",
+    "heroImage": "/products/lip-mud-velvet-01.webp",
     "galleryImages": [
-      "/products/lip-mud-velvet-01.jpg",
-      "/products/mud-swatch-burgundy.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lip-mud-velvet-01.webp",
+      "/products/mud-swatch-burgundy.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -410,11 +410,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Cloud-feel pore-blurring clay",
     "headline": "Ultra-featherweight marshmallow cloud texture that blurs deep lip creases",
     "description": "Custom B2B manufacturing for Cloud Mousse Blurring Lip Clay. Featuring Polymethylsilsesquioxane, Macadamia oil with diffused cloud matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-jar-duo.jpg",
+    "heroImage": "/products/mud-jar-duo.webp",
     "galleryImages": [
-      "/products/mud-jar-duo.jpg",
-      "/products/mud-palette-chart.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/mud-jar-duo.webp",
+      "/products/mud-palette-chart.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -443,11 +443,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Mask-proof velvet mud",
     "headline": "Quick-setting volatile elastomer matrix ensuring minimal mask transfer",
     "description": "Custom B2B manufacturing for Silky Marshmallow Transfer-Proof Lip Mud. Featuring Isododecane, Trimethylsiloxysilicate with transfer-resistant matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-swatch-burgundy.jpg",
+    "heroImage": "/products/mud-swatch-burgundy.webp",
     "galleryImages": [
-      "/products/mud-swatch-burgundy.jpg",
-      "/products/mud-jar-duo.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/mud-swatch-burgundy.webp",
+      "/products/mud-jar-duo.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -476,11 +476,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Hybrid 2-in-1 lip & cheek clay",
     "headline": "Blendable multi-use paste melting effortlessly into lips and cheekbones",
     "description": "Custom B2B manufacturing for Dual-Use Lip & Cheek Soft Velvet Clay. Featuring Caprylic/Capric triglyceride, Kaolin clay with natural matte flush. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-swatch-trio.jpg",
+    "heroImage": "/products/mud-swatch-trio.webp",
     "galleryImages": [
-      "/products/mud-swatch-trio.jpg",
-      "/products/mud-palette-chart.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/mud-swatch-trio.webp",
+      "/products/mud-palette-chart.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -509,11 +509,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Single-swipe opaque saturation",
     "headline": "High-density mineral lake pigments for single-swipe opaque coverage",
     "description": "Custom B2B manufacturing for Deep Pigment Vintage Matte Lip Mud. Featuring Cosmetic lake dispersions, Jojoba ester with vintage flat matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-palette-chart.jpg",
+    "heroImage": "/products/mud-palette-chart.webp",
     "galleryImages": [
-      "/products/mud-palette-chart.jpg",
-      "/products/mud-swatch-burgundy.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/mud-palette-chart.webp",
+      "/products/mud-swatch-burgundy.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -542,11 +542,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Hydrated non-drying matte",
     "headline": "Moisturizing ceramide complex encapsulated inside matte elastomer powder",
     "description": "Custom B2B manufacturing for Whipped Soufflé Hydration Lip Mud. Featuring Ceramide NP, Sodium hyaluronate, Vitamin E with comfort moisture-matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/barrier-lip-mask-jar-01.jpg",
+    "heroImage": "/products/barrier-lip-mask-jar-01.webp",
     "galleryImages": [
-      "/products/barrier-lip-mask-jar-01.jpg",
-      "/products/mud-jar-duo.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/barrier-lip-mask-jar-01.webp",
+      "/products/mud-jar-duo.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -575,11 +575,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Weightless invisible feel",
     "headline": "Zero-weight sensation that feels like wearing nothing on the lips",
     "description": "Custom B2B manufacturing for Ultra-Light Featherweight Lip Paste. Featuring Dimethicone/Vinyl crosspolymer with bespoke sheer velvet. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/nas-sync-img-0295.jpg",
+    "heroImage": "/products/nas-sync-img-0295.webp",
     "galleryImages": [
-      "/products/nas-sync-img-0295.jpg",
-      "/products/lip-mud-velvet-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/nas-sync-img-0295.webp",
+      "/products/lip-mud-velvet-01.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -608,11 +608,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Cashmere drape & softness",
     "headline": "Luxury grade sensory emollients creating rich cashmere-smooth glide",
     "description": "Custom B2B manufacturing for Cashmere-Touch Creamy Lip Mud. Featuring Astrocaryum murumuru butter, Peptides with luxury demi-matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lip-mud-velvet-01.jpg",
+    "heroImage": "/products/lip-mud-velvet-01.webp",
     "galleryImages": [
-      "/products/lip-mud-velvet-01.jpg",
-      "/products/mud-swatch-trio.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lip-mud-velvet-01.webp",
+      "/products/mud-swatch-trio.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -641,11 +641,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Antioxidant skin-care matte",
     "headline": "Infused with Camellia sinensis extract to defend against daily oxidants",
     "description": "Custom B2B manufacturing for Green Tea Polyphenol Matte Lip Mud. Featuring Green tea EGCG, Squalane, Mica with earthy soft matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/nas-sync-img-0291.jpg",
+    "heroImage": "/products/nas-sync-img-0291.webp",
     "galleryImages": [
-      "/products/nas-sync-img-0291.jpg",
-      "/products/nas-sync-img-0295.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/nas-sync-img-0291.webp",
+      "/products/nas-sync-img-0295.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -674,11 +674,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "10-hour flexible wear mud",
     "headline": "Film-former fortified velvet mud tested for 10-hour non-flaking wear",
     "description": "Custom B2B manufacturing for Long-Wear Smooth Gliding Matte Mud. Featuring Acrylates copolymer, Castor seed oil with flexible non-cracking matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/nas-sync-img-0295.jpg",
+    "heroImage": "/products/nas-sync-img-0295.webp",
     "galleryImages": [
-      "/products/nas-sync-img-0295.jpg",
-      "/products/mud-palette-chart.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/nas-sync-img-0295.webp",
+      "/products/mud-palette-chart.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -707,11 +707,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Precision waterproof contour",
     "headline": "Retractable 2mm micro-gel core with instant waterproof setting power",
     "description": "Custom B2B manufacturing for Waterproof Gel Twist Mechanical Lip Liner. Featuring Synthetic wax, Isododecane, Microcrystalline wax with matte waterproof film. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-01-mech.jpg",
+    "heroImage": "/products/ll-01-mech.webp",
     "galleryImages": [
-      "/products/ll-01-mech.jpg",
-      "/products/ll-swatches.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-01-mech.webp",
+      "/products/ll-swatches.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -740,11 +740,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Artisan ultra-sharp definition",
     "headline": "Sustainable Californian cedarwood barrel offering ultra-sharp line fidelity",
     "description": "Custom B2B manufacturing for Traditional Cedarwood Precision Lip Pencil. Featuring Hydrogenated palm kernel glycerides, Carnauba with classic velvet matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-02-cedar.jpg",
+    "heroImage": "/products/ll-02-cedar.webp",
     "galleryImages": [
-      "/products/ll-02-cedar.jpg",
-      "/products/ll-05-rosegold.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-02-cedar.webp",
+      "/products/ll-05-rosegold.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -773,11 +773,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Micro-contour lip definition",
     "headline": "Ultra-slim lead engineered for micro-filling and realistic lip enhancement",
     "description": "Custom B2B manufacturing for 1.5mm Micro-Sculpting Lip Contour Liner. Featuring Cyclopentasiloxane, Trimethylsiloxysilicate with transfer-resistant matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-03-micro.jpg",
+    "heroImage": "/products/ll-03-micro.webp",
     "galleryImages": [
-      "/products/ll-03-micro.jpg",
-      "/products/ll-swatches.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ll-03-micro.webp",
+      "/products/ll-swatches.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -806,11 +806,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "3D plumping boundary definer",
     "headline": "Infused with ginger root resin & menthyl lactate for subtle edge contour",
     "description": "Custom B2B manufacturing for 3D Contouring Plumping Lip Shaper. Featuring Zingiber officinale extract, Menthol with velvety contour matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-04-jumbo.jpg",
+    "heroImage": "/products/ll-04-jumbo.webp",
     "galleryImages": [
-      "/products/ll-04-jumbo.jpg",
-      "/products/ll-12-crayons.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-04-jumbo.webp",
+      "/products/ll-12-crayons.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -839,11 +839,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "24H high-endurance barrier",
     "headline": "Tested resistant to sweat, sebum, and beverage transfer across 24 hours",
     "description": "Custom B2B manufacturing for 24H Smudge-Proof Lock Lip Pencil. Featuring Dimethicone, Polyethylene, Ceresin with indelible matte barrier. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-05-rosegold.jpg",
+    "heroImage": "/products/ll-05-rosegold.webp",
     "galleryImages": [
-      "/products/ll-05-rosegold.jpg",
-      "/products/ll-02-cedar.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ll-05-rosegold.webp",
+      "/products/ll-02-cedar.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -872,11 +872,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Pro-artist ombre blending",
     "headline": "Precision liner on one end and synthetic micro-blending brush on the other",
     "description": "Custom B2B manufacturing for Dual-Ended Lip Liner with Kabuki Brush. Featuring Meadowfoam seed oil, Candelilla wax with seamless gradient matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-06-pink-carton.jpg",
+    "heroImage": "/products/ll-06-pink-carton.webp",
     "galleryImages": [
-      "/products/ll-06-pink-carton.jpg",
-      "/products/ll-07-pink-bundle.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-06-pink-carton.webp",
+      "/products/ll-07-pink-bundle.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -905,11 +905,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Clean beauty certified contour",
     "headline": "100% beeswax-free clean formula utilizing sunflower and rice bran wax",
     "description": "Custom B2B manufacturing for Clean Vegan Plant-Wax Nourishing Liner. Featuring Oryza sativa bran wax, Sunflower wax, Shea with comfortable satin matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-07-pink-bundle.jpg",
+    "heroImage": "/products/ll-07-pink-bundle.webp",
     "galleryImages": [
-      "/products/ll-07-pink-bundle.jpg",
-      "/products/ll-06-pink-carton.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-07-pink-bundle.webp",
+      "/products/ll-06-pink-carton.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -938,11 +938,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Hyperpigmentation lip corrector",
     "headline": "Formulated to neutralize uneven lip hyperpigmentation prior to color application",
     "description": "Custom B2B manufacturing for Nude Base Correcting & Neutralizing Definer. Featuring Titanium dioxide, Zinc oxide, Squalane with color-neutralizing matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-08-white-20.jpg",
+    "heroImage": "/products/ll-08-white-20.webp",
     "galleryImages": [
-      "/products/ll-08-white-20.jpg",
-      "/products/lip-liner-collection-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ll-08-white-20.webp",
+      "/products/lip-liner-collection-01.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -971,11 +971,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Skip-free buttery glide",
     "headline": "Effortless skip-free glide that never tugs or pulls fragile lip skin",
     "description": "Custom B2B manufacturing for Creamy-Glide High-Pigment Lip Contour. Featuring Cocoa seed butter, Tocopheryl acetate with rich satin-matte finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lip-liner-collection-01.jpg",
+    "heroImage": "/products/lip-liner-collection-01.webp",
     "galleryImages": [
-      "/products/lip-liner-collection-01.jpg",
-      "/products/ll-swatches.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lip-liner-collection-01.webp",
+      "/products/ll-swatches.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1004,11 +1004,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Universal anti-feathering barrier",
     "headline": "Transparent silica-wax core preventing bleeding and feathering of rich glosses",
     "description": "Custom B2B manufacturing for Invisible Anti-Feathering Lip Barrier Pencil. Featuring Silica, Ozokerite, Dimethicone with invisible lock barrier. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ll-11-16shades.jpg",
+    "heroImage": "/products/ll-11-16shades.webp",
     "galleryImages": [
-      "/products/ll-11-16shades.jpg",
-      "/products/ll-swatches.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ll-11-16shades.webp",
+      "/products/ll-swatches.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1037,11 +1037,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Iconic luxury satin lipstick",
     "headline": "Timeless luxury satin formula offering rich payoff and deep conditioning",
     "description": "Custom B2B manufacturing for Classic Satin Moisturizing Bullet Lipstick. Featuring Castor seed oil, Candelilla wax, Vitamin E with luminous satin sheen. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-01-single.jpg",
+    "heroImage": "/products/ls-01-single.webp",
     "galleryImages": [
-      "/products/ls-01-single.jpg",
-      "/products/ls-02-box.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-01-single.webp",
+      "/products/ls-02-box.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1070,11 +1070,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Powder-cloud modern matte",
     "headline": "Airbrushed powdery matte lipstick delivering intense color with zero drag",
     "description": "Custom B2B manufacturing for Ultra-Matte Weightless Powder Lipstick. Featuring Polymethylsilsesquioxane, Shea butter with airbrushed soft matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-02-box.jpg",
+    "heroImage": "/products/ls-02-box.webp",
     "galleryImages": [
-      "/products/ls-02-box.jpg",
-      "/products/ls-08-dims.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-02-box.webp",
+      "/products/ls-08-dims.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1103,11 +1103,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Prestige magnetic click lipstick",
     "headline": "Prestige 350g magnetic snap closure with opulent rich emollient formulation",
     "description": "Custom B2B manufacturing for Magnetic Luxury Creamy Lip Bullet. Featuring Murumuru butter, Camellia japonica oil with rich luminous cream. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/bullet-lipstick-magnetic-01.jpg",
+    "heroImage": "/products/bullet-lipstick-magnetic-01.webp",
     "galleryImages": [
-      "/products/bullet-lipstick-magnetic-01.jpg",
-      "/products/ls-01-single.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/bullet-lipstick-magnetic-01.webp",
+      "/products/ls-01-single.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1136,11 +1136,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Melting butter shine lipstick",
     "headline": "Melt-on-contact glossy balm bullet that turns into a reflective oil veil",
     "description": "Custom B2B manufacturing for Sheer Shine Butter Balm Lipstick. Featuring Mango seed butter, Polybutene, Phytosteryl with high-gloss reflective glaze. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-04-flat16.jpg",
+    "heroImage": "/products/ls-04-flat16.webp",
     "galleryImages": [
-      "/products/ls-04-flat16.jpg",
-      "/products/ls-06-swatch-nude.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-04-flat16.webp",
+      "/products/ls-06-swatch-nude.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1169,11 +1169,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "All-day smudge-free lipstick",
     "headline": "Dual-phase lipstick locking pigment molecules securely against lip tissue",
     "description": "Custom B2B manufacturing for Long-Lasting Transfer-Resistant Lipstick. Featuring Silicone resin, Carnauba wax, Silica with transfer-resistant semi-matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-05-group16.jpg",
+    "heroImage": "/products/ls-05-group16.webp",
     "galleryImages": [
-      "/products/ls-05-group16.jpg",
-      "/products/ls-07-swatch-bold.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ls-05-group16.webp",
+      "/products/ls-07-swatch-bold.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1202,11 +1202,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Anti-wrinkle peptide lipstick",
     "headline": "Encapsulated Matrixyl 3000 & hyaluronic spheres to visibly restore lip density",
     "description": "Custom B2B manufacturing for Anti-Aging Peptide Firming Lipstick. Featuring Palmitoyl tripeptide-1, Sodium hyaluronate with plumping dewy satin. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-06-swatch-nude.jpg",
+    "heroImage": "/products/ls-06-swatch-nude.webp",
     "galleryImages": [
-      "/products/ls-06-swatch-nude.jpg",
-      "/products/ls-04-flat16.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-06-swatch-nude.webp",
+      "/products/ls-04-flat16.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1235,11 +1235,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "All-day comfort velvet",
     "headline": "Balance between hydration and soft-focus texture for comfortable day-to-night wear",
     "description": "Custom B2B manufacturing for Semi-Matte Velvet Cushion Lipstick. Featuring Jojoba esters, Hydrogenated polycyclopentadiene with velvety demi-matte. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-07-swatch-bold.jpg",
+    "heroImage": "/products/ls-07-swatch-bold.webp",
     "galleryImages": [
-      "/products/ls-07-swatch-bold.jpg",
-      "/products/ls-05-group16.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-07-swatch-bold.webp",
+      "/products/ls-05-group16.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1268,11 +1268,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Jeweled glitter-core lipstick",
     "headline": "Surface coated with micro-fine diamond glitter spray for dazzling retail presentation",
     "description": "Custom B2B manufacturing for Shimmer Foil Metallic Party Lipstick. Featuring Calcium sodium borosilicate, Squalane with multidimensional diamond sparkle. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-08-dims.jpg",
+    "heroImage": "/products/ls-08-dims.webp",
     "galleryImages": [
-      "/products/ls-08-dims.jpg",
-      "/products/ls-02-box.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ls-08-dims.webp",
+      "/products/ls-02-box.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1301,11 +1301,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Clean beauty sensitive lipstick",
     "headline": "EWG-compliant, fragrance-free formula created exclusively with purified mineral oxides",
     "description": "Custom B2B manufacturing for Clean Mineral Pigment Sensitive Lip Lipstick. Featuring Zinc oxide, Iron oxides, Organic jojoba with healthy nourishing cream. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/ls-01-single.jpg",
+    "heroImage": "/products/ls-01-single.webp",
     "galleryImages": [
-      "/products/ls-01-single.jpg",
-      "/products/ls-06-swatch-nude.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ls-01-single.webp",
+      "/products/ls-06-swatch-nude.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1334,11 +1334,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Sustainable refillable luxury",
     "headline": "Removable inner cartridge system reducing secondary packaging waste by 65%",
     "description": "Custom B2B manufacturing for Refillable Eco-Luxury Aluminum Lipstick. Featuring Botanical waxes, Tripeptide-38, Vitamin E with prestige satin or matte finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/bullet-lipstick-magnetic-01.jpg",
+    "heroImage": "/products/bullet-lipstick-magnetic-01.webp",
     "galleryImages": [
-      "/products/bullet-lipstick-magnetic-01.jpg",
-      "/products/ls-08-dims.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/bullet-lipstick-magnetic-01.webp",
+      "/products/ls-08-dims.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1367,11 +1367,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Pure botanical golden elixir",
     "headline": "Golden cold-pressed lipid blend: jojoba, rosehip, avocado, argan, marula, almond, camellia",
     "description": "Custom B2B manufacturing for 7-Botanical Pure Nourishing Lip Oil. Featuring Rosehip oil, Jojoba oil, Marula oil with mirror-finish nourishing veil. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-01.jpg",
+    "heroImage": "/products/lo-01.webp",
     "galleryImages": [
-      "/products/lo-01.jpg",
-      "/products/lo-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-01.webp",
+      "/products/lo-01-detail.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1400,11 +1400,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Intuitive personalized tint oil",
     "headline": "Micro-encapsulated red pigments that react to skin warmth for an organic flush",
     "description": "Custom B2B manufacturing for pH-Smart Color-Reviving Glow Lip Oil. Featuring CI 45410, Meadowfoam seed oil, Tocopherol with luminous bespoke pink glow. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-02.jpg",
+    "heroImage": "/products/lo-02.webp",
     "galleryImages": [
-      "/products/lo-02.jpg",
-      "/products/peptide-lip-oil-01.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-02.webp",
+      "/products/peptide-lip-oil-01.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1433,11 +1433,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Multi-depth cellular hydration oil",
     "headline": "5 molecular weights of hyaluronic acid delivering multi-depth cellular hydration",
     "description": "Custom B2B manufacturing for 5D Hyaluronic Acid Plumping Lip Nectar. Featuring 5D Hyaluronic complex, Squalane with ultra-plump water shine. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-03.jpg",
+    "heroImage": "/products/lo-03.webp",
     "galleryImages": [
-      "/products/lo-03.jpg",
-      "/products/lo-03-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lo-03.webp",
+      "/products/lo-03-detail.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1466,11 +1466,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Lipid barrier recovery oil",
     "headline": "Lipid-replenishing formula targeting chronically dry, peeling and chapped lips",
     "description": "Custom B2B manufacturing for Rosehip & Squalane Barrier Repair Lip Oil. Featuring Organic Rosa canina, Olive squalane with soothing restorative cushion. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-04.jpg",
+    "heroImage": "/products/lo-04.webp",
     "galleryImages": [
-      "/products/lo-04.jpg",
-      "/products/lo-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-04.webp",
+      "/products/lo-01-detail.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1499,11 +1499,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Medicinal honey treatment oil",
     "headline": "Pharmaceutical grade Manuka honey MGO 400+ paired with biomimetic copper peptides",
     "description": "Custom B2B manufacturing for Manuka Honey & Peptide Lip Serum Oil. Featuring Manuka honey extract, Copper tripeptide-1 with glossy restorative barrier. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-05.jpg",
+    "heroImage": "/products/lo-05.webp",
     "galleryImages": [
-      "/products/lo-05.jpg",
-      "/products/peptide-lip-oil-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lo-05.webp",
+      "/products/peptide-lip-oil-01.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1532,11 +1532,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Zero-stick glass glaze oil",
     "headline": "High molecular weight polymer creating wet-look shine with completely dry, non-tacky touch",
     "description": "Custom B2B manufacturing for Non-Sticky Jelly Glaze Lip Oil. Featuring Polyglyceryl-2 isostearate, Sunflower wax with non-sticky glass finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-06.jpg",
+    "heroImage": "/products/lo-06.webp",
     "galleryImages": [
-      "/products/lo-06.jpg",
-      "/products/lo-03-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-06.webp",
+      "/products/lo-03-detail.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1565,11 +1565,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Nocturnal cellular renewal oil",
     "headline": "Rich nighttime lip sleep serum infused with retinol palmitate & squalane",
     "description": "Custom B2B manufacturing for Overnight Intensive Recovery Lip Oil. Featuring Retinyl palmitate, Phytosterols, Bisabolol with rich protective sleep cushion. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-07.jpg",
+    "heroImage": "/products/lo-07.webp",
     "galleryImages": [
-      "/products/lo-07.jpg",
-      "/products/lo-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-07.webp",
+      "/products/lo-01-detail.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1598,11 +1598,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "24K luxury gold treatment",
     "headline": "Suspended real 24-karat gold micro-leaf floating in a transparent nourishing squalane base",
     "description": "Custom B2B manufacturing for 24K Golden Flake Infused Lip Oil. Featuring 24K gold flakes, Plant squalane, Jojoba with radiant dewy gold reflection. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-08.jpg",
+    "heroImage": "/products/lo-08.webp",
     "galleryImages": [
-      "/products/lo-08.jpg",
-      "/products/peptide-lip-oil-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lo-08.webp",
+      "/products/peptide-lip-oil-01.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1631,11 +1631,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Glacial sensory refresh oil",
     "headline": "Swiss peppermint and spearmint essential oils delivering instant cooling sensations",
     "description": "Custom B2B manufacturing for Glacial Mint Invigorating Lip Oil. Featuring Mentha piperita oil, Eucalyptus extract with crisp fresh water shine. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-09.jpg",
+    "heroImage": "/products/lo-09.webp",
     "galleryImages": [
-      "/products/lo-09.jpg",
-      "/products/lo-03-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-09.webp",
+      "/products/lo-03-detail.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1664,11 +1664,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "UV defensive sun shield oil",
     "headline": "Clear non-whitening chemical-free mineral sunscreen defense against photo-aging",
     "description": "Custom B2B manufacturing for Broad Spectrum SPF 15 Daily Lip Oil. Featuring Zinc oxide (nano-free dispersion), Vitamin E with non-greasy sun protection sheen. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-10.jpg",
+    "heroImage": "/products/lo-10.webp",
     "galleryImages": [
-      "/products/lo-10.jpg",
-      "/products/lo-01-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lo-10.webp",
+      "/products/lo-01-detail.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1697,11 +1697,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Overnight keratin repair mask",
     "headline": "Enriched with wild strawberry, raspberry, and goji berry extracts to dissolve dead lip cells",
     "description": "Custom B2B manufacturing for Berry Complex Overnight Repair Lip Mask. Featuring Berry fruit complex, Ascorbic acid, Shea with velvety protective film. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/barrier-lip-mask-jar-01.jpg",
+    "heroImage": "/products/barrier-lip-mask-jar-01.webp",
     "galleryImages": [
-      "/products/barrier-lip-mask-jar-01.jpg",
-      "/products/mud-swatch-burgundy.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/barrier-lip-mask-jar-01.webp",
+      "/products/mud-swatch-burgundy.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1730,11 +1730,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "15-minute emergency plump patch",
     "headline": "Transdermal hydrogel patches saturated in marine collagen, niacinamide & rose water",
     "description": "Custom B2B manufacturing for Hydrogel Collagen Plumping Lip Patches. Featuring Hydrolyzed collagen, Niacinamide, Rose water with intense moisture infusion. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-swatch-burgundy.jpg",
+    "heroImage": "/products/mud-swatch-burgundy.webp",
     "galleryImages": [
-      "/products/mud-swatch-burgundy.jpg",
-      "/products/barrier-lip-mask-jar-01.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/mud-swatch-burgundy.webp",
+      "/products/barrier-lip-mask-jar-01.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1763,11 +1763,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Occlusive nutritive hive balm",
     "headline": "Concentrated hive nutrients creating an occlusive restorative cocoon for dry cracked lips",
     "description": "Custom B2B manufacturing for Royal Jelly & Propolis Barrier Sleeping Pack. Featuring Propolis extract, Royal jelly, Beeswax with nourishing dew wrap. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-jar-duo.jpg",
+    "heroImage": "/products/mud-jar-duo.webp",
     "galleryImages": [
-      "/products/mud-jar-duo.jpg",
-      "/products/barrier-lip-mask-jar-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/mud-jar-duo.webp",
+      "/products/barrier-lip-mask-jar-01.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1796,11 +1796,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Gentle resurfacing polish",
     "headline": "Microfine brown sugar crystals suspended in coconut oil and sweet almond butter",
     "description": "Custom B2B manufacturing for Natural Cane Sugar Gentle Lip Polish Scrub. Featuring Sucrose, Coconut oil, Sweet almond oil with polished velvety soft canvas. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/mud-swatch-trio.jpg",
+    "heroImage": "/products/mud-swatch-trio.webp",
     "galleryImages": [
-      "/products/mud-swatch-trio.jpg",
-      "/products/mud-jar-duo.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/mud-swatch-trio.webp",
+      "/products/mud-jar-duo.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1829,11 +1829,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Dermatological lipid recovery salve",
     "headline": "Physiological lipid ratio: Ceramides EOP, NP, AP + cholesterol for cracked lips",
     "description": "Custom B2B manufacturing for Triple Ceramide SOS Chapped Lip Salve. Featuring Ceramide 1, 3, 6-II, Phytosphingosine with non-sticky occlusive seal. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lb-03-hero.jpg",
+    "heroImage": "/products/zinc-tip-tube-04.webp",
     "galleryImages": [
-      "/products/lb-03-hero.jpg",
-      "/products/lb-03-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/zinc-tip-tube-04.webp",
+      "/products/lb-03-detail.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1862,11 +1862,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Antioxidant calming green balm",
     "headline": "Organic ceremonial-grade Japanese green tea butter to calm inflamed lip borders",
     "description": "Custom B2B manufacturing for Uji Matcha Soothing Antioxidant Lip Balm. Featuring Organic matcha powder, Squalane, Murumuru with soft soothing matte barrier. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/matcha-lip-balm-01.jpg",
+    "heroImage": "/products/matcha-lip-balm-01.webp",
     "galleryImages": [
-      "/products/matcha-lip-balm-01.jpg",
-      "/factory/cleanroom-01.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/matcha-lip-balm-01.webp",
+      "/factory/production-line-02.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1895,11 +1895,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Ultra-rich comforting nourishment",
     "headline": "Unrefined African shea butter blended with real Madagascar vanilla bean oleoresin",
     "description": "Custom B2B manufacturing for Raw Shea & Bourbon Vanilla Conditioning Pot. Featuring Butyrospermum parkii, Vanilla planifolia extract with warm supple protective sheen. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/anhydrous-lip-balm-01.jpg",
+    "heroImage": "/products/anhydrous-lip-balm-01.webp",
     "galleryImages": [
-      "/products/anhydrous-lip-balm-01.jpg",
-      "/products/lb-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/anhydrous-lip-balm-01.webp",
+      "/products/lb-01-detail.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1928,11 +1928,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Instant water-burst cream",
     "headline": "Emulsion technology that bursts into refreshing micro-droplets upon lip contact",
     "description": "Custom B2B manufacturing for Melt-In Water Burst Hyaluronic Lip Cream. Featuring Hyaluronic acid, Betaine, Trehalose with weightless dewy moisture veil. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lo-03.jpg",
+    "heroImage": "/packaging/cooling-alloy-tip-tube.webp",
     "galleryImages": [
-      "/products/lo-03.jpg",
-      "/products/lo-03-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/packaging/cooling-alloy-tip-tube.webp",
+      "/products/lo-03-detail.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1961,11 +1961,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Perioral wrinkle reduction cream",
     "headline": "Targeted formula reducing smoker lines, perioral wrinkles, and loss of vermilion definition",
     "description": "Custom B2B manufacturing for Oligopeptide-1 Intensive Anti-Wrinkle Lip Cream. Featuring Palmitoyl tripeptide-5, Oligopeptide-1, Retinol with silky semi-matte firming film. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/lb-02-hero.jpg",
+    "heroImage": "/packaging/airless-vacuum-pen.webp",
     "galleryImages": [
-      "/products/lb-02-hero.jpg",
-      "/products/lb-02-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/packaging/airless-vacuum-pen.webp",
+      "/products/lb-02-detail.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -1994,11 +1994,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Multi-action tinted daily butter",
     "headline": "Multi-tasking day formula providing deep barrier moisture and fresh wash of color",
     "description": "Custom B2B manufacturing for Dewy Tinted Barrier Day Lip Butter. Featuring Cupuacu butter, Jojoba esters, Mineral tint with fresh dewy petal finish. Fully customizable formula viscosity, active concentrations, packaging components, and Pantone shade matching from 500 pieces MOQ.",
-    "heroImage": "/products/barrier-lip-mask-jar-01.jpg",
+    "heroImage": "/products/lo-09.webp",
     "galleryImages": [
-      "/products/barrier-lip-mask-jar-01.jpg",
-      "/products/mud-swatch-trio.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-09.webp",
+      "/products/mud-swatch-trio.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2027,12 +2027,12 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Multi-chrome shift pigment",
     "headline": "Architectural wave crystal vials bursting with color-shifting duochrome and holographic pearl suspension",
     "description": "Private label 12-shade Liquid Chameleon Multi-Chrome Lip Glaze (MRB-01 to MRB-12) built in sculpted heavy acrylic wave bottles. Biodegradable pearlescent suspension prevents settling across shelf life.",
-    "heroImage": "/products/lg-11-hero.jpg",
+    "heroImage": "/products/lg-11-hero.webp",
     "galleryImages": [
-      "/products/lg-11-hero.jpg",
-      "/products/lg-11-grid.jpg",
-      "/products/lg-11-stack.jpg",
-      "/products/lg-11-detail.jpg"
+      "/products/lg-11-hero.webp",
+      "/products/lg-11-grid.webp",
+      "/products/lg-11-stack.webp",
+      "/products/lg-11-detail.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2061,11 +2061,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Soft-squeeze angled applicator",
     "headline": "Portable cushioned squeeze-tube gloss delivering mirror glaze, suspended pearl or sheer jelly payoff",
     "description": "Private label Squeeze-Tube Lip Gloss engineered for rapid Gen-Z & TikTok Shop fulfillment. Compatible with clear, frosted, pearlized and pigmented cushion formulas.",
-    "heroImage": "/products/lg-12-hero.jpg",
+    "heroImage": "/products/lg-12-hero.webp",
     "galleryImages": [
-      "/products/lg-12-hero.jpg",
-      "/products/lg-12-sq2.jpg",
-      "/products/lg-12-sq3.jpg"
+      "/products/lg-12-hero.webp",
+      "/products/lg-12-sq2.webp",
+      "/products/lg-12-sq3.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2094,11 +2094,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "26-shade diamond sparkle",
     "headline": "Micro-milled reflective shimmer suspended in lightweight plumping gloss across 26 turnkey shades",
     "description": "Private label S26 Diamond Shimmer Lip Gloss series offering 26 market-tested nude, coral, rose, plum, and clear glitter tones with immediate custom branding from 500 pcs per SKU.",
-    "heroImage": "/products/lg-13-hero.jpg",
+    "heroImage": "/products/lg-13-hero.webp",
     "galleryImages": [
-      "/products/lg-13-hero.jpg",
-      "/products/lg-13-swatch.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lg-13-hero.webp",
+      "/products/lg-13-swatch.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2127,11 +2127,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "2-in-1 peel tint + gloss seal",
     "headline": "All-day waterproof peel-off lip stain paired on the flip end with high-gloss conditioning topcoat",
     "description": "Custom B2B Dual-End Peel & Gloss Lip Stain combining polymeric film-forming tint on one side with crystal plumping gloss on the opposite end for multi-look DTC bundles.",
-    "heroImage": "/products/lm-11-peel-1.jpg",
+    "heroImage": "/products/lm-11-peel-1.webp",
     "galleryImages": [
-      "/products/lm-11-peel-1.jpg",
-      "/products/lm-11-peel-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lm-11-peel-1.webp",
+      "/products/lm-11-peel-detail.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2160,11 +2160,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "12-hour transfer-proof stain",
     "headline": "Clean-peel film sets in 5 minutes to lock soft coral, rosewood and berry pigment directly onto lips",
     "description": "Private label Peel-Off Lip Tint engineered for zero cup transfer, clean intact peel-off strip formation, and comfortable hydrating feel after film removal.",
-    "heroImage": "/products/lm-12-peel-2.jpg",
+    "heroImage": "/products/lm-12-peel-2.webp",
     "galleryImages": [
-      "/products/lm-12-peel-2.jpg",
-      "/products/lm-12-peel-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lm-12-peel-2.webp",
+      "/products/lm-12-peel-detail.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2193,11 +2193,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Peel-off lip liner stain",
     "headline": "Semi-permanent peel-off lip liner tint that locks sculpted lip contours for up to 12 hours",
     "description": "Custom Chrome Silver Tube Peel-Off Lip Contour Liner across 5 trending nudes and cinnamon berries — draws crisp contour lines that peel off cleanly leaving smudge-proof stain.",
-    "heroImage": "/products/lm-13-peel-3.jpg",
+    "heroImage": "/products/lm-13-peel-3.webp",
     "galleryImages": [
-      "/products/lm-13-peel-3.jpg",
-      "/products/lm-13-peel-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lm-13-peel-3.webp",
+      "/products/lm-13-peel-detail.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2226,11 +2226,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Micro-tip peel stain",
     "headline": "Ultra-fine pointed brush outlines or fills rich espresso, cherry and plum stains that never smear",
     "description": "Private label Lacquer Noir Precision Peel Stain in 6 high-impact editorial shades. Designed with micro-silicone brush tip for clean cup-bow sculpting.",
-    "heroImage": "/products/lm-14-peel-4.jpg",
+    "heroImage": "/products/lm-14-peel-4.webp",
     "galleryImages": [
-      "/products/lm-14-peel-4.jpg",
-      "/products/lm-14-peel-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lm-14-peel-4.webp",
+      "/products/lm-14-peel-detail.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2259,11 +2259,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Mask-proof tattoo lip tint",
     "headline": "Travel-friendly 2ml peel-off lip tint engineered for gym, swim and viral social demos",
     "description": "Private label Compact Blush-Matte Peel-Off Lip Tint delivering viral peel reveal visuals and 10+ hour stain longevity.",
-    "heroImage": "/products/lm-15-peel-5.jpg",
+    "heroImage": "/products/lm-15-peel-5.webp",
     "galleryImages": [
-      "/products/lm-15-peel-5.jpg",
-      "/products/lm-15-peel-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lm-15-peel-5.webp",
+      "/products/lm-15-peel-detail.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2292,11 +2292,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Non-drying frosted velvet",
     "headline": "Rose-bronze metallic closure paired with soft-blur suede liquid velvet across 8 editorial tones",
     "description": "Private label Frosted Matte Velvet Tint crafted in thick-walled matte acrylic vials with anodized bronze caps and velvet mousse suspension.",
-    "heroImage": "/products/lm-16-bronze-tint.jpg",
+    "heroImage": "/products/lm-16-bronze-tint.webp",
     "galleryImages": [
-      "/products/lm-16-bronze-tint.jpg",
-      "/products/lm-16-bronze-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lm-16-bronze-tint.webp",
+      "/products/lm-16-bronze-detail.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2325,11 +2325,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "16-shade retail contour line",
     "headline": "Full 16-shade waterproof lip contour wardrobe matched to warm, cool and espresso undertones",
     "description": "Complete turn-key 16-shade matte gel lip liner assortment engineered for smooth one-swipe pigment and zero smudging beneath lip glosses or velvet muds.",
-    "heroImage": "/products/ll-11-16shades.jpg",
+    "heroImage": "/products/ll-11-16shades.webp",
     "galleryImages": [
-      "/products/ll-11-16shades.jpg",
-      "/products/ll-swatches.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/ll-11-16shades.webp",
+      "/products/ll-swatches.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2358,11 +2358,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Twist-up thick lip crayon",
     "headline": "Multi-tasking thick lip sculpting crayon doubles as full matte lip fill or blurred over-liner",
     "description": "Private label Tone-Matched Lip Crayon Pens across 11 wearable neutral-to-berry tones — twist-up retractable core needs no sharpener.",
-    "heroImage": "/products/ll-12-crayons.jpg",
+    "heroImage": "/products/ll-12-crayons.webp",
     "galleryImages": [
-      "/products/ll-12-crayons.jpg",
-      "/products/ll-04-jumbo.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/ll-12-crayons.webp",
+      "/products/ll-04-jumbo.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2391,12 +2391,12 @@ export const productsCatalog: ProductItem[] = [
     "tag": "16-shade weighted magnetic case",
     "headline": "Heavyweight black square magnetic closure with chamfered gold inner column across 16 bestselling shades",
     "description": "Turn-key 16-Shade Architect Magnetic Bullet Lipstick OEM collection (#1 to #17 calibrated spectrum), complete with Pantone matching, custom sleeve cartons, and magnetic snap closure.",
-    "heroImage": "/products/ls-05-group16.jpg",
+    "heroImage": "/products/ls-05-group16.webp",
     "galleryImages": [
-      "/products/ls-05-group16.jpg",
-      "/products/ls-04-flat16.jpg",
-      "/products/ls-06-swatch-nude.jpg",
-      "/products/ls-07-swatch-bold.jpg"
+      "/products/ls-05-group16.webp",
+      "/products/ls-04-flat16.webp",
+      "/products/ls-06-swatch-nude.webp",
+      "/products/ls-07-swatch-bold.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2425,11 +2425,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Cooling zamac massage applicator",
     "headline": "Contouring cooling metal-tip lip treatment delivers instant de-puffing chill and water-mirror shine",
     "description": "Private label Anti-Dryness Mirror Lip Oil Serum housed in gradient ombré glass bottles with precision cooling zinc-alloy contour heads.",
-    "heroImage": "/products/lo-11-essence.jpg",
+    "heroImage": "/products/lo-11-essence.webp",
     "galleryImages": [
-      "/products/lo-11-essence.jpg",
-      "/products/lo-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lo-11-essence.webp",
+      "/products/lo-01-detail.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2458,11 +2458,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "65-72C anhydrous barrier stick",
     "headline": "Everyday luxury pearl-white stick loaded with unrefined organic shea butter and ceramide barrier lipids",
     "description": "OEM anhydrous moisture lip balm engineered to a 65–72°C drop-point so sticks stay firm in summer transit without syneresis or wax blooming.",
-    "heroImage": "/products/anhydrous-lip-balm-01.jpg",
+    "heroImage": "/products/anhydrous-lip-balm-01.webp",
     "galleryImages": [
-      "/products/anhydrous-lip-balm-01.jpg",
-      "/products/lb-01-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/anhydrous-lip-balm-01.webp",
+      "/products/lb-01-detail.webp",
+      "/factory/lab-microscope-qc.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2491,11 +2491,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Heavy metal prestige balm case",
     "headline": "Minimalist brushed-silver aluminum housing protects waterless peptide & ceramide repair formulations",
     "description": "Prestige private label metal-cased lip balm built for clean beauty skincare lines and unisex everyday treatment SKUs starting from 500 pcs MOQ.",
-    "heroImage": "/products/lb-02-hero.jpg",
+    "heroImage": "/products/lb-02-hero.webp",
     "galleryImages": [
-      "/products/lb-02-hero.jpg",
-      "/products/lb-02-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/lb-02-hero.webp",
+      "/products/lb-02-detail.webp",
+      "/factory/cleanroom-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2524,11 +2524,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Ergonomic jumbo moisture core",
     "headline": "Generous oval surface area coats dry, chapped lips in one pass with concentrated plant butter emulsion",
     "description": "Private label Wide-Surface Barrier Balm developed for heavy-duty winter rescue, SOS outdoor protection, and clean derm-cosmetic brands.",
-    "heroImage": "/products/lb-03-hero.jpg",
+    "heroImage": "/products/lb-03-hero.webp",
     "galleryImages": [
-      "/products/lb-03-hero.jpg",
-      "/products/lb-03-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lb-03-hero.webp",
+      "/products/lb-03-detail.webp",
+      "/factory/cleanroom-filler-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2557,11 +2557,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Botanical capsule design",
     "headline": "Fresh green tea catechin and squalane antioxidant balm housed in tactile rounded-dome pill casing",
     "description": "Custom ODM botanical lip balm featuring antioxidant green tea lipids, cooling mint or matcha aroma options, and playful rounded pill-capsule packaging.",
-    "heroImage": "/products/matcha-lip-balm-01.jpg",
+    "heroImage": "/products/matcha-lip-balm-01.webp",
     "galleryImages": [
-      "/products/matcha-lip-balm-01.jpg",
-      "/products/lb-04-detail.jpg",
-      "/factory/production-line-01.jpg"
+      "/products/matcha-lip-balm-01.webp",
+      "/products/lb-04-detail.webp",
+      "/factory/production-line-01.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",
@@ -2590,11 +2590,11 @@ export const productsCatalog: ProductItem[] = [
     "tag": "Matte white + silver inner core",
     "headline": "Architectural matte shell with gleaming chrome inner mechanism engineered for SPF or organic formulations",
     "description": "Premium private label SPF 15–30 ready anhydrous lip balm tube featuring double-wall thermal protection and smooth ratchet swivel mechanics.",
-    "heroImage": "/products/lb-05-hero.jpg",
+    "heroImage": "/products/lb-05-hero.webp",
     "galleryImages": [
-      "/products/lb-05-hero.jpg",
-      "/products/lb-05-detail.jpg",
-      "/factory/cleanroom-01.jpg"
+      "/products/lb-05-hero.webp",
+      "/products/lb-05-detail.webp",
+      "/factory/production-line-02.webp"
     ],
     "moq": "500 pcs per shade",
     "leadTime": "7 days sampling / 15-20 days bulk",

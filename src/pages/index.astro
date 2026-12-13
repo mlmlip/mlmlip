@@ -3,20 +3,11 @@ export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GeoFAQ from '../components/GeoFAQ.astro';
 import GeoComparisonTable from '../components/GeoComparisonTable.astro';
+import LeadForm from '../components/LeadForm.astro';
 import { site, pillars, products, steps, certifications } from '../data/site';
 import { cases } from '../data/cases';
 import TrustBadges from '../components/TrustBadges.astro';
 import { getCollection } from 'astro:content';
-
-const categoryLinks = [
-  { label: 'Lip Gloss Manufacturer', href: '/lip-gloss-manufacturer/', blurb: 'Clear, tinted, shimmer and plumping gloss with custom tube and applicator.' },
-  { label: 'Lip Mud & Velvet Tint', href: '/lip-mud-manufacturer/', blurb: 'Soft-focus matte formulas with transfer-resistant, buildable colour.' },
-  { label: 'Lip Liner Manufacturer', href: '/lip-liner-manufacturer/', blurb: 'Cedarwood or twist-up liners shade-matched to your colour range.' },
-  { label: 'Lipstick Manufacturer', href: '/lipstick-manufacturer/', blurb: 'Matte, satin and shine bullets with custom case tooling.' },
-  { label: 'Lip Oil Manufacturer', href: '/lip-oil-manufacturer/', blurb: 'Peptide and botanical oil treatments with glass-like shine.' },
-  { label: 'Lip Mask Manufacturer', href: '/lip-mask-manufacturer/', blurb: 'Overnight repair masks and barrier balms in jars or tubes.' },
-  { label: 'Lip Balm Manufacturer', href: '/lip-balm-manufacturer/', blurb: 'Anhydrous shea & ceramide balms, tinted & SPF options in sticks, jars or tins.' }
-];
 
 const latestPosts = (await getCollection('blog'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -29,20 +20,20 @@ const featuredCases = cases.slice(0, 3);
   description="Private label lip gloss & lip oil manufacturer. Low 500 pcs MOQ, 7-day custom lab sampling, CPNP & FDA compliant. Get your free sample kit & fast quote."
 >
   <section style="position: relative; background: var(--plum-dark); overflow: hidden;">
-    <img src="/lip-series/lip-atelier-hero.jpg" alt="MLM Lip custom crystal lip glaze tubes and formulation showcase" width="1200" height="675" fetchpriority="high" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.42;" />
-    <div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(47,12,23,0.95) 0%, rgba(56,14,28,0.84) 55%, rgba(74,21,37,0.58) 100%);"></div>
+    <img src="/lip-series/lip-atelier-hero.webp" alt="MLM Lip custom crystal lip glaze tubes and formulation showcase" width="1200" height="675" fetchpriority="high" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.42;" />
+    <div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(38,11,20,0.95) 0%, rgba(56,14,28,0.84) 55%, rgba(72,19,35,0.58) 100%);"></div>
     <div class="wrap hero-wrap">
-      <p class="eyebrow" style="letter-spacing: 0.2em; font-weight: 600; color: var(--gold);">Custom Lip Cosmetics · OEM &amp; ODM Specialist</p>
+      <p class="eyebrow" style="letter-spacing: 0.2em; font-weight: 600; color: var(--gold-on-dark);">Custom Lip Cosmetics · OEM &amp; ODM Specialist</p>
       <h1 style="font-size: clamp(34px, 5vw, 60px); line-height: 1.1; max-width: 900px; margin-bottom: 24px; color: #fff;">
         Engineering Your Next Viral Lip Line.<br />
-        <span style="color: var(--gold); font-style: italic;">From 500 Pieces, End-to-End.</span>
+        <span style="color: var(--gold-on-dark); font-style: italic;">From 500 Pieces, End-to-End.</span>
       </h1>
       <p class="lead" style="max-width: 720px; font-size: 19px; line-height: 1.6; margin-bottom: 36px; color: #f3dde3;">
-        We manufacture benchmark-grade lip cosmetics for indie beauty founders, TikTok Shop creators, and multi-channel retailers across North America and Europe. Bespoke formulation, componentry library, and custom tooling — executed under GMPC &amp; ISO cleanroom standards.
+        We manufacture benchmark-grade lip cosmetics for indie beauty founders, TikTok Shop creators, and multi-channel retailers across North America and Europe. Bespoke formulation, componentry library, and custom tooling — executed under GMPC &amp; ISO 22716 cleanroom standards.
       </p>
       <div style="display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href="/quote/" style="padding: 16px 36px; font-size: 16px; font-weight: 600;">Build your brief</a>
-        <a class="btn ghost" href="/cases/" style="padding: 16px 32px; font-size: 16px; color: var(--gold-light); border-color: var(--gold);">View factory &amp; cases</a>
+        <a class="btn ghost" href="/cases/" style="padding: 16px 32px; font-size: 16px; color: var(--gold-light); border-color: var(--gold-on-dark);">View factory &amp; cases</a>
       </div>
       <p class="note" style="margin-top: 24px; font-size: 14px; color: var(--gold-light);">
         ✓ 500 pcs flexible MOQ &nbsp;·&nbsp; ✓ 7-day formulation sampling &nbsp;·&nbsp; ✓ 100% sample fee credited to bulk order
@@ -51,43 +42,63 @@ const featuredCases = cases.slice(0, 3);
   </section>
   <TrustBadges />
 
-  <section style="padding: 0;">
+  <!-- Section 2: 7 Core Lip Categories Elevated Above Fold + Milestone KPI Bar -->
+  <section>
     <div class="wrap">
-      <div class="card" style="margin-top: 24px; margin-bottom: 16px; position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 18px 34px; justify-content: center; padding: 20px 28px; box-shadow: var(--shadow-md);">
-        {['FDA MoCRA Registered', 'EU Microplastic-Free Compliant (Reg 2023/2055)', 'GMPC certified', 'ISO 22716', 'EU CPNP support', '500 pcs MOQ', '7-day sampling'].map((t) => (
-          <span style="font-size: 14px; color: var(--plum); font-weight: 600; letter-spacing: 0.02em;">{t}</span>
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 28px;">
+        <div>
+          <p class="eyebrow">What we produce · 7 Core Lip Categories</p>
+          <h2 style="margin-bottom: 10px;">Lip cosmetics. 100% focused.</h2>
+          <p class="lead" style="max-width:680px; margin: 0;">
+            Seven core lip categories executed with surgical precision — high-shine gloss, velvet lip mud, lip liner, bullet lipstick, peptide lip oil, overnight barrier mask, and anhydrous SPF lip balm.
+          </p>
+        </div>
+        <a class="btn ghost" href="/products/">View 78 base formulations →</a>
+      </div>
+      <div class="grid" style="margin-top:24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+        {products.map((p) => (
+          <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              {p.image ? (
+                <div class="case-media" style="margin-bottom:16px"><img height="600" width="800" src={p.image} alt={p.name} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" decoding="async" /></div>
+              ) : (
+                <div class="media-slot" style="margin-bottom:16px">Product photography in preparation</div>
+              )}
+              <h3>{p.name}</h3>
+              <p style="font-size:14.5px; line-height:1.6;">{p.body}</p>
+            </div>
+            <div>
+              <p class="note" style="margin:0 0 10px">{p.detail}</p>
+              {p.categoryHref && <p style="margin:0; font-weight:600; font-size:14px;"><a href={p.categoryHref}>Explore {p.name.split(' ')[0]} OEM →</a></p>}
+            </div>
+          </div>
         ))}
       </div>
-    </div>
-  </section>
 
-  <!-- Global Delivery Milestone Counter Bar -->
-  <section style="padding: 44px 0 36px; background: #fdfaf9; border-bottom: 1px solid var(--line);">
-    <div class="wrap">
-      <div class="grid four" style="margin-top: 8px; gap: 20px;">
-        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid #c5a059; box-shadow: var(--shadow-sm);">
-          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: #4a1525; margin: 0; line-height: 1.1;">1,200+</p>
-          <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Proven Custom Formulations</p>
+      <!-- Clinical Atelier KPI Counter Bar -->
+      <div class="grid four" style="margin-top: 40px; gap: 20px;">
+        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid var(--gold); box-shadow: var(--shadow-sm);">
+          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: var(--plum); margin: 0; line-height: 1.1; font-variant-numeric: tabular-nums;">78</p>
+          <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Proven Base Formulations (7 Categories)</p>
         </div>
-        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid #c5a059; box-shadow: var(--shadow-sm);">
-          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: #4a1525; margin: 0; line-height: 1.1;">40+</p>
-          <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Global Regulatory Compliances (FDA / EU / ASEAN)</p>
+        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid var(--gold); box-shadow: var(--shadow-sm);">
+          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: var(--plum); margin: 0; line-height: 1.1; font-variant-numeric: tabular-nums;">40+</p>
+          <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Global Regulatory Compliances (FDA MoCRA / EU CPNP)</p>
         </div>
-        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid #c5a059; box-shadow: var(--shadow-sm);">
-          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: #4a1525; margin: 0; line-height: 1.1;">15M+</p>
+        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid var(--gold); box-shadow: var(--shadow-sm);">
+          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: var(--plum); margin: 0; line-height: 1.1; font-variant-numeric: tabular-nums;">15M+</p>
           <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Annual Filling &amp; Packaging Capacity</p>
         </div>
-        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid #c5a059; box-shadow: var(--shadow-sm);">
-          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: #4a1525; margin: 0; line-height: 1.1;">7-10 Days</p>
+        <div style="text-align: center; padding: 18px 14px; background: #fff; border-radius: 10px; border: 1px solid var(--line); border-top: 3px solid var(--gold); box-shadow: var(--shadow-sm);">
+          <p style="font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: var(--plum); margin: 0; line-height: 1.1; font-variant-numeric: tabular-nums;">7 Days</p>
           <p class="note" style="margin: 8px 0 0; font-weight: 600; color: var(--ink);">Rapid Custom Sampling Turnaround</p>
         </div>
       </div>
     </div>
   </section>
 
-  
-  <!-- Industrial Rigor: GMPC Cleanroom & Quality Control -->
-  <section style="padding: 70px 0; background: #fff; border-top: 1px solid var(--line);">
+  <!-- Section 3: GMPC Cleanroom, Lab & Curated Componentry Atelier -->
+  <section class="tint" style="border-top: 1px solid var(--line);">
     <div class="wrap">
       <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 36px; flex-wrap: wrap; gap: 20px;">
         <div>
@@ -100,8 +111,8 @@ const featuredCases = cases.slice(0, 3);
       <div class="grid three" style="gap: 24px;">
         <div class="card" style="padding: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow-sm);">
           <div style="height: 220px; overflow: hidden; position: relative;">
-            <img src="/factory/cleanroom-01.jpg" alt="GMPC ISO 22716 Certified Cleanroom" style="width: 100%; height: 100%; object-fit: cover;" />
-            <span style="position: absolute; top: 12px; left: 12px; background: rgba(47,12,23,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">ISO 22716 / GMPC</span>
+            <img src="/factory/cleanroom-01.webp" alt="GMPC ISO 22716 Certified Cleanroom" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
+            <span style="position: absolute; top: 12px; left: 12px; background: rgba(38,11,20,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">ISO 22716 / GMPC</span>
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 17px; margin: 0 0 8px 0; color: var(--plum);">Class 100,000 Sterile Cleanroom</h3>
@@ -111,8 +122,8 @@ const featuredCases = cases.slice(0, 3);
 
         <div class="card" style="padding: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow-sm);">
           <div style="height: 220px; overflow: hidden; position: relative;">
-            <img src="/factory/production-line-01.jpg" alt="High-Speed Rotary Filling and Capping" style="width: 100%; height: 100%; object-fit: cover;" />
-            <span style="position: absolute; top: 12px; left: 12px; background: rgba(47,12,23,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">AUTOMATED ROTARY FILL</span>
+            <img src="/factory/production-line-01.webp" alt="High-Speed Rotary Filling and Capping" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
+            <span style="position: absolute; top: 12px; left: 12px; background: rgba(38,11,20,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">AUTOMATED ROTARY FILL</span>
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 17px; margin: 0 0 8px 0; color: var(--plum);">High-Precision Piston Dispensing</h3>
@@ -122,8 +133,8 @@ const featuredCases = cases.slice(0, 3);
 
         <div class="card" style="padding: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow-sm);">
           <div style="height: 220px; overflow: hidden; position: relative;">
-            <img src="/factory/sampling-packaging-01.jpg" alt="Laboratory Quality Control and Pilot Sampling" style="width: 100%; height: 100%; object-fit: cover;" />
-            <span style="position: absolute; top: 12px; left: 12px; background: rgba(47,12,23,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">7-DAY PROTOTYPING</span>
+            <img src="/factory/lab-microscope-qc.webp" alt="Laboratory Quality Control and Pilot Sampling" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
+            <span style="position: absolute; top: 12px; left: 12px; background: rgba(38,11,20,0.88); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px;">7-DAY PROTOTYPING</span>
           </div>
           <div style="padding: 20px;">
             <h3 style="font-size: 17px; margin: 0 0 8px 0; color: var(--plum);">In-House Color &amp; Viscosity Lab</h3>
@@ -134,13 +145,12 @@ const featuredCases = cases.slice(0, 3);
     </div>
   </section>
 
-
   <!-- Curated Componentry Showcase (Flagship Silhouettes) -->
   <section style="padding: 70px 0; background: var(--plum-dark); color: #fff; border-top: 1px solid rgba(255,255,255,0.12);">
     <div class="wrap">
       <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 36px; flex-wrap: wrap; gap: 20px;">
         <div>
-          <p style="color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px;">CURATED COMPONENTRY ATELIER</p>
+          <p style="color: var(--gold-on-dark); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px;">CURATED COMPONENTRY ATELIER</p>
           <h2 style="color: #fff; font-size: 32px; margin: 0; line-height: 1.2;">Prestige Packaging Library. Flexible 500 pcs MOQ.</h2>
         </div>
         <a href="/packaging/" style="color: var(--gold-light); font-weight: 600; font-size: 15px; text-decoration: none;">Explore All Components &amp; Tooling &rarr;</a>
@@ -149,10 +159,10 @@ const featuredCases = cases.slice(0, 3);
       <div class="grid three" style="gap: 24px;">
         <div style="background: rgba(20,16,19,0.5); border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
           <div style="height: 220px; overflow: hidden;">
-            <img src="/packaging/lip-component-dimensions-spec.jpg" alt="Precision Lip Glaze Component" style="width: 100%; height: 100%; object-fit: cover;" />
+            <img src="/packaging/lip-component-dimensions-spec.webp" alt="Precision Lip Glaze Component" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
           </div>
           <div style="padding: 20px;">
-            <span style="background: rgba(176,141,75,0.2); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">VIALS &amp; TUBES</span>
+            <span style="background: rgba(212,175,106,0.18); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">VIALS &amp; TUBES</span>
             <h3 style="color: #fff; font-size: 17px; margin: 10px 0 6px 0;">39-Shade Precision Lip Glaze Component</h3>
             <p style="color: #d6b3be; font-size: 13px; line-height: 1.5; margin: 0 0 14px 0;">Heavyweight acrylic body, anti-leak threaded wiper, engineered for viscous lip oils and muds.</p>
             <div style="font-size: 12px; color: #f3dde3; display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
@@ -164,10 +174,10 @@ const featuredCases = cases.slice(0, 3);
 
         <div style="background: rgba(20,16,19,0.5); border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
           <div style="height: 220px; overflow: hidden;">
-            <img src="/products/bullet-lipstick-magnetic-01.jpg" alt="Magnetic Bullet Lipstick Cases" style="width: 100%; height: 100%; object-fit: cover;" />
+            <img src="/products/bullet-lipstick-magnetic-01.webp" alt="Magnetic Bullet Lipstick Cases" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
           </div>
           <div style="padding: 20px;">
-            <span style="background: rgba(176,141,75,0.2); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">BULLET CASES</span>
+            <span style="background: rgba(212,175,106,0.18); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">BULLET CASES</span>
             <h3 style="color: #fff; font-size: 17px; margin: 10px 0 6px 0;">Magnetic Architect Bullet Shell</h3>
             <p style="color: #d6b3be; font-size: 13px; line-height: 1.5; margin: 0 0 14px 0;">Satisfying 350g magnetic snap closure with weighted zinc alloy base. Zero mechanical rattle.</p>
             <div style="font-size: 12px; color: #f3dde3; display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
@@ -179,10 +189,10 @@ const featuredCases = cases.slice(0, 3);
 
         <div style="background: rgba(20,16,19,0.5); border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
           <div style="height: 220px; overflow: hidden;">
-            <img src="/products/lipgloss-shades.jpg" alt="Pantone Lip Formulation Benchmark" style="width: 100%; height: 100%; object-fit: cover;" />
+            <img src="/lip-series/lip-glaze-hero-6.webp" alt="Pantone Lip Formulation Benchmark" width="800" height="533" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
           </div>
           <div style="padding: 20px;">
-            <span style="background: rgba(176,141,75,0.2); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">COLOR LAB</span>
+            <span style="background: rgba(212,175,106,0.18); color: var(--gold-light); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">COLOR LAB</span>
             <h3 style="color: #fff; font-size: 17px; margin: 10px 0 6px 0;">39 Standard Formulation Benchmarks</h3>
             <p style="color: #d6b3be; font-size: 13px; line-height: 1.5; margin: 0 0 14px 0;">Pantone-calibrated velvet muds, tints, and high-shine glosses ready for instant brand private labeling.</p>
             <div style="font-size: 12px; color: #f3dde3; display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
@@ -195,7 +205,8 @@ const featuredCases = cases.slice(0, 3);
     </div>
   </section>
 
-<section class="tint">
+  <!-- Section 4: OEM Advantage & Lip Format Technical Benchmarks -->
+  <section class="tint">
     <div class="wrap">
       <p class="eyebrow">Why founders choose us</p>
       <h2>Built for agile brands, not old-model gatekeepers</h2>
@@ -206,19 +217,19 @@ const featuredCases = cases.slice(0, 3);
         <table style="width: 100%; border-collapse: collapse; font-size: 15px;">
           <thead>
             <tr style="background: var(--blush);">
-              <th style="padding: 16px 24px; text-align: left; color: var(--plum); font-family: 'Playfair Display', serif; font-weight: 600;">Metric</th>
+              <th style="padding: 16px 24px; text-align: left; color: var(--plum); font-weight: 600;">Metric</th>
               <th style="padding: 16px 24px; text-align: left; color: var(--ink-soft);">Traditional tier-1 OEM</th>
-              <th style="padding: 16px 24px; text-align: left; color: var(--burgundy); font-family: 'Playfair Display', serif; font-weight: 600;">MLM Lip</th>
+              <th style="padding: 16px 24px; text-align: left; color: var(--burgundy); font-weight: 600;">MLM Lip</th>
             </tr>
           </thead>
           <tbody>
             {[
-              ['MOQ per SKU', '5,000 – 10,000 pcs', '500 pcs (across all categories)'],
+              ['MOQ per SKU', '5,000 – 10,000 pcs', '500 pcs (across all 7 categories)'],
               ['Sampling lead time', '4 – 8 weeks', '7 days'],
               ['Sampling fee', 'Non-refundable', '100% credited to order'],
               ['Shades affordable at launch', '1', '3 – 4'],
               ['Packaging route', 'Off-shelf catalogue', 'Library + custom tooling'],
-              ['Compliance documentation', 'Self-managed', 'GMPC + ISO + CPNP support']
+              ['Compliance documentation', 'Self-managed', 'GMPC + ISO 22716 + FDA MoCRA & EU CPNP']
             ].map((row) => (
               <tr style="border-bottom: 1px solid var(--line);">
                 <td style="padding: 14px 24px; color: var(--plum); font-weight: 600;">{row[0]}</td>
@@ -229,52 +240,6 @@ const featuredCases = cases.slice(0, 3);
           </tbody>
         </table>
       </div>
-      <p style="margin-top: 28px;"><a class="btn" href="/quote/">Start your brief</a></p>
-    </div>
-  </section>
-
-  <section class="tint">
-    <div class="wrap">
-      <p class="eyebrow">Enterprise Manufacturing Pillars</p>
-      <h2>Backed by industrial rigor</h2>
-      <div class="grid three" style="margin-top: 36px;">
-        {pillars.map((p) => (
-          <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <p class="eyebrow" style="margin-bottom: 8px; color: var(--burgundy); font-size: 11px;">{p.subtitle}</p>
-              <h3 style="font-size: 22px; line-height: 1.3; margin-bottom: 14px;">{p.title}</h3>
-              <p style="font-size: 15px; line-height: 1.65; color: var(--ink-soft);">{p.body}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <p class="eyebrow">What we produce</p>
-      <h2>Lip cosmetics. 100% focused.</h2>
-      <p class="lead" style="max-width:640px">
-        Six core lip categories executed with surgical precision — gloss, mud, liner, lipstick, peptide oil and barrier mask.
-        We do not dilute our focus; lip specialization is what sets your line apart.
-      </p>
-      <div class="grid three" style="margin-top:28px">
-        {products.map((p) => (
-          <div class="card">
-            {p.image ? (
-              <div class="case-media" style="margin-bottom:16px"><img height="600" width="800" src={p.image} alt={p.name} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" /></div>
-            ) : (
-              <div class="media-slot" style="margin-bottom:16px">Product photography in preparation</div>
-            )}
-            <h3>{p.name}</h3>
-            <p>{p.body}</p>
-            <p class="note" style="margin:0 0 12px">{p.detail}</p>
-            {p.categoryHref && <p style="margin:0"><a href={p.categoryHref}>Explore the {p.name.split(' ')[0]} program →</a></p>}
-          </div>
-        ))}
-      </div>
-      <p style="margin-top:24px"><a href="/products/">View the full product range →</a></p>
 
       <div style="margin-top:40px;">
         <GeoComparisonTable
@@ -295,208 +260,136 @@ const featuredCases = cases.slice(0, 3);
         />
         <p class="note" style="margin-top:12px;">Data based on our standardized GMPC formulation benchmarks. Viscosity tailored per exact custom brief.</p>
       </div>
+      <p style="margin-top: 24px;"><a class="btn" href="/quote/">Start your brief</a></p>
     </div>
   </section>
 
-  <!-- B2B Enterprise Testimonials Section -->
-  <section style="background: #faf6f5; padding: 76px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
-    <div class="wrap">
-      <div style="max-width: 760px; margin-bottom: 40px;">
-        <p class="eyebrow" style="color: #4a1525; font-weight: 700; letter-spacing: 0.12em;">VERIFIED SUPPLY CHAIN OUTCOMES</p>
-        <h2 style="font-size: 34px; color: #4a1525; margin: 0 0 12px 0; line-height: 1.2;">Why Global Buyers &amp; R&amp;D Directors Switch to MLM Lip</h2>
-        <p class="lead" style="font-size: 16px; color: var(--ink-soft); margin: 0;">
-          Enterprise-grade manufacturing means eliminating regulatory bottlenecks, formula separation, and deadstock risk. Here is how our technical teams solve real production pain points across Europe and North America.
-        </p>
-      </div>
-
-      <div class="grid three" style="gap: 24px;">
-        <!-- Testimonial 1: Compliance & Customs Risk Control -->
-        <div class="card" style="background: #fff; border: 1px solid rgba(197, 160, 89, 0.35); border-top: 4px solid #4a1525; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm);">
-          <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px; flex-wrap: wrap;">
-              <span style="color: #c5a059; font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="background: rgba(74, 21, 37, 0.08); color: #4a1525; border: 1px solid rgba(197, 160, 89, 0.45); font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.04em;">USP 51/61 &amp; EU CPNP VERIFIED</span>
-            </div>
-            <h3 style="font-size: 17px; color: #4a1525; margin: 0 0 12px 0; line-height: 1.35;">“Prevented a €40,000 EU customs seizure &amp; heavy-metal recall risk.”</h3>
-            <p style="font-size: 14px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 20px 0;">
-              “Our previous OEM failed third-party iron oxide heavy-metal audits right before retail distribution. MLM Lip provided complete <strong>USP 51 antimicrobial challenge</strong> and <strong>USP 61/62 microbial limit reports</strong> alongside full EU CPNP toxicological dossiers prior to bulk filling—eliminating heavy-metal exceedances and saving our brand from an estimated €40,000 recall exposure.”
-            </p>
-          </div>
-          <div style="border-top: 1px solid var(--line); padding-top: 14px;">
-            <p style="margin: 0; font-size: 13px; font-weight: 700; color: #4a1525;">Head of Regulatory Compliance</p>
-            <p style="margin: 2px 0 0; font-size: 12px; color: #8c6d46; font-weight: 600;">EU Clean Beauty Brand (500+ Retail Doors)</p>
-          </div>
-        </div>
-
-        <!-- Testimonial 2: Sampling Fidelity & Viral Scale-Up -->
-        <div class="card" style="background: #fff; border: 1px solid rgba(197, 160, 89, 0.35); border-top: 4px solid #c5a059; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm);">
-          <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px; flex-wrap: wrap;">
-              <span style="color: #c5a059; font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="background: rgba(74, 21, 37, 0.08); color: #4a1525; border: 1px solid rgba(197, 160, 89, 0.45); font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.04em;">ZERO PIGMENT SEDIMENTATION</span>
-            </div>
-            <h3 style="font-size: 17px; color: #4a1525; margin: 0 0 12px 0; line-height: 1.35;">“Locked high-chromatic mirror glaze in 14 days &amp; scaled to 50,000 units seamlessly.”</h3>
-            <p style="font-size: 14px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 20px 0;">
-              “High-pearl mirror lip oils usually suffer from pigment settling and oil-phase separation under thermal stress. MLM Lip’s lab engineered a suspended thixotropic matrix that passed 45°C/90-day centrifuge stability, locked our custom shade in <strong>14 days</strong>, and fulfilled a sudden <strong>50,000-unit TikTok viral surge</strong> on schedule with zero batch variance.”
-            </p>
-          </div>
-          <div style="border-top: 1px solid var(--line); padding-top: 14px;">
-            <p style="margin: 0; font-size: 13px; font-weight: 700; color: #4a1525;">VP of Product Development</p>
-            <p style="margin: 2px 0 0; font-size: 12px; color: #8c6d46; font-weight: 600;">North American Viral TikTok Shop &amp; DTC Beauty Brand</p>
-          </div>
-        </div>
-
-        <!-- Testimonial 3: Flexible MOQ & R&D Agility -->
-        <div class="card" style="background: #fff; border: 1px solid rgba(197, 160, 89, 0.35); border-top: 4px solid #4a1525; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm);">
-          <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px; flex-wrap: wrap;">
-              <span style="color: #c5a059; font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="background: rgba(74, 21, 37, 0.08); color: #4a1525; border: 1px solid rgba(197, 160, 89, 0.45); font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.04em;">500 pcs TIERED MOQ AGILITY</span>
-            </div>
-            <h3 style="font-size: 17px; color: #4a1525; margin: 0 0 12px 0; line-height: 1.35;">“Compressed our seasonal shade validation cycle from 6 months to 45 days.”</h3>
-            <p style="font-size: 14px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 20px 0;">
-              “Traditional legacy factories demanded 10,000 pcs per shade, trapping our capital in slow-moving inventory. By leveraging MLM Lip’s <strong>tiered 500 pcs pilot runs</strong> across 8 seasonal lip mud &amp; peptide tint SKUs, we validated sell-through data in boutique doors and compressed our concept-to-shelf cycle from <strong>6 months down to 45 days</strong>.”
-            </p>
-          </div>
-          <div style="border-top: 1px solid var(--line); padding-top: 14px;">
-            <p style="margin: 0; font-size: 13px; font-weight: 700; color: #4a1525;">Director of Merchandising &amp; Sourcing</p>
-            <p style="margin: 2px 0 0; font-size: 12px; color: #8c6d46; font-weight: 600;">Multi-Brand Specialty Cosmetics Retailer (120+ Locations)</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section style="background: var(--blush-soft);">
-    <div class="wrap">
-      <div class="card" style="text-align: center; padding: 40px 28px; border-left: 4px solid var(--gold);">
-        <p class="eyebrow" style="color: var(--burgundy);">Not sure yet?</p>
-        <h2 style="font-size: 26px;">Test before you commit</h2>
-        <p class="lead" style="max-width: 560px; margin: 0 auto 24px;">
-          You don't have to guess from a spec sheet. We develop physical samples against your brief in 7 days —
-          texture, shade, packaging and logo placement. Approve it, and the sampling fee comes off your production order.
-        </p>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
-          <a class="btn" href="/samples/">Order samples →</a>
-          <a class="btn ghost" href="/quote/">Build a brief instead</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="tint">
-    <div class="wrap">
-      <p class="eyebrow">Not sure where to start?</p>
-      <h2>Three paths, one destination</h2>
-      <div class="grid three" style="margin-top:28px">
-        <div class="card">
-          <p class="eyebrow" style="color:var(--burgundy);">I'm a first-time founder</p>
-          <h3 style="font-size:18px;">Launch your hero lip product</h3>
-          <p style="font-size:15px;">Start with one product at 500 pcs — prove the concept, then expand into more shades. Most brands start here.</p>
-          <p style="margin:0;"><a href="/blog/start-lip-brand-500-pcs/">Read the starter guide →</a></p>
-        </div>
-        <div class="card">
-          <p class="eyebrow" style="color:var(--burgundy);">I have a brand, I want lip</p>
-          <h3 style="font-size:18px;">Expand your range</h3>
-          <p style="font-size:15px;">Already selling? Add a lip line to your existing brand — same MOQ, full formulation and packaging control.</p>
-          <p style="margin:0;"><a href="/quote/">Build your brief →</a></p>
-        </div>
-        <div class="card">
-          <p class="eyebrow" style="color:var(--burgundy);">I want to test first</p>
-          <h3 style="font-size:18px;">Order samples before stock</h3>
-          <p style="font-size:15px;">Custom samples in 7 days, with the fee credited back to your order. Test the texture, shade and packaging before committing.</p>
-          <p style="margin:0;"><a href="/samples/">See the sampling program →</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- Section 5: Enterprise Pillars, 4-Step Process & Consolidated 7-Day Sampling Program -->
   <section>
     <div class="wrap">
-      <p class="eyebrow">Custom manufacturing by category</p>
-      <h2>Private label solutions for every lip format</h2>
-      <p class="lead" style="max-width: 660px;">
-        Each category has its own manufacturing page — capabilities, specification and answers to the questions brands ask most.
-      </p>
+      <p class="eyebrow">Enterprise Manufacturing Pillars</p>
+      <h2>Backed by industrial rigor</h2>
       <div class="grid three" style="margin-top: 28px;">
-        {categoryLinks.map((c) => (
-          <a class="card" href={c.href} style="display: block; color: inherit;">
-            <h3 style="font-size: 19px; margin-bottom: 8px;">{c.label}</h3>
-            <p style="margin: 0; font-size: 15px;">{c.blurb}</p>
-            <p style="margin: 12px 0 0; color: var(--rose-dark); font-size: 14px;">Explore →</p>
-          </a>
+        {pillars.map((p) => (
+          <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 8px; color: var(--burgundy); font-size: 11px;">{p.subtitle}</p>
+              <h3 style="font-size: 20px; line-height: 1.3; margin-bottom: 12px;">{p.title}</h3>
+              <p style="font-size: 15px; line-height: 1.65; color: var(--ink-soft); margin: 0;">{p.body}</p>
+            </div>
+          </div>
         ))}
+      </div>
+
+      <div style="margin-top: 56px;">
+        <p class="eyebrow">How it works</p>
+        <h2>From brief to your door</h2>
+        <div class="grid two" style="margin-top:24px">
+          {steps.map((s) => (
+            <div class="card">
+              <p class="eyebrow" style="margin-bottom:6px">Step {s.n}</p>
+              <h3>{s.title}</h3>
+              <p style="margin:0">{s.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 40px; text-align: center; padding: 40px 28px; border-left: 4px solid var(--gold); background: var(--blush-soft);">
+        <p class="eyebrow" style="color: var(--burgundy);">Sampling program</p>
+        <h2 style="font-size: 28px; margin-bottom: 12px;">Test before you commit — 100% fee credited to bulk</h2>
+        <p class="lead" style="max-width: 640px; margin: 0 auto 24px; font-size: 16px;">
+          Physical samples developed against your brief in 7 days (X-Rite D65 &Delta;E &le; 0.5) — texture, shade, packaging and logo placement. Approve it, and 100% of the sampling fee comes straight off your 500 pcs production invoice.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a class="btn" href="/samples/">Order 7-day samples →</a>
+          <a class="btn ghost" href="/quote/">Build a custom brief</a>
+          <a class="btn ghost" href="/process/">See how we work</a>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- Section 6: Single Consolidated 3-Card Verified B2B Testimonials (Unified MLM Lip) -->
   <section id="b2b-testimonials" style="background: var(--blush-soft); padding: 72px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
     <div class="wrap">
       <div style="text-align: center; max-width: 760px; margin: 0 auto 44px;">
-        <p class="eyebrow" style="color: var(--burgundy); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">Verified B2B Track Record</p>
-        <h2 style="font-family: 'Playfair Display', var(--font-serif), serif; font-size: clamp(28px, 3.5vw, 40px); color: var(--plum-dark); margin-bottom: 12px;">Trusted by Fast-Scaling Beauty Founders &amp; Compliance Leads</h2>
-        <p class="lead" style="font-size: 16px; color: var(--ink-soft); margin: 0 auto;">From zero-defect regulatory clearance to rapid viral restocks, see how global beauty teams scale their lip lines with our lab.</p>
+        <p class="eyebrow" style="color: var(--burgundy); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">Verified Supply Chain Outcomes</p>
+        <h2 style="font-size: clamp(28px, 3.5vw, 40px); color: var(--plum-dark); margin-bottom: 12px;">Why Global Buyers &amp; Compliance Leads Switch to MLM Lip</h2>
+        <p class="lead" style="font-size: 16px; color: var(--ink-soft); margin: 0 auto;">From zero-defect EU CPNP / FDA MoCRA clearance to rapid 50,000-unit TikTok viral restocks, see how global beauty teams scale their lip lines with MLM Lip.</p>
       </div>
       <div class="grid three" style="gap: 24px;">
         <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-top: 3px solid var(--gold); background: #fff;">
           <div>
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
-              <span style="color: var(--gold); font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">Compliance &amp; Cross-Border Clearance</span>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 8px; flex-wrap: wrap;">
+              <span class="star-row" aria-label="5 out of 5 stars">
+                {[1,2,3,4,5].map(() => (
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8L10 1.5z"/></svg>
+                ))}
+              </span>
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">Compliance &amp; Customs Risk</span>
             </div>
             <p style="font-size: 15px; line-height: 1.65; color: var(--ink); font-style: italic; margin: 0 0 20px;">
-              "EU and FDA standards on preservatives and microbial limits are uncompromising. Beautychain's formulation team ran USP 51/61 challenge tests before our first bulk run, clearing our CPNP dossier without a single inquiry. Saved us weeks and massive recall risks."
+              "Our previous OEM failed heavy-metal audits before retail launch. MLM Lip delivered complete <strong>USP 51/61 microbiology reports</strong>, ICP-MS heavy-metal screening (As &lt; 3 ppm, Cd &lt; 3 ppm), and full EU CPNP toxicological dossiers prior to filling—preventing an estimated €40,000 recall exposure."
             </p>
           </div>
           <div>
             <div style="border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 12px;">
-              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">Head of Regulatory Affairs</strong>
-              <span style="font-size: 13px; color: var(--ink-soft);">Clean Beauty Brand (500+ Doors in EU)</span>
+              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">Head of Regulatory Compliance</strong>
+              <span style="font-size: 13px; color: var(--ink-soft);">EU Clean Beauty Brand (500+ Retail Doors)</span>
             </div>
             <div style="display: inline-block; font-size: 12px; font-weight: 600; color: #155724; background: #e8f5e9; border: 1px solid #c3e6cb; padding: 5px 10px; border-radius: 999px;">
-              ✓ EU CPNP Cleared · USP 51/61 Passed
+              EU CPNP Cleared · USP 51/61 Passed
             </div>
           </div>
         </div>
 
         <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-top: 3px solid var(--gold); background: #fff;">
           <div>
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
-              <span style="color: var(--gold); font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">Shade Stability &amp; Rapid Scaling</span>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 8px; flex-wrap: wrap;">
+              <span class="star-row" aria-label="5 out of 5 stars">
+                {[1,2,3,4,5].map(() => (
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8L10 1.5z"/></svg>
+                ))}
+              </span>
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">Zero Pigment Sedimentation</span>
             </div>
             <p style="font-size: 15px; line-height: 1.65; color: var(--ink); font-style: italic; margin: 0 0 20px;">
-              "We struggled with oil-pigment separation across three previous OEM vendors on our high-refraction peptide lip oil. Beautychain stabilized the suspension within 10 days of lab sampling. When our launch went viral on TikTok, they delivered the 40,000-unit restock on schedule."
+              "We struggled with oil-pigment separation across three previous vendors on our peptide lip oil. MLM Lip stabilized our thixotropic suspension in 7–14 days of sampling, passed 45°C thermal stability, and fulfilled our <strong>50,000-unit TikTok Shop restock</strong> with zero batch variance."
             </p>
           </div>
           <div>
             <div style="border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 12px;">
-              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">Product Lead</strong>
+              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">VP of Product Development</strong>
               <span style="font-size: 13px; color: var(--ink-soft);">Viral DTC Lip Care Label (Los Angeles, CA)</span>
             </div>
             <div style="display: inline-block; font-size: 12px; font-weight: 600; color: #155724; background: #e8f5e9; border: 1px solid #c3e6cb; padding: 5px 10px; border-radius: 999px;">
-              ✓ Peptide Suspension Stabilized · 40k Restock Delivered
+              Suspension Stabilized · 50k Restock Delivered
             </div>
           </div>
         </div>
 
         <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-top: 3px solid var(--gold); background: #fff;">
           <div>
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
-              <span style="color: var(--gold); font-size: 15px; letter-spacing: 2px;" aria-label="5 out of 5 stars">★★★★★</span>
-              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">Low-Risk Market Testing</span>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 8px; flex-wrap: wrap;">
+              <span class="star-row" aria-label="5 out of 5 stars">
+                {[1,2,3,4,5].map(() => (
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8L10 1.5z"/></svg>
+                ))}
+              </span>
+              <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--burgundy); background: var(--blush-soft); padding: 4px 10px; border-radius: 4px;">500 pcs Tiered MOQ Agility</span>
             </div>
             <p style="font-size: 15px; line-height: 1.65; color: var(--ink); font-style: italic; margin: 0 0 20px;">
-              "The flexible 500 pcs MOQ gave us the agility to test 6 custom shades in retail pop-ups before placing our 20,000-unit purchase order. Their tiered sampling compressed our launch cycle from 6 months down to 45 days."
+              "MLM Lip’s unified <strong>500 pcs MOQ across all 7 categories</strong> let us validate 8 custom seasonal lip mud &amp; balm SKUs in boutique doors before scaling to 20,000-unit POs—compressing our concept-to-shelf cycle from 6 months down to 45 days."
             </p>
           </div>
           <div>
             <div style="border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 12px;">
-              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">Brand Director</strong>
-              <span style="font-size: 13px; color: var(--ink-soft);">Regional Cosmetic Chain (London, UK)</span>
+              <strong style="display: block; font-size: 14px; color: var(--plum-dark);">Director of Merchandising &amp; Sourcing</strong>
+              <span style="font-size: 13px; color: var(--ink-soft);">Specialty Cosmetics Retailer (London, UK · 120+ Doors)</span>
             </div>
             <div style="display: inline-block; font-size: 12px; font-weight: 600; color: #155724; background: #e8f5e9; border: 1px solid #c3e6cb; padding: 5px 10px; border-radius: 999px;">
-              ✓ 500 pcs Agile Launch · 45-Day Time-to-Market
+              500 pcs Agile Launch · 45-Day Time-to-Market
             </div>
           </div>
         </div>
@@ -504,43 +397,28 @@ const featuredCases = cases.slice(0, 3);
     </div>
   </section>
 
-  <section class="tint">
-    <div class="wrap">
-      <p class="eyebrow">How it works</p>
-      <h2>From brief to your door</h2>
-      <div class="grid two" style="margin-top:28px">
-        {steps.map((s) => (
-          <div class="card">
-            <p class="eyebrow" style="margin-bottom:6px">Step {s.n}</p>
-            <h3>{s.title}</h3>
-            <p style="margin:0">{s.body}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
+  <!-- Section 7: Manifesto & Certifications -->
   <section style="background: var(--plum-dark); color: #f3dde3;">
     <div class="wrap" style="text-align: center;">
-      <p class="eyebrow" style="color: var(--gold);">Our manifesto</p>
+      <p class="eyebrow" style="color: var(--gold-on-dark);">Our manifesto</p>
       <h2 style="color: #fff; font-size: clamp(28px, 3.5vw, 42px); max-width: 800px; margin: 0 auto 28px;">
         The cosmetic industry belonged to big corporations. We gave it back to visionaries.
       </h2>
       <div class="grid three" style="margin-top: 40px; text-align: left;">
         <div>
-          <p style="color: var(--gold); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
+          <p style="color: var(--gold-on-dark); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
           <p style="color: #f3dde3; font-size: 15px; margin: 4px 0 0;">Impossible 10,000-unit minimums that kill founder ideas before they ship.</p>
         </div>
         <div>
-          <p style="color: var(--gold); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
-          <p style="color: #f3dde3; font-size: 15px; margin: 4px 0 0;">Eight-week R&D backlogs and quote forms that disappear into a void.</p>
+          <p style="color: var(--gold-on-dark); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
+          <p style="color: #f3dde3; font-size: 15px; margin: 4px 0 0;">Eight-week R&amp;D backlogs and quote forms that disappear into a void.</p>
         </div>
         <div>
-          <p style="color: var(--gold); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
+          <p style="color: var(--gold-on-dark); font-size: 28px; margin: 0; font-family: 'Playfair Display', serif;">No</p>
           <p style="color: #f3dde3; font-size: 15px; margin: 4px 0 0;">Industry gatekeepers who decide which brands are "big enough" to matter.</p>
         </div>
       </div>
-      <div style="margin-top: 36px; border-top: 1px solid rgba(197,160,89,0.3); padding-top: 28px;">
+      <div style="margin-top: 36px; border-top: 1px solid rgba(212,175,106,0.3); padding-top: 28px;">
         <p style="color: #fff; font-size: 20px; font-family: 'Playfair Display', serif; margin: 0;">500 pcs. 7 days. Your brand.</p>
         <p style="margin-top: 16px;"><a class="btn" href="/quote/">Start building →</a></p>
       </div>
@@ -566,7 +444,7 @@ const featuredCases = cases.slice(0, 3);
         ))}
       </div>
       <p class="note" style="margin-top:18px; text-align:center;">
-        Full toxicological dossiers, heavy-metal audits, MSDS and batch records available for every shipment.
+        Full toxicological dossiers, heavy-metal audits (As &lt; 3 ppm, Cd &lt; 3 ppm), MSDS and batch records available for every shipment.
       </p>
       <div style="margin-top:14px; display:flex; flex-wrap:wrap; gap:18px; justify-content:center; font-size:14px; font-weight:600;">
         <a href="/certifications/">Inspect ISO 22716, FDA MoCRA &amp; 6 Intertek Lab Dossiers &rarr;</a>
@@ -575,6 +453,7 @@ const featuredCases = cases.slice(0, 3);
     </div>
   </section>
 
+  <!-- Section 8: Real Projects -->
   <section class="tint">
     <div class="wrap">
       <p class="eyebrow">Real projects</p>
@@ -583,7 +462,7 @@ const featuredCases = cases.slice(0, 3);
         {featuredCases.map((c) => (
           <div class="card">
             {c.image ? (
-              <div class="case-media"><img height="600" width="800" src={c.image} alt={c.title} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" /></div>
+              <div class="case-media"><img height="600" width="800" src={c.image} alt={c.title} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" decoding="async" /></div>
             ) : (
               <div class="media-slot" style="margin-bottom:16px">Case media — assets coming</div>
             )}
@@ -597,6 +476,7 @@ const featuredCases = cases.slice(0, 3);
     </div>
   </section>
 
+  <!-- Section 9: Latest Insights & FAQ -->
   <section>
     <div class="wrap">
       <p class="eyebrow">From the blog</p>
@@ -610,41 +490,28 @@ const featuredCases = cases.slice(0, 3);
         ))}
       </div>
       <p style="margin-top:24px"><a href="/blog/">Read all articles →</a></p>
-    </div>
-  </section>
 
-  <section class="tint">
-    <div class="wrap">
-      <p class="eyebrow">Sampling program</p>
-      <h2>Test the product before you order stock</h2>
-      <p class="lead" style="max-width: 680px;">
-        Physical samples developed against your brief, ready in 7 days — and the full sampling fee is credited back
-        when you place your 500 pcs production order. Sampling effectively costs nothing.
-      </p>
-      <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
-        <a class="btn" href="/samples/">Order samples</a>
-        <a class="btn ghost" href="/process/">See how we work</a>
+      <div style="margin-top: 56px;">
+        <GeoFAQ
+          faqs={[
+            { question: 'What is the minimum order quantity (MOQ) for custom lip cosmetics?', answer: 'MLM Lip offers a flexible 500 pcs MOQ (500 pcs per SKU) across all 7 lip product categories: lip gloss, lip balm, lip mud, lip oil, lipstick, lip liner, and lip mask. SKUs can also be combined in a single project.' },
+            { question: 'How fast are custom cosmetic formulation samples ready?', answer: 'Custom shade matching and formulation prototypes are dispatched within 7 business days, and 100% of the sampling fee is credited back upon bulk order confirmation.' },
+            { question: 'Can you open a custom mold?', answer: 'Yes. Beyond our in-house packaging library, we tool bespoke molds for an exclusive silhouette. Tooling usually takes 4-8 weeks.' },
+            { question: 'Which certifications and global compliance do you provide?', answer: 'Our facilities are ISO 22716 and GMPC certified, registered with the US FDA under MoCRA, and strictly compliant with EU Regulation (EC) No 1223/2009 (clean, PFAS-free, microplastic-free lip formulations). We provide EU CPNP notification support, full CPSR safety assessments, and USP 51/61 microbial limit reports.' }
+          ]}
+        />
+        <p style="margin-top: 24px;"><a href="/faq/">Read all frequently asked questions →</a></p>
       </div>
     </div>
   </section>
 
-  <section>
+  <!-- Section 10: Bottom Conversion Desk (LeadForm + Direct Category Links) -->
+  <section class="tint">
     <div class="wrap">
-      <GeoFAQ
-        faqs={[
-          { question: 'What is the minimum order quantity (MOQ) for custom lip cosmetics?', answer: 'MLM Lip offers a flexible 500 pcs MOQ (500 pcs per SKU) across all 7 lip product categories: lip gloss, lip balm, lip mud, lip oil, lipstick, lip liner, and lip mask. SKUs can also be combined in a single project.' },
-          { question: 'How fast are custom cosmetic formulation samples ready?', answer: 'Custom shade matching and formulation prototypes are dispatched within 7 business days, and 100% of the sampling fee is credited back upon bulk order confirmation.' },
-          { question: 'Can you open a custom mold?', answer: 'Yes. Beyond our in-house packaging library, we tool bespoke molds for an exclusive silhouette. Tooling usually takes 4-8 weeks.' },
-          { question: 'Which certifications and global compliance do you provide?', answer: 'Our facilities are ISO 22716 and GMPC certified, registered with the US FDA under MoCRA, and strictly compliant with EU Regulation (EC) No 1223/2009 (clean, PFAS-free, microplastic-free lip formulations). We provide EU CPNP notification support, full CPSR safety assessments, and USP 51/61 microbial limit reports.' }
-        ]}
-      />
-      <p style="margin-top: 24px;"><a href="/faq/">Read all frequently asked questions →</a></p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="card" style="text-align:center; padding:48px 28px">
+      <div style="max-width: 760px; margin: 0 auto 32px;">
+        <LeadForm context="homepage_footer" />
+      </div>
+      <div class="card" style="text-align:center; padding:40px 28px">
         <h2 style="margin-bottom:10px">Tell us what you want to launch</h2>
         <p class="lead" style="max-width:560px; margin:0 auto 24px">
           Send your product idea, target quantity and market. We will come back with the most practical way to make it yours.
@@ -655,7 +522,7 @@ const featuredCases = cases.slice(0, 3);
           <a class="btn ghost" href="/customization/">3-Tier Customization</a>
         </div>
         <p style="margin:18px 0 0; font-size:13.5px; color:var(--ink-soft);">
-          Direct factory specs: <a href="/lip-liner-manufacturer/">OEM Cosmetic Lip Liner Pencils</a> &middot; <a href="/lip-oil-manufacturer/">Peptide Lip Oil</a> &middot; <a href="/lip-mask-manufacturer/">EU CPNP Lip Masks</a> &middot; <a href="/certifications/">ISO 22716 &amp; FDA MoCRA Dossiers</a>
+          Direct factory specs: <a href="/lip-mud-manufacturer/">Velvet Lip Mud</a> &middot; <a href="/lip-liner-manufacturer/">OEM Cosmetic Lip Liner Pencils</a> &middot; <a href="/lipstick-manufacturer/">Bullet Lipstick</a> &middot; <a href="/lip-oil-manufacturer/">Peptide Lip Oil</a> &middot; <a href="/lip-mask-manufacturer/">EU CPNP Lip Masks</a> &middot; <a href="/certifications/">ISO 22716 &amp; FDA MoCRA Dossiers</a>
         </p>
       </div>
     </div>

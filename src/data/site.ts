@@ -146,7 +146,7 @@ export const navLinks = { products: '/products/', packaging: '/packaging/', cust
 // 导航栏 Products 下拉核心品类列表 (含 Lip Balm 落地页)
 export const navProductCategories = {
   en: [
-    { label: 'All Lip Formulations (60+)', href: '/products/' },
+    { label: 'All Lip Formulations (78)', href: '/products/' },
     { label: 'Lip Gloss Manufacturer', href: '/lip-gloss-manufacturer/' },
     { label: 'Lip Balm Manufacturer', href: '/lip-balm-manufacturer/' },
     { label: 'Lip Oil Manufacturer', href: '/lip-oil-manufacturer/' },
@@ -156,7 +156,7 @@ export const navProductCategories = {
     { label: 'Lip Liner Manufacturer', href: '/lip-liner-manufacturer/' }
   ],
   fr: [
-    { label: 'Tous les Produits (60+)', href: '/fr/produits/' },
+    { label: 'Tous les Produits (78)', href: '/fr/produits/' },
     { label: 'Fabricant Gloss Lèvres', href: '/fr/fabricant-gloss-levres/' },
     { label: 'Fabricant Baume Lèvres', href: '/fr/fabricant-baume-levres/' },
     { label: 'Fabricant Huile Lèvres', href: '/fr/fabricant-huile-levres/' },
@@ -166,7 +166,7 @@ export const navProductCategories = {
     { label: 'Fabricant Crayon Lèvres', href: '/fr/fabricant-crayon-levres/' }
   ],
   es: [
-    { label: 'Todos los Productos (60+)', href: '/es/productos/' },
+    { label: 'Todos los Productos (78)', href: '/es/productos/' },
     { label: 'Fabricante Brillo Labial', href: '/es/fabricante-brillo-labios/' },
     { label: 'Fabricante Bálsamo Labial', href: '/es/fabricante-balsamo-labial/' },
     { label: 'Fabricante Aceite Labios', href: '/es/fabricante-aceite-labios/' },
@@ -230,49 +230,49 @@ export const products = [
     name: 'High-Impact Lip Gloss',
     body: 'Non-sticky, cushion-feel gloss in crystal clear, sheer reactive tints, and multi-dimensional coated finishes.',
     detail: '500 pcs MOQ · Thick-Walled Acrylic Tubes',
-    image: '/lip-series/lip-glaze-hero-1.jpg',
+    image: '/lip-series/lip-glaze-hero-6.webp',
     categoryHref: '/lip-gloss-manufacturer/'
   },
   {
     name: 'Velvet Cloud Lip Mud & Tint',
     body: 'Weightless, soft-focus matte formula delivering buildable, transfer-resistant color that blurs fine lip lines effortlessly.',
     detail: '500 pcs MOQ · Pantone Precision Shade Matching',
-    image: '/products/lip-mud-velvet-01.jpg',
+    image: '/products/lip-mud-velvet-01.webp',
     categoryHref: '/lip-mud-manufacturer/'
   },
   {
     name: 'Skinified Peptide Lip Oil',
     body: 'Hybrid treatment pairing botanical squalane and tripeptides with lightweight, glass-like optical shine. Features oversized doe-foot or cooling ceramic tips.',
     detail: '500 pcs MOQ · Custom Flavor & Active Story',
-    image: '/products/peptide-lip-oil-01.jpg',
+    image: '/products/peptide-lip-oil-01.webp',
     categoryHref: '/lip-oil-manufacturer/'
   },
   {
     name: 'Precision Glide Lip Liner',
     body: 'Ultra-smooth, smudge-proof pencil formulation in cedarwood barrel or twist-up mechanical formats for crisp contouring.',
     detail: '500 pcs MOQ · Custom Barrel & Cap Finishes',
-    image: '/products/lip-liner-collection-01.jpg',
+    image: '/products/lip-liner-collection-01.webp',
     categoryHref: '/lip-liner-manufacturer/'
   },
   {
     name: 'Signature Bullet Lipstick',
     body: 'Silky satin, velvet matte, and high-shine finishes cast in heavyweight magnetic zamac, aluminum, or custom-embossed cases.',
     detail: '500 pcs MOQ · Bullet Engraving & Tooling',
-    image: '/products/bullet-lipstick-magnetic-01.jpg',
+    image: '/products/bullet-lipstick-magnetic-01.webp',
     categoryHref: '/lipstick-manufacturer/'
   },
   {
     name: 'Barrier Repair Lip Mask',
     body: 'Intensive overnight treatment balms with ceramide complexes and rich plant butters for 24-hour hydration and restorative care.',
     detail: '500 pcs MOQ · Jar or Soft-Touch Squeeze Tubes',
-    image: '/products/barrier-lip-mask-jar-01.jpg',
+    image: '/products/barrier-lip-mask-jar-01.webp',
     categoryHref: '/lip-mask-manufacturer/'
   },
   {
     name: 'Anhydrous & SPF Lip Balm',
     body: 'Water-free organic shea, murumuru and ceramide lip balms with 65–72°C wax-base thermal stability, tinted and SPF 15–30 anti-sweating options.',
     detail: '500 pcs MOQ · Stick, Jar, Squeeze Tube & Eco Tin',
-    image: '/products/anhydrous-lip-balm-01.jpg',
+    image: '/products/anhydrous-lip-balm-01.webp',
     categoryHref: '/lip-balm-manufacturer/'
   }
 ];
