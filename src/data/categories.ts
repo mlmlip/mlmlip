@@ -31,7 +31,7 @@ export const categories: Category[] = [
       'Private label lip gloss manufacturer from 500 pcs MOQ. Non-sticky plumping & tinted formulas, 7-day ΔE ≤ 0.5 samples, ISO 22716 / FDA MoCRA / EU CPNP.',
     intro:
       'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 500 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
-    image: '/products/lipgloss-26-01.jpg',
+    image: '/products/lipgloss-26-01.webp',
     highlights: [
       'Clear, tinted, jelly, shimmer and plumping gloss concepts',
       'Non-sticky lightweight bases with comfortable cushion feel',
@@ -77,7 +77,7 @@ export const categories: Category[] = [
       'Beautychain Limited (MLM Lip) — Shenzhen ISO 22716 private label lip mud & airy velvet tint manufacturer from 500 pcs MOQ. Transfer-proof matte formulas, 7-day ΔE ≤ 0.5 samples.',
     intro:
       'Manufactured exclusively by Beautychain Limited (MLM Lip) in our Shenzhen R&D and Huizhou Class 100,000 ISO 22716 cleanrooms: weightless, soft-focus matte lip mud and velvet tint formulas engineered for viral lip brands from 500 pcs MOQ, with 7-day ΔE ≤ 0.5 shade-matched samples and turnkey US FDA MoCRA / EU CPNP compliance.',
-    image: '/products/lip-mud-velvet-01.jpg',
+    image: '/products/lip-mud-velvet-01.webp',
     highlights: [
       'Soft-focus matte and velvet mousse textures',
       'Buildable pigment load, transfer-resistant wear',
@@ -111,7 +111,7 @@ export const categories: Category[] = [
       'OEM cosmetic pencil & custom waterproof lip liner pencil manufacturer from 500 pcs MOQ. Cedarwood & twist mechanical barrels, ISO 22716 / FDA MoCRA / EU CPNP, 7-day samples.',
     intro:
       'Beautychain Limited (MLM Lip) is a dedicated OEM cosmetic pencil and lip liner pencil manufacturer operating ISO 22716 Class 100,000 cleanrooms from 500 pcs MOQ. Choose sharpenable cedarwood barrels or twist-up mechanical formats, engineered with smudge-resistant cores shade-matched (ΔE ≤ 0.5) to your lipsticks and tints.',
-    image: '/products/lip-liner-collection-01.jpg',
+    image: '/products/lip-liner-collection-01.webp',
     highlights: [
       'Cedarwood barrel or twist-up mechanical formats',
       'Ultra-smooth, smudge-resistant pencil cores',
@@ -149,7 +149,7 @@ export const categories: Category[] = [
       'Custom bullet lipstick manufacturing with low 500 pcs MOQ. Velvet matte & satin formulas, luxury magnetic zamac cases, 7-day lab samples. Contact factory.',
     intro:
       'A bullet lipstick signals a serious brand. We cast velvet matte, satin and high-shine finishes in heavyweight cases — stock components from our library or bespoke tooling for an unmistakable silhouette.',
-    image: '/products/bullet-lipstick-magnetic-01.jpg',
+    image: '/products/bullet-lipstick-magnetic-01.webp',
     highlights: [
       'Velvet matte, satin, cream and high-shine finishes',
       'Bullet weight and shape to your brief',
@@ -191,7 +191,7 @@ export const categories: Category[] = [
       'Custom peptide & botanical squalane lip oil manufacturer for indie brands. 500 pcs low MOQ stock packaging (500 pcs custom mold), cooling ceramic tips, 7-day samples, FDA MoCRA & EU CPNP.',
     intro:
       'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 500 pcs MOQ with turnkey FDA MoCRA and EU CPNP labeling data.',
-    image: '/products/peptide-lip-oil-01.jpg',
+    image: '/products/peptide-lip-oil-01.webp',
     highlights: [
       'Squalane, jojoba and meadowfoam oil bases',
       'Peptide, ceramide and vitamin actives for treatment claims',
@@ -237,7 +237,7 @@ export const categories: Category[] = [
       'EU CPNP-compliant overnight lip mask manufacturer in soft-touch custom label jars & squeeze tubes. 500 pcs MOQ, CPSR Part A/B & PIF dossiers, 7-day samples, ceramide & hyaluronic balms.',
     intro:
       'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 500 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
-    image: '/products/barrier-lip-mask-jar-01.jpg',
+    image: '/products/barrier-lip-mask-jar-01.webp',
     highlights: [
       'Overnight repair masks and daily barrier balms',
       'Shea, cocoa and plant butter rich bases',
@@ -275,7 +275,7 @@ export const categories: Category[] = [
       'Private label lip balm manufacturer from 500 pcs MOQ. Shea & ceramide treatment balms, stick/jar/tin formats, 7-day samples, GMPC/ISO 22716 compliant. Request quote.',
     intro:
       'Daily-care and treatment lip balms that anchor your brand in the customer\'s routine — nourishing shea and butter bases, ceramide and peptide actives, in stick, jar, squeeze tube or eco tin formats chosen from our packaging library or custom tooled for your brand.',
-    image: '/products/anhydrous-lip-balm-01.jpg',
+    image: '/products/anhydrous-lip-balm-01.webp',
     highlights: [
       'Everyday nourishing balms and SOS chapped-lip treatments',
       'Shea, cocoa, murumuru and plant-butter rich bases',

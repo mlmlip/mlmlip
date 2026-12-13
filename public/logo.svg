@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-label="MLM Lip — Beautychain Limited">
+  <rect x="4" y="6" width="48" height="48" rx="12" fill="#4a1525"/>
+  <path d="M16 21h24v6c0 7.5-4.5 13-12 16-7.5-3-12-8.5-12-16v-6z" fill="#fdfbfb"/>
+  <rect x="14" y="17" width="28" height="6" rx="2.5" fill="#b08d4b"/>
+  <text x="64" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" letter-spacing="1.5" fill="#4a1525">MLM <tspan fill="#b08d4b">LIP</tspan></text>
+  <text x="65" y="48" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#4a3e42">LIP COSMETICS OEM</text>
+</svg>

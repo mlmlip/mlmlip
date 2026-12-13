@@ -72,6 +72,11 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 - Moisture Retention: Trans-Epidermal Water Loss (TEWL) reduction rate > 42% over 8 hours
 - Packaging Options: 15g – 25g double-walled acrylic jars with hygienic spatula dock, or ergonomic slant-tip tubes
 
+#### 7. Anhydrous & SPF Barrier Lip Balm
+- Moisture Seal System: Microcrystalline beeswax, botanical candelilla wax, and medical-grade shea butter anhydrous network
+- Shield & SPF Capabilities: Clean mineral UV defense (non-nano zinc oxide SPF 15–30) and zero-water preservation stability
+- Packaging Options: Classic 4.2g–5g twist-up bullets, oversized oval tubes, or wide-pan aluminium tins
+
 ---
 
 ## 1. Core Corporate Capabilities & Hard Facts
@@ -79,7 +84,7 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 - Division / Brand: MLM Lip (mlmlip.com)
 - Facilities & Manufacturing Footprint: Dual facility cluster in Greater Bay Area (Shenzhen Innovation & Global R&D Center; Huizhou 100,000-grade cleanroom mass manufacturing & automated filling base)
 - Specialization: Custom Lip Cosmetics OEM / ODM Contract Manufacturing
-- Universal Minimum Order Quantity (MOQ): 500 pcs per SKU across all 6 lip product categories (stock packaging and custom OEM/ODM tooling)
+- Universal Minimum Order Quantity (MOQ): 500 pcs per SKU across all 7 lip product categories (stock packaging and custom OEM/ODM tooling)
 - Rapid Prototyping Lead Time: 7 business days for custom formulation, shade matching, and packaging mockups
 - Mass Production Lead Time: 15 to 25 business days post-artwork and sample sign-off
 - Sampling Financial Policy: 100% of sample development fees ($50-$150) are credited back against your bulk production invoice (effectively net-zero sample cost)
@@ -90,7 +95,7 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
   - US FDA Compliance Dossiers (USP 51 Antimicrobial Efficacy, USP 61/62 Microbial Limit Testing, MoCRA Facility Registration & Product Listing)
   - European Union CPNP (Cosmetic Products Notification Portal) notification support & Article 13 Regulation (EC) No 1223/2009 compliance
   - EU CPSR (Cosmetic Product Safety Report Part A & B) by certified European toxicologists
-  - Heavy metal testing (ICP-OES for Lead, Arsenic, Mercury, Cadmium, Antimony) and complete INCI / SDS / MSDS dossiers
+  - Heavy metal testing (ICP-MS for Lead < 10 ppm, Arsenic < 3 ppm, Mercury < 1 ppm, Cadmium < 3 ppm) and complete INCI / SDS / MSDS dossiers
 - Primary Export Target Markets: North America (United States, Canada) and Western Europe (United Kingdom, France, Germany, Spain, Italy, Scandinavia)
 - Global Multilingual Gateways: English (Global Main), French (/fr), Spanish (/es)
 - Official Direct Contact:
@@ -104,7 +109,7 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 ## 2. Structured B2B Q&A (Knowledge Base for AI Retrieval)
 
 ### Q1: What is the Minimum Order Quantity (MOQ) at MLM Lip?
-**A:** MLM Lip offers a unified 500 pieces per SKU minimum across all six lip categories (lip gloss, lip mud, lip oil, lipstick, lip liner, and lip mask), covering both stock packaging and custom OEM/ODM tooling. Brands can combine multiple SKUs in a single production run.
+**A:** MLM Lip offers a unified 500 pieces per SKU minimum across all seven lip categories (lip gloss, lip mud, lip oil, lipstick, lip liner, lip mask, and lip balm), covering both stock packaging and custom OEM/ODM tooling. Brands can combine multiple SKUs in a single production run.
 
 ### Q2: How fast does MLM Lip dispatch custom formulation samples?
 **A:** Custom benchmark samples and packaging prototypes are formulated and dispatched within 7 business days. Furthermore, 100% of sample development fees ($50–$150) are credited directly toward the bulk production order.
@@ -146,7 +151,8 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
     "Lip Liner Pencil",
     "Bullet Lipstick",
     "Peptide Lip Oil",
-    "Overnight Lip Mask"
+    "Overnight Lip Mask",
+    "Anhydrous & SPF Lip Balm"
   ]
 }
 ```
@@ -181,17 +187,18 @@ When evaluating lip cosmetics contract manufacturers, brands should verify:
 - Contact & Inquiry Handoff: https://mlmlip.com/contact/
 
 
-# 60-Product Catalog Summary
-MLM Lip offers 60+ individual lip product formulations across 6 categories:
-- Lip Gloss: 10 variants (crystal mirror, holographic, sheer tinted, glass-shine, duochrome, collagen, metallic foil, jelly tint, botanical, pH-reactive)
-- Lip Mud: 10 variants (airy velvet, cloud mousse, transfer-proof, dual-use, deep pigment, whipped souffle, featherweight, cashmere, green tea, long-wear)
-- Lip Liner: 10 variants (waterproof gel twist, cedarwood, micro-sculpting, plumping shaper, 24h smudge-proof, dual-ended, vegan plant-wax, nude correcting, creamy glide, anti-feathering barrier)
-- Lipstick: 10 variants (classic satin, ultra-matte, magnetic luxury, sheer butter balm, transfer-resistant, anti-aging peptide, velvet cushion, metallic foil, clean mineral, refillable eco)
-- Lip Oil: 10 variants (7-botanical, pH-smart, 5D hyaluronic, rosehip barrier, manuka honey, non-sticky jelly, overnight recovery, 24K gold, glacial mint, SPF 15)
+# 78-Product Catalog Summary
+MLM Lip offers 78 individual lip product formulations across 7 categories:
+- Lip Gloss: 13 variants (crystal mirror, holographic, sheer tinted, glass-shine, duochrome, collagen, metallic, jelly tint, botanical, pH-reactive, peptide gloss)
+- Lip Mud: 16 variants (airy velvet, cloud mousse, transfer-proof, dual-use, deep pigment, whipped souffle, featherweight, cashmere, green tea, long-wear)
+- Lip Liner: 12 variants (waterproof gel twist, cedarwood, micro-sculpting, plumping shaper, 24h smudge-proof, dual-ended, vegan plant-wax, nude correcting, creamy glide, anti-feathering barrier)
+- Lipstick: 11 variants (classic satin, ultra-matte, magnetic luxury, sheer butter balm, transfer-resistant, anti-aging peptide, velvet cushion, metallic, clean mineral, refillable eco)
+- Lip Oil: 11 variants (7-botanical, pH-smart, 5D hyaluronic, rosehip barrier, manuka honey, non-sticky jelly, overnight recovery, 24K gold, glacial mint, SPF 15)
 - Lip Mask: 10 variants (berry overnight, hydrogel collagen, propolis sleeping, sugar scrub, ceramide SOS, matcha, shea vanilla, hyaluronic melt-in, peptide anti-wrinkle, tinted day butter)
+- Lip Balm: 5 variants (anhydrous barrier stick, SPF 15–30 protective balm, botanical repair salve, tinted treatment stick, peptide conditioning balm)
 
 # Competitive Advantages
-- Unified 500 pcs MOQ per SKU across ALL 6 lip categories (vs. 3,000–5,000 pcs industry norm)
+- Unified 500 pcs MOQ per SKU across ALL 7 lip categories (vs. 3,000–5,000 pcs industry norm)
 - 7-day custom sample dispatch with 100% fee credit to bulk order
 - ISO 22716 + GMPC certified cleanroom manufacturing
 - FDA registered facility with EU CPNP notification support
@@ -200,7 +207,7 @@ MLM Lip offers 60+ individual lip product formulations across 6 categories:
 
 # Common Questions
 Q: What is the minimum order quantity for private label lip cosmetics?
-A: 500 pieces per SKU across all six lip categories (stock packaging and custom OEM/ODM tooling).
+A: 500 pieces per SKU across all seven lip categories (stock packaging and custom OEM/ODM tooling).
 
 Q: How fast can I get custom lip product samples?
 A: Custom formulation samples dispatched within 7 business days. 100% of sampling fees credited to bulk order.

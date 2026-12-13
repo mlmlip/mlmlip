@@ -10,7 +10,7 @@ const phases = [
     title: 'Inquiry & Product Brief',
     body: 'Tell us what you want to launch: product format (Oil, Mud, Gloss, Liner, Lipstick, Mask), target quantity, market regulations (FDA/CPNP), and pricing tier.',
     you: 'You provide: product mood board, target quantity, benchmark references if available.',
-    image: '/factory/sampling-packaging-01.jpg',
+    image: '/factory/sampling-packaging-01.webp',
     tag: 'Lab Intake'
   },
   {
@@ -18,7 +18,7 @@ const phases = [
     title: 'Engineering Proposal & Quotation',
     body: 'We map the practical route — recommended componentry from our packaging library or bespoke tooling, clean formulation direction, and transparent tiered pricing.',
     you: 'You receive: formal commercial quote with componentry specs and milestone schedule.',
-    image: '/packaging/lip-component-dimensions-spec.jpg',
+    image: '/packaging/lip-component-dimensions-spec.webp',
     tag: 'Technical Spec'
   },
   {
@@ -26,7 +26,7 @@ const phases = [
     title: '7-Day Rapid Atelier Sampling',
     body: 'Our formulation chemists match shade (ΔE ≤ 0.5), viscosity, and finish against your brief. Custom lab prototypes dispatched to your desk in 7 business days.',
     you: 'You confirm: testing shade and sensory glide on lips in natural lighting.',
-    image: '/packaging/shade-card-1.jpg',
+    image: '/packaging/shade-card-1.webp',
     tag: 'Colorimetry'
   },
   {
@@ -34,7 +34,7 @@ const phases = [
     title: 'Sensory Revisions & Packaging Alignment',
     body: 'Consolidated formulation feedback rounds. We refine texture, scent, payoff, and verify wiper-to-stem fitment until the formulation is perfected.',
     you: 'You provide: consolidated revision feedback to lock final pilot batch.',
-    image: '/packaging/shade-card-4.jpg',
+    image: '/packaging/shade-card-4.webp',
     tag: 'Sensory Lab'
   },
   {
@@ -42,7 +42,7 @@ const phases = [
     title: 'Order Lock & 100% Sample Fee Credit',
     body: 'Approve the pilot sample to confirm production from 500 pcs per SKU. 100% of initial sampling and prototype costs are directly credited back to your mass production invoice.',
     you: 'You confirm: final vector artwork, Pantone codes, and purchase order.',
-    image: '/factory/packaging-tubes-01.jpg',
+    image: '/factory/packaging-tubes-01.webp',
     tag: 'Production Lock'
   },
   {
@@ -50,7 +50,7 @@ const phases = [
     title: 'GMPC Cleanroom Mass Production',
     body: 'Bulk compounding and high-speed rotary vacuum filling under ISO 22716 cleanroom controls. Zero cross-vendor mismatch because formulation and filling live under one roof.',
     you: 'You receive: milestone updates and batch compounding traceability logs.',
-    image: '/factory/cleanroom-01.jpg',
+    image: '/factory/cleanroom-01.webp',
     tag: 'Cleanroom ISO 22716'
   },
   {
@@ -58,7 +58,7 @@ const phases = [
     title: 'Microbial & Quantitative QC Release',
     body: 'Every batch undergoes USP 51/62 microbial testing, heavy-metal ICP-OES screening, drop tests, and thermal stability audits before release.',
     you: 'You receive: official Certificate of Analysis (COA) and pre-shipment photos.',
-    image: '/factory/production-line-01.jpg',
+    image: '/factory/production-line-01.webp',
     tag: 'Lab QC Gate'
   },
   {
@@ -66,7 +66,7 @@ const phases = [
     title: 'Global Dispatch & CPNP/FDA Dossiers',
     body: 'Door-to-door sea/air logistics to your US/EU warehouse, accompanied by complete EU CPNP notification files, PIF dossiers, and FDA-compliant paperwork.',
     you: 'You receive: international tracking, regulatory dossiers, and priority replenishment.',
-    image: '/factory/packaging-tubes-02.jpg',
+    image: '/factory/packaging-tubes-02.webp',
     tag: 'Global Delivery'
   }
 ];
@@ -93,9 +93,9 @@ const phases = [
     <div class="wrap">
       <div style="display:flex; flex-direction:column; gap:36px;">
         {phases.map((p) => (
-          <div class="card" style="background:#fff; border-radius:12px; border:1px solid var(--line); overflow:hidden; display:grid; grid-template-columns: 280px 1fr; gap:0; box-shadow:0 4px 6px -1px rgba(0,0,0,0.04);">
-            <div style="height:100%; min-height:220px; position:relative; background:var(--blush); overflow:hidden;">
-              <img src={p.image} alt={p.title} style="width:100%; height:100%; object-fit:cover;" />
+          <div class="card process-media-card" style="background:#fff; border-radius:12px; border:1px solid var(--line); box-shadow:0 4px 6px -1px rgba(0,0,0,0.04);">
+            <div class="process-media-thumb">
+              <img src={p.image} alt={p.title} width="600" height="450" loading="lazy" decoding="async" />
               <span style="position:absolute; top:12px; left:12px; background:rgba(47,12,23,0.88); color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:4px;">{p.tag}</span>
             </div>
             <div style="padding:28px; display:flex; flex-direction:column; justify-content:center;">

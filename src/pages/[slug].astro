@@ -3,6 +3,7 @@ export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import DualTrackDecisionCards from '../components/DualTrackDecisionCards.astro';
+import LeadForm from '../components/LeadForm.astro';
 import { categories } from '../data/categories';
 import { productsCatalog } from '../data/products';
 import { site } from '../data/site';
@@ -20,16 +21,6 @@ const { category } = Astro.props;
 
 // Filter 10 dedicated products for this category to form Pillar-Cluster internal link structure
 const categoryProducts = productsCatalog.filter((p) => p.categorySlug === category.slug);
-
-const pageSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: category.faqs.map((f) => ({
-    '@type': 'Question',
-    name: f.q,
-    acceptedAnswer: { '@type': 'Answer', text: f.a }
-  }))
-};
 
 const serviceSchema = {
   '@context': 'https://schema.org',
@@ -87,12 +78,23 @@ const serviceSchema = {
     </div>
   </section>
 
-  <section>
+  <nav class="section-jump-nav" aria-label="Category section navigation">
+    <div class="wrap">
+      <a href="#overview">Overview</a>
+      {categoryProducts.length > 0 && <a href="#formulations">Formulations ({categoryProducts.length})</a>}
+      <a href="#specs">Technical Specs</a>
+      <a href="#oem-matrix">OEM Matrix</a>
+      <a href="#faq">FAQ</a>
+      <a href="#inquiry">Request Quote</a>
+    </div>
+  </nav>
+
+  <section id="overview" style="scroll-margin-top: 132px;">
     <div class="wrap">
       <div class="grid two" style="align-items: start;">
         <div>
           {category.image ? (
-            <div class="case-media"><img height="600" width="800" src={category.image} alt={category.h1} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" /></div>
+            <div class="case-media"><img height="600" width="800" src={category.image} alt={category.h1} style="aspect-ratio: 4 / 3; height: auto;" loading="lazy" decoding="async" /></div>
           ) : (
             <div class="media-slot" style="aspect-ratio: 4 / 3;">
               {category.name} production photos — in preparation
@@ -113,9 +115,9 @@ const serviceSchema = {
     </div>
   </section>
 
-  <!-- Pillar-Cluster: 10 Product Cluster Grid for this Category -->
+  <!-- Pillar-Cluster: Product Cluster Grid for this Category -->
   {categoryProducts.length > 0 && (
-    <section class="tint">
+    <section id="formulations" class="tint" style="scroll-margin-top: 132px;">
       <div class="wrap">
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; flex-wrap: wrap; gap: 12px;">
           <div>
@@ -128,11 +130,11 @@ const serviceSchema = {
         </div>
 
         <div class="grid three" style="gap: 24px;">
-          {categoryProducts.map((p) => (
+          {categoryProducts.slice(0, 6).map((p) => (
             <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; border-radius: 8px; padding: 20px; background: white;">
               <div>
                 <div class="case-media" style="margin-bottom: 14px; border-radius: 6px; overflow: hidden;">
-                  <img src={p.heroImage} alt={p.name} width="600" height="450" style="width: 100%; aspect-ratio: 4/3; object-fit: cover;" loading="lazy" />
+                  <img src={p.heroImage} alt={p.name} width="600" height="450" style="width: 100%; aspect-ratio: 4/3; object-fit: cover;" loading="lazy" decoding="async" />
                 </div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                   <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">
@@ -163,15 +165,57 @@ const serviceSchema = {
             </div>
           ))}
         </div>
+
+        {categoryProducts.length > 6 && (
+          <details class="sku-disclosure">
+            <summary>View All {categoryProducts.length} {category.name} Formulations (+{categoryProducts.length - 6} More SKUs)</summary>
+            <div class="grid three" style="gap: 24px; margin-top: 24px;">
+              {categoryProducts.slice(6).map((p) => (
+                <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; border-radius: 8px; padding: 20px; background: white;">
+                  <div>
+                    <div class="case-media" style="margin-bottom: 14px; border-radius: 6px; overflow: hidden;">
+                      <img src={p.heroImage} alt={p.name} width="600" height="450" style="width: 100%; aspect-ratio: 4/3; object-fit: cover;" loading="lazy" decoding="async" />
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                      <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">
+                        {p.tag}
+                      </span>
+                      <span style="font-size: 11px; color: var(--ink-soft); font-family: monospace;">
+                        {p.moq} MOQ
+                      </span>
+                    </div>
+                    <h3 style="font-size: 17px; margin: 0 0 8px; line-height: 1.3;">
+                      <a href={`/products/${p.slug}/`} style="color: var(--plum); text-decoration: none;">
+                        {p.name}
+                      </a>
+                    </h3>
+                    <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.5; margin-bottom: 14px;">
+                      {p.headline}
+                    </p>
+                  </div>
+
+                  <div style="border-top: 1px solid var(--line); padding-top: 12px; margin-top: 8px; display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 12px; color: var(--ink-soft);">
+                      {p.shadeCount} shades
+                    </span>
+                    <a href={`/products/${p.slug}/`} style="font-size: 13px; font-weight: 600; color: var(--burgundy); text-decoration: none;">
+                      View Spec Sheet →
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </details>
+        )}
       </div>
     </section>
   )}
 
-  <section>
+  <section id="specs" style="scroll-margin-top: 132px;">
     <div class="wrap">
       <p class="eyebrow">Specification</p>
       <h2>{category.name} manufacturing at a glance</h2>
-      <div class="card gold-line" style="margin-top: 28px; padding: 0; overflow: hidden;">
+      <div class="card gold-line table-responsive" style="margin-top: 28px; padding: 0; overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; font-size: 15px;">
           {category.specs.map((s) => (
             <tr style="border-bottom: 1px solid var(--line);">
@@ -202,7 +246,7 @@ const serviceSchema = {
       </div>
 
       <!-- Formulation & Engineering Matrix (GEO Benchmark) -->
-      <div class="card gold-line table-responsive" style="margin-top: 36px; padding: 0; overflow: hidden;">
+      <div id="oem-matrix" class="card gold-line table-responsive" style="margin-top: 36px; padding: 0; overflow-x: auto; scroll-margin-top: 132px;">
         <div style="background: var(--blush); padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
           <strong style="color: var(--plum); font-size: 15px;">{category.name} Formulation &amp; Manufacturing Architecture</strong>
           <span style="font-size: 12px; color: var(--ink-soft); font-weight: 600;">ISO 22716 Cleanroom Standards</span>
@@ -252,25 +296,28 @@ const serviceSchema = {
     </div>
   </section>
 
-  <section class="tint">
+  <section id="faq" class="tint" style="scroll-margin-top: 132px;">
     <div class="wrap">
       <p class="eyebrow">Frequently asked</p>
       <h2>{category.name} — common questions</h2>
-      <div class="grid two" style="margin-top: 28px;">
-        {category.faqs.map((f) => (
-          <div class="card">
-            <h3 style="font-size: 18px;">{f.q}</h3>
-            <p style="margin: 0;">{f.a}</p>
-          </div>
+      <div style="display: grid; gap: 14px; margin-top: 28px;">
+        {category.faqs.map((f, idx) => (
+          <details class="faq-item" open={idx < 2}>
+            <summary>{f.q}</summary>
+            <div class="faq-answer">{f.a}</div>
+          </details>
         ))}
       </div>
       <p style="margin-top: 28px;"><a href="/faq/">See all frequently asked questions →</a></p>
     </div>
   </section>
 
-  <section>
+  <section id="inquiry" style="scroll-margin-top: 132px;">
     <div class="wrap">
-      <div class="card" style="text-align: center; padding: 48px 28px;">
+      <div style="max-width: 760px; margin: 0 auto 28px;">
+        <LeadForm context="category_footer" productName={category.name} />
+      </div>
+      <div class="card" style="text-align: center; padding: 40px 28px;">
         <h2 style="margin-bottom: 10px;">Start your {category.name.toLowerCase()} project</h2>
         <p class="lead" style="max-width: 560px; margin: 0 auto 24px;">
           Tell us your shade direction, target market and packaging idea. We will come back with the practical route and a quotation.

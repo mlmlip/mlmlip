@@ -205,8 +205,8 @@ const checklistSchema = {
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600;">Arsenic (As)</td>
-              <td style="padding: 12px 18px;">&le; 2 ppm (mg/kg)</td>
-              <td style="padding: 12px 18px; color: var(--ink-soft);">EU Regulation 1223/2009</td>
+              <td style="padding: 12px 18px;">&lt; 3 ppm (mg/kg)</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">EU Regulation 1223/2009 / US FDA</td>
               <td style="padding: 12px 18px; color: #1e7e34; font-weight: 600;">Pass (&lt; 0.5 ppm)</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
@@ -217,8 +217,8 @@ const checklistSchema = {
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 12px 18px; font-weight: 600;">Cadmium (Cd)</td>
-              <td style="padding: 12px 18px;">&le; 5 ppm (mg/kg)</td>
-              <td style="padding: 12px 18px; color: var(--ink-soft);">EU Annex II Banned Impurity Limit</td>
+              <td style="padding: 12px 18px;">&lt; 3 ppm (mg/kg)</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">EU Annex II / International Threshold</td>
               <td style="padding: 12px 18px; color: #1e7e34; font-weight: 600;">Pass (&lt; 0.5 ppm)</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
@@ -242,7 +242,7 @@ const checklistSchema = {
   <!-- Gated Download & Instant Inquiry Form -->
   <section id="download-dossier" style="padding: 64px 0;">
     <div class="wrap">
-      <div class="card" style="max-width: 760px; margin: 0 auto; border: 1px solid var(--line); border-top: 4px solid var(--burgundy); box-shadow: var(--shadow-md); padding: 40px 36px; background: white; border-radius: 12px;">
+      <div class="card inquiry-card-shell" style="border-top: 4px solid var(--burgundy); box-shadow: var(--shadow-md);">
         <div style="text-align: center; margin-bottom: 24px;">
           <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Direct B2B Regulatory Access</p>
           <h2 style="font-size: 26px; margin-bottom: 10px; color: var(--plum);">Download 2026 Lip Compliance Checklist (PDF) &amp; Pricing</h2>
@@ -251,28 +251,28 @@ const checklistSchema = {
           </p>
         </div>
 
-        <form id="checklist-inquiry-form" action="/api/inquiry" method="POST" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <form id="checklist-inquiry-form" action="/api/inquiry" method="POST" class="inquiry-grid-2col">
           <input type="hidden" name="source" value="compliance_checklist_page" />
           <input type="hidden" name="requested_document" value="2026_Lip_Cosmetics_Compliance_Checklist_PDF" />
           <!-- Honeypot -->
           <input type="text" name="botcheck" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;" />
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Your Name *</label>
             <input type="text" name="name" required placeholder="e.g. Jane Miller" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px;" />
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Work Email *</label>
             <input type="email" name="email" required placeholder="jane@yourbrand.com" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px;" />
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Brand / Company</label>
             <input type="text" name="company" placeholder="e.g. Velvet Glow Studio" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px;" />
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Product Category</label>
             <select name="productType" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; background: white;">
               <option value="Lip Gloss">Lip Gloss (High Shine / Plumping)</option>
@@ -284,7 +284,7 @@ const checklistSchema = {
             </select>
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Target Volume</label>
             <select name="quantity" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; background: white;">
               <option value="500 pcs">500 pcs (Agile Pilot Batch)</option>
@@ -294,7 +294,7 @@ const checklistSchema = {
             </select>
           </div>
 
-          <div style="grid-column: span 1;">
+          <div>
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Target Market</label>
             <select name="country" style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; background: white;">
               <option value="United States (FDA MoCRA)">United States (FDA MoCRA)</option>
@@ -305,18 +305,18 @@ const checklistSchema = {
             </select>
           </div>
 
-          <div style="grid-column: span 2;">
+          <div class="col-span-2">
             <label style="display: block; font-size: 13px; font-weight: 600; color: var(--plum); margin-bottom: 6px;">Specific Compliance Questions or Formula Notes</label>
             <textarea name="details" rows="3" placeholder="Tell us if you require shade matching, custom component tooling, or specific clean beauty claims (Cruelty-Free, Vegan, PFAS-Free)..." style="width: 100%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; resize: vertical;"></textarea>
           </div>
 
-          <div style="grid-column: span 2; margin-top: 8px;">
+          <div class="col-span-2" style="margin-top: 8px;">
             <button id="cl-submit-btn" type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 16px; cursor: pointer; text-align: center; background: var(--burgundy); color: white; border: none; border-radius: 8px; font-weight: 600;">
               Download Checklist &amp; Request Formulation Dossier →
             </button>
           </div>
 
-          <div id="cl-status" style="display: none; grid-column: span 2; padding: 14px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; text-align: center;"></div>
+          <div id="cl-status" class="col-span-2" style="display: none; padding: 14px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; text-align: center;"></div>
         </form>
 
         <!-- Post-submit instant download prompt -->
@@ -338,17 +338,23 @@ const checklistSchema = {
     <div class="wrap">
       <div class="grid three" style="text-align: center; gap: 24px;">
         <div>
-          <div style="font-size: 28px; margin-bottom: 8px;">🔬</div>
+          <div style="width: 44px; height: 44px; margin: 0 auto 10px; border-radius: 10px; background: var(--blush-soft); color: var(--burgundy); display: flex; align-items: center; justify-content: center;" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5l-4 9a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-9V3"/><path d="M8.5 14h7"/></svg>
+          </div>
           <h3 style="font-size: 17px; margin-bottom: 6px; color: var(--plum);">Full Dossier Included</h3>
           <p style="margin: 0; font-size: 13.5px; color: var(--ink-soft);">Every 500 pcs batch includes complete INCI breakdowns, COA release sheets, and SDS documents ready for regulatory filing.</p>
         </div>
         <div>
-          <div style="font-size: 28px; margin-bottom: 8px;">⏱️</div>
+          <div style="width: 44px; height: 44px; margin: 0 auto 10px; border-radius: 10px; background: var(--blush-soft); color: var(--burgundy); display: flex; align-items: center; justify-content: center;" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
           <h3 style="font-size: 17px; margin-bottom: 6px; color: var(--plum);">24-Hour Review SLA</h3>
           <p style="margin: 0; font-size: 13.5px; color: var(--ink-soft);">Our dedicated toxicologists and formulation engineers review your concept and provide compliance feasibility within 24 hours.</p>
         </div>
         <div>
-          <div style="font-size: 28px; margin-bottom: 8px;">🔒</div>
+          <div style="width: 44px; height: 44px; margin: 0 auto 10px; border-radius: 10px; background: var(--blush-soft); color: var(--burgundy); display: flex; align-items: center; justify-content: center;" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
           <h3 style="font-size: 17px; margin-bottom: 6px; color: var(--plum);">Mutual NDA Protection</h3>
           <p style="margin: 0; font-size: 13.5px; color: var(--ink-soft);">100% proprietary formulation confidentiality. Your shade formulas and product concepts remain strictly confidential.</p>
         </div>

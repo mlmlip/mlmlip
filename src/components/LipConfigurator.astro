@@ -41,9 +41,9 @@ const t = {
     ticketPrice: 'Estimated Unit Price Range:',
     fldName: 'Your Name', fldEmail: 'Corporate Work Email', fldBrand: 'Brand / Company Name', fldWa: 'WhatsApp Number (Optional, for instant direct chat)', fldNotes: 'Specific Shade / Benchmark Notes (Optional)',
     hintEmail: 'Official lab benchmark report & pricing breakdown will be delivered here.',
-    submit: '{L.submit}',
-    waBtn: '{L.waBtn}',
-    privacy: '{L.privacy}',
+    submit: 'Submit Brief & Request Engineering Quote →',
+    waBtn: 'Send Brief via WhatsApp Desk',
+    privacy: 'Protected under standard B2B NDA · Direct R&D lab review · Zero spam.',
     redirecting: '✓ Opening WhatsApp & Dispatching to Lab...'
   },
   fr: {
@@ -76,8 +76,8 @@ const t = {
     fldName: 'Votre Nom', fldEmail: 'E-mail Professionnel', fldBrand: 'Nom de la Marque / Entreprise', fldWa: 'Numéro WhatsApp (Optionnel, pour échange direct)', fldNotes: 'Notes Teintes / Benchmarks (Optionnel)',
     hintEmail: 'Le rapport de benchmark et la grille tarifaire seront livrés à cette adresse.',
     submit: 'Envoyer le Brief & Réserver un Échantillon 7 Jours →',
-    waBtn: 'Envoyer Instantanément au Chimiste Principal via WhatsApp 💬',
-    privacy: '🔒 Confidentialité & Protection de la Propriété Garanties. Nous signons des NDA mutuelles avant tout travail de teinte sur mesure. Beautychain Limited ne divulgue jamais les formules clients à des tiers.',
+    waBtn: 'Envoyer Instantanément au Chimiste Principal via WhatsApp',
+    privacy: 'Confidentialité & Protection de la Propriété Garanties. Nous signons des NDA mutuelles avant tout travail de teinte sur mesure. Beautychain Limited ne divulgue jamais les formules clients à des tiers.',
     redirecting: '✓ Ouverture de WhatsApp & Envoi au Laboratoire...'
   },
   es: {
@@ -110,8 +110,8 @@ const t = {
     fldName: 'Su Nombre', fldEmail: 'Correo Corporativo', fldBrand: 'Nombre de la Marca / Empresa', fldWa: 'Número de WhatsApp (Opcional, para chat directo)', fldNotes: 'Notas de Tono / Benchmark (Opcional)',
     hintEmail: 'El informe de benchmark y el desglose de precios se entregarán aquí.',
     submit: 'Enviar Brief y Reservar Muestra de 7 Días →',
-    waBtn: 'Enviar al Químico Principal vía WhatsApp 💬',
-    privacy: '🔒 Confidencialidad y Protección de Propiedad Garantizadas. Firmamos NDA mutuos antes del trabajo de tonos a medida. Beautychain Limited no divulga fórmulas de clientes a terceros.',
+    waBtn: 'Enviar al Químico Principal vía WhatsApp',
+    privacy: 'Confidencialidad y Protección de Propiedad Garantizadas. Firmamos NDA mutuos antes del trabajo de tonos a medida. Beautychain Limited no divulga fórmulas de clientes a terceros.',
     redirecting: '✓ Abriendo WhatsApp y Enviando al Laboratorio...'
   }
 };
@@ -154,7 +154,9 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Lip Gloss" checked />
           <div class="tile-card">
-            <div class="tile-icon">✨</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Lip Gloss</h4>
               <p>High-viscosity cushion gloss, crystal clear or shimmer pearl</p>
@@ -166,7 +168,9 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Velvet Lip Mud" />
           <div class="tile-card">
-            <div class="tile-icon">☁️</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Velvet Lip Mud</h4>
               <p>Air-whipped mousse texture, blurred matte & non-drying transfer resistance</p>
@@ -178,7 +182,9 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Lip Liner" />
           <div class="tile-card">
-            <div class="tile-icon">✏️</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Precision Lip Liner</h4>
               <p>Cedarwood sharpenable pencil or 1.5mm micro-lead twist-up barrel</p>
@@ -190,7 +196,9 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Peptide Lip Oil" />
           <div class="tile-card">
-            <div class="tile-icon">💧</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Peptide Lip Oil</h4>
               <p>Botanical squalane, non-sticky cushion glide & plumping actives</p>
@@ -202,7 +210,9 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Bullet Lipstick" />
           <div class="tile-card">
-            <div class="tile-icon">💄</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="13" width="8" height="9" rx="1"/><path d="M9.5 13V6.5c0-1.5 5-4 5-4V13"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Bullet Lipstick</h4>
               <p>Matte, satin, or butter bullets with custom embossing & 350g magnetic cases</p>
@@ -214,11 +224,27 @@ const L = t[lang];
         <label class="choice-tile">
           <input type="radio" name="category" value="Overnight Lip Mask" />
           <div class="tile-card">
-            <div class="tile-icon">🌙</div>
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </div>
             <div class="tile-info">
               <h4>Overnight Lip Mask</h4>
               <p>Biomimetic 3:1:1 ceramide barrier salve, deep nourishment & hydration</p>
               <span class="tile-tag">Barrier Repair</span>
+            </div>
+          </div>
+        </label>
+
+        <label class="choice-tile">
+          <input type="radio" name="category" value="Lip Balm" />
+          <div class="tile-card">
+            <div class="tile-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--burgundy)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div class="tile-info">
+              <h4>Lip Balm</h4>
+              <p>Anhydrous botanical salve, barrier stick, or SPF 15–30 protective balm</p>
+              <span class="tile-tag">Anhydrous / SPF Stick · MOQ 500 pcs</span>
             </div>
           </div>
         </label>
@@ -318,7 +344,7 @@ const L = t[lang];
         <label class="market-card">
           <input type="checkbox" name="target_markets" value="United States (FDA / MoCRA)" checked />
           <div class="market-box">
-            <div class="flag">🇺🇸</div>
+            <div class="flag" style="font-size:12px; font-weight:800; color:var(--burgundy); background:var(--blush-soft); padding:6px 8px; border-radius:6px; letter-spacing:0.06em;">US</div>
             <div class="market-details">
               <strong>United States</strong>
               <span>FDA MoCRA Facility & Listing, USP 51/61 Antimicrobial, FDA Certified Color Lakes</span>
@@ -329,7 +355,7 @@ const L = t[lang];
         <label class="market-card">
           <input type="checkbox" name="target_markets" value="European Union (CPNP & CPSR)" checked />
           <div class="market-box">
-            <div class="flag">🇪🇺</div>
+            <div class="flag" style="font-size:12px; font-weight:800; color:var(--burgundy); background:var(--blush-soft); padding:6px 8px; border-radius:6px; letter-spacing:0.06em;">EU</div>
             <div class="market-details">
               <strong>European Union</strong>
               <span>EC 1223/2009 CPNP Notification, Eurotox CPSR Part A/B, Annex II/III Screening</span>
@@ -340,7 +366,7 @@ const L = t[lang];
         <label class="market-card">
           <input type="checkbox" name="target_markets" value="United Kingdom (SCPN / UKCA)" />
           <div class="market-box">
-            <div class="flag">🇬🇧</div>
+            <div class="flag" style="font-size:12px; font-weight:800; color:var(--burgundy); background:var(--blush-soft); padding:6px 8px; border-radius:6px; letter-spacing:0.06em;">UK</div>
             <div class="market-details">
               <strong>United Kingdom</strong>
               <span>UK Cosmetics Regulation & Submit Cosmetic Product Notification (SCPN)</span>
@@ -351,7 +377,7 @@ const L = t[lang];
         <label class="market-card">
           <input type="checkbox" name="target_markets" value="Canada / Australia / Global" />
           <div class="market-box">
-            <div class="flag">🌐</div>
+            <div class="flag" style="font-size:12px; font-weight:800; color:var(--burgundy); background:var(--blush-soft); padding:6px 8px; border-radius:6px; letter-spacing:0.06em;">GLB</div>
             <div class="market-details">
               <strong>Canada / Australia / Rest of World</strong>
               <span>Health Canada Cosmetic Notification (CNF), AICIS Compliance, Global SDS/MSDS</span>
@@ -389,7 +415,7 @@ const L = t[lang];
               <span class="tier-badge">Recommended for Launch</span>
               <span class="tier-qty">500 pcs</span>
               <span class="tier-desc">Zero dead-stock risk. Test 2–3 hero shades with full custom formula & silkscreening.</span>
-              <span class="tier-leadtime">⚡ 7-Day Sample · 18-Day Bulk</span>
+              <span class="tier-leadtime">7-Day Sample · 18-Day Bulk</span>
             </div>
           </label>
 
@@ -398,7 +424,7 @@ const L = t[lang];
             <div class="tier-inner">
               <span class="tier-qty">1,000 pcs</span>
               <span class="tier-desc">Optimal unit margin economics. Custom hot-stamping & metallic collars included.</span>
-              <span class="tier-leadtime">⚡ 7-Day Sample · 20-Day Bulk</span>
+              <span class="tier-leadtime">7-Day Sample · 20-Day Bulk</span>
             </div>
           </label>
 
@@ -407,7 +433,7 @@ const L = t[lang];
             <div class="tier-inner">
               <span class="tier-qty">3,000+ pcs</span>
               <span class="tier-desc">Volume factory discounts. Custom mold tooling & exclusive silhouette options.</span>
-              <span class="tier-leadtime">⚡ 7-Day Sample · 22-Day Bulk</span>
+              <span class="tier-leadtime">7-Day Sample · 22-Day Bulk</span>
             </div>
           </label>
         </div>
@@ -418,23 +444,23 @@ const L = t[lang];
         <div class="pkg-grid">
           <label class="pkg-tile">
             <input type="radio" name="packaging_style" value="Prestige Heavyweight Acrylic (Square/Round)" checked />
-            <span>💎 Heavyweight Thick-Wall Acrylic (Prestige Glass Feel)</span>
+            <span>Heavyweight Thick-Wall Acrylic (Prestige Glass Feel)</span>
           </label>
           <label class="pkg-tile">
             <input type="radio" name="packaging_style" value="Magnetic Zamac / Aluminum Bullet Tube" />
-            <span>🧲 350g Magnetic Zamac / Anodized Aluminum Bullet</span>
+            <span>350g Magnetic Zamac / Anodized Aluminum Bullet</span>
           </label>
           <label class="pkg-tile">
             <input type="radio" name="packaging_style" value="Zinc-Alloy Cryo Cooling Contour Applicator" />
-            <span>❄️ Zinc-Alloy Cryo Sculpting / Ceramic Applicator Tip</span>
+            <span>Zinc-Alloy Cryo Sculpting / Ceramic Applicator Tip</span>
           </label>
           <label class="pkg-tile">
             <input type="radio" name="packaging_style" value="Slim Retractable Mechanical Barrel" />
-            <span>🖊️ 1.5mm Micro-Lead Retractable Barrel</span>
+            <span>1.5mm Micro-Lead Retractable Barrel</span>
           </label>
           <label class="pkg-tile">
             <input type="radio" name="packaging_style" value="Bespoke Private Mold Tooling" />
-            <span>⚙️ Custom Proprietary Mold Opening</span>
+            <span>Custom Proprietary Mold Opening</span>
           </label>
         </div>
       </div>
@@ -1142,7 +1168,7 @@ const L = t[lang];
   }
 
   .btn-whatsapp-direct {
-    background: #25d366;
+    background: #128c4b;
     color: #fff;
     border: none;
     padding: 14px 20px;
@@ -1154,7 +1180,7 @@ const L = t[lang];
   }
 
   .btn-whatsapp-direct:hover {
-    background: #1eb956;
+    background: #0f7640;
   }
 
   .data-privacy-notice {
@@ -1438,7 +1464,8 @@ const L = t[lang];
         emailInput?.reportValidity();
         return;
       }
-      if (!brandInput || !brandInput.value.trim()) {
+      if (!brandInput || !brandInput.value.trim() || !brandInput.checkValidity()) {
+        brandInput?.reportValidity();
         brandInput?.focus();
         return;
       }
@@ -1473,6 +1500,58 @@ const L = t[lang];
         redirectingText: '✓ Opening WhatsApp & Dispatching to Lab...',
       });
     });
+
+    // URL Query Parameter Prefill (?product=, ?category=, ?track=, ?source=)
+    const params = new URLSearchParams(window.location.search);
+    const rawProduct = (params.get('product') || params.get('category') || '').trim();
+    if (rawProduct) {
+      const normalized = rawProduct.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      let mappedCategory = '';
+      let mappedEmailSelect = '';
+
+      if (normalized.includes('balm') || normalized.includes('baume') || normalized.includes('balsamo')) {
+        mappedCategory = 'Lip Balm';
+        mappedEmailSelect = 'Lip Balm';
+      } else if (normalized.includes('mask') || normalized.includes('masque') || normalized.includes('mascarilla')) {
+        mappedCategory = 'Overnight Lip Mask';
+        mappedEmailSelect = 'Lip Mask';
+      } else if (normalized.includes('oil') || normalized.includes('huile') || normalized.includes('aceite')) {
+        mappedCategory = 'Peptide Lip Oil';
+        mappedEmailSelect = 'Lip Oil';
+      } else if (normalized.includes('liner') || normalized.includes('pencil') || normalized.includes('crayon') || normalized.includes('delineador')) {
+        mappedCategory = 'Lip Liner';
+        mappedEmailSelect = 'Lip Liner';
+      } else if (normalized.includes('mud') || normalized.includes('velvet') || normalized.includes('clay') || normalized.includes('tint')) {
+        mappedCategory = 'Velvet Lip Mud';
+        mappedEmailSelect = 'Lip Mud';
+      } else if (normalized.includes('lipstick') || normalized.includes('bullet') || normalized.includes('rouge') || normalized.includes('lapiz labial')) {
+        mappedCategory = 'Bullet Lipstick';
+        mappedEmailSelect = 'Lipstick';
+      } else if (normalized.includes('gloss') || normalized.includes('glaze') || normalized.includes('plump') || normalized.includes('brillo')) {
+        mappedCategory = 'Lip Gloss';
+        mappedEmailSelect = 'Lip Gloss';
+      }
+
+      if (mappedCategory) {
+        const targetRadio = form.querySelector(`input[name="category"][value="${mappedCategory}"]`) as HTMLInputElement | null;
+        if (targetRadio) targetRadio.checked = true;
+      }
+
+      const eqProductSelect = document.getElementById('eq-product') as HTMLSelectElement | null;
+      if (eqProductSelect && mappedEmailSelect) {
+        for (let i = 0; i < eqProductSelect.options.length; i++) {
+          if (eqProductSelect.options[i].value === mappedEmailSelect) {
+            eqProductSelect.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+
+    if (params.get('track') === 'custom') {
+      const customPkgRadio = form.querySelector('input[name="packaging_style"][value="Bespoke Private Mold Tooling"]') as HTMLInputElement | null;
+      if (customPkgRadio) customPkgRadio.checked = true;
+    }
 
     // Initial estimation
     updateEstimateSummary();

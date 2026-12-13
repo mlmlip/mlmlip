@@ -196,13 +196,13 @@ const certificationsSchema = {
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 14px 18px; font-weight: 600;">Heavy Metals</td>
               <td style="padding: 14px 18px;">Arsenic (As)</td>
-              <td style="padding: 14px 18px;">&le; 2 mg/kg (ppm) — typically &lt; 0.5 ppm</td>
+              <td style="padding: 14px 18px;">&lt; 3 mg/kg (ppm) — typically &lt; 0.5 ppm</td>
               <td style="padding: 14px 18px;">ICP-MS</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
               <td style="padding: 14px 18px; font-weight: 600;">Heavy Metals</td>
               <td style="padding: 14px 18px;">Cadmium (Cd)</td>
-              <td style="padding: 14px 18px;">&le; 5 mg/kg (ppm) — typically &lt; 0.5 ppm</td>
+              <td style="padding: 14px 18px;">&lt; 3 mg/kg (ppm) — typically &lt; 0.5 ppm</td>
               <td style="padding: 14px 18px;">ICP-MS</td>
             </tr>
             <tr style="border-bottom: 1px solid var(--line);">
@@ -289,12 +289,12 @@ const certificationsSchema = {
     <div class="wrap" style="max-width: 900px;">
       <p class="eyebrow" style="color: var(--gold);">Compliance FAQ</p>
       <h2>ISO 22716, FDA MoCRA &amp; EU CPNP Verification Questions</h2>
-      <div style="display: grid; gap: 16px; margin-top: 24px;">
-        {certificationsFaqs.map((item) => (
-          <div class="card" style="padding: 22px 24px;">
-            <h3 style="font-size: 18px; margin-bottom: 8px; color: var(--plum);">{item.q}</h3>
-            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink-soft);">{item.a}</p>
-          </div>
+      <div style="display: grid; gap: 14px; margin-top: 24px;">
+        {certificationsFaqs.map((item, idx) => (
+          <details class="faq-item" open={idx < 2}>
+            <summary>{item.q}</summary>
+            <div class="faq-answer">{item.a}</div>
+          </details>
         ))}
       </div>
     </div>

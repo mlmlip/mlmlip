@@ -12,7 +12,7 @@ const faqJsonLd = {
       "name": "¿Cuál es su cantidad mínima de pedido (MOQ)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nuestra cantidad mínima de pedido estándar es de 500 piezas por referencia (SKU) para todas nuestras categorías: brillo de labios, lip mud, barra de labios, delineador, aceite labial y mascarilla. Esto permite a marcas emergentes y creadores lanzar productos premium sin acumular stock excesivo."
+        "text": "Nuestra cantidad mínima de pedido estándar es de 500 piezas por referencia (SKU) para todas nuestras 7 categorías: brillo de labios, lip mud, barra de labios, delineador, aceite labial, mascarilla y bálsamo labial. Esto permite a marcas emergentes y creadores lanzar productos premium sin acumular stock excesivo."
       }
     },
     {
@@ -123,28 +123,27 @@ const faqJsonLd = {
         <h2 style="font-size: 24px; color: var(--plum); border-bottom: 2px solid var(--gold); padding-bottom: 10px; margin-bottom: 24px;">
           Pedidos y Plazos de Producción
         </h2>
-        <div style="display: flex; flex-direction: column; gap: 18px;">
-          
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Cuál es su cantidad mínima de pedido (MOQ)?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Nuestra cantidad mínima de pedido estándar es de 500 piezas por referencia (SKU) para todas nuestras categorías: brillo de labios, lip mud, barra de labios, delineador, aceite labial y mascarilla. Esto permite a marcas emergentes y creadores lanzar productos premium sin acumular stock excesivo.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Cuánto tiempo toma el desarrollo de muestras de laboratorio?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">El desarrollo de muestras personalizadas toma 7 días laborables tras definir los requerimientos de fórmula, acabado y código de color Pantone. Las muestras se envían mediante mensajería urgente internacional (3 a 5 días).</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿El coste del kit de muestras es reembolsable?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí, reembolsamos el 100% del coste de las muestras descontándolo directamente de la factura de su primer pedido de producción al por mayor.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Cuál es el tiempo de producción para pedidos en masa?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">El tiempo estándar de producción es de 15 a 25 días laborables a partir de la aprobación final de las muestras y los artes de impresión del envase.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Puedo pedir varios tonos dentro de un mismo pedido?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí, siempre que cada tono o referencia individual cumpla con el mínimo de 500 unidades. Por ejemplo, un lote de 2.000 piezas puede componerse de 4 tonos distintos de 500 piezas con idéntico diseño de packaging.</p>
-          </div>
+        <div class="faq-accordion-list">
+          <details class="faq-item" open>
+            <summary>¿Cuál es su cantidad mínima de pedido (MOQ)?</summary>
+            <p class="faq-answer">Nuestra cantidad mínima de pedido estándar es de 500 piezas por referencia (SKU) para todas nuestras 7 categorías: brillo de labios, lip mud, barra de labios, delineador, aceite labial, mascarilla y bálsamo labial. Esto permite a marcas emergentes y creadores lanzar productos premium sin acumular stock excesivo.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>¿Cuánto tiempo toma el desarrollo de muestras de laboratorio?</summary>
+            <p class="faq-answer">El desarrollo de muestras personalizadas toma 7 días laborables tras definir los requerimientos de fórmula, acabado y código de color Pantone. Las muestras se envían mediante mensajería urgente internacional (3 a 5 días).</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿El coste del kit de muestras es reembolsable?</summary>
+            <p class="faq-answer">Sí, reembolsamos el 100% del coste de las muestras descontándolo directamente de la factura de su primer pedido de producción al por mayor.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuál es el tiempo de producción para pedidos en masa?</summary>
+            <p class="faq-answer">El tiempo estándar de producción es de 15 a 25 días laborables a partir de la aprobación final de las muestras y los artes de impresión del envase.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo pedir varios tonos dentro de un mismo pedido?</summary>
+            <p class="faq-answer">Sí, siempre que cada tono o referencia individual cumpla con el mínimo de 500 unidades. Por ejemplo, un lote de 2.000 piezas puede componerse de 4 tonos distintos de 500 piezas con idéntico diseño de packaging.</p>
+          </details>
         </div>
       </div>
 
@@ -152,24 +151,23 @@ const faqJsonLd = {
         <h2 style="font-size: 24px; color: var(--plum); border-bottom: 2px solid var(--gold); padding-bottom: 10px; margin-bottom: 24px;">
           Formulación, Calidad y Cumplimiento Normativo
         </h2>
-        <div style="display: flex; flex-direction: column; gap: 18px;">
-          
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Cumplen sus productos con el Reglamento Cosmético de la Unión Europea (CE 1223/2009)?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Absolutamente. Operamos bajo las Buenas Prácticas de Fabricación ISO 22716:2007 (GMP). Proporcionamos expedientes de información de producto (PIF), pruebas de estabilidad acelerada, fichas de datos de seguridad (MSDS) y asistencia completa para el portal CPNP.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Están sus instalaciones registradas ante la FDA de Estados Unidos?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí, nuestra fábrica cuenta con registro activo ante la FDA de EE. UU. y cumple rigurosamente con los requisitos de la normativa MoCRA. Todos los pigmentos y materias primas están aprobados para uso cosmético labial.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Pueden desarrollar fórmulas Veganas, Cruelty-Free y Clean Beauty?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí. Disponemos de fórmulas 100% veganas formuladas sin cera de abejas ni carmín, libres de parabenos, ftalatos y aceites minerales, enriquecidas con mantecas vegetales, ácido hialurónico y escualano.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Pueden igualar o clonar una fórmula de referencia del mercado?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí. Gracias a nuestros equipos de espectrometría y reología en laboratorio, podemos analizar y recrear con exactitud la viscosidad, el brillo, la transferencia y el acabado deseado a partir de una muestra física de referencia.</p>
-          </div>
+        <div class="faq-accordion-list">
+          <details class="faq-item" open>
+            <summary>¿Cumplen sus productos con el Reglamento Cosmético de la Unión Europea (CE 1223/2009)?</summary>
+            <p class="faq-answer">Absolutamente. Operamos bajo las Buenas Prácticas de Fabricación ISO 22716:2007 (GMP). Proporcionamos expedientes de información de producto (PIF), pruebas de estabilidad acelerada, fichas de datos de seguridad (MSDS) y asistencia completa para el portal CPNP.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>¿Están sus instalaciones registradas ante la FDA de Estados Unidos?</summary>
+            <p class="faq-answer">Sí, nuestra fábrica cuenta con registro activo ante la FDA de EE. UU. y cumple rigurosamente con los requisitos de la normativa MoCRA. Todos los pigmentos y materias primas están aprobados para uso cosmético labial.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Pueden desarrollar fórmulas Veganas, Cruelty-Free y Clean Beauty?</summary>
+            <p class="faq-answer">Sí. Disponemos de fórmulas 100% veganas formuladas sin cera de abejas ni carmín, libres de parabenos, ftalatos y aceites minerales, enriquecidas con mantecas vegetales, ácido hialurónico y escualano.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Pueden igualar o clonar una fórmula de referencia del mercado?</summary>
+            <p class="faq-answer">Sí. Gracias a nuestros equipos de espectrometría y reología en laboratorio, podemos analizar y recrear con exactitud la viscosidad, el brillo, la transferencia y el acabado deseado a partir de una muestra física de referencia.</p>
+          </details>
         </div>
       </div>
 
@@ -177,16 +175,15 @@ const faqJsonLd = {
         <h2 style="font-size: 24px; color: var(--plum); border-bottom: 2px solid var(--gold); padding-bottom: 10px; margin-bottom: 24px;">
           Envases, Moldes y Personalización Gráfica
         </h2>
-        <div style="display: flex; flex-direction: column; gap: 18px;">
-          
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Qué opciones de personalización e impresión de packaging ofrecen?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Ofrecemos serigrafía monocroma o multicolor, estampado térmico en caliente (foil dorado, plateado, oro rosa, holográfico), impresión digital UV en alta resolución, acabados esmerilados/mate, revestimiento soft-touch y galvanizado metalizado.</p>
-          </div>
-          <div class="card" style="padding: 24px; background: white; border-radius: 8px; border: 1px solid var(--line);">
-            <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--plum);">¿Desarrollan moldes de envase exclusivos para nuestra marca?</h3>
-            <p style="margin: 0; color: var(--ink-soft); line-height: 1.65; font-size: 15px;">Sí. Además de un catálogo de más de 200 componentes listos para producción inmediata, nuestro equipo técnico de ingeniería puede diseñar y fabricar moldes de inyección a medida con derechos exclusivos para su marca.</p>
-          </div>
+        <div class="faq-accordion-list">
+          <details class="faq-item" open>
+            <summary>¿Qué opciones de personalización e impresión de packaging ofrecen?</summary>
+            <p class="faq-answer">Ofrecemos serigrafía monocroma o multicolor, estampado térmico en caliente (foil dorado, plateado, oro rosa, holográfico), impresión digital UV en alta resolución, acabados esmerilados/mate, revestimiento soft-touch y galvanizado metalizado.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Desarrollan moldes de envase exclusivos para nuestra marca?</summary>
+            <p class="faq-answer">Sí. Además de un catálogo de más de 200 componentes listos para producción inmediata, nuestro equipo técnico de ingeniería puede diseñar y fabricar moldes de inyección a medida con derechos exclusivos para su marca.</p>
+          </details>
         </div>
       </div>
 

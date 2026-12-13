@@ -74,9 +74,15 @@ const catalogItemListSchema = {
   <!-- Product Grid: Latest 20 -->
   <section style="padding: 48px 0;">
     <div class="wrap">
-      <div class="grid three" style="gap: 24px;">
+      <div class="topic-filter-bar" role="group" aria-label="Filter formulations on this page by category">
+        <button type="button" class="filter-pill is-active" data-filter-cat="all" aria-pressed="true">All ({pageProducts.length})</button>
+        {categories.map((c) => (
+          <button type="button" class="filter-pill" data-filter-cat={c.slug} aria-pressed="false">{c.name}</button>
+        ))}
+      </div>
+      <div class="grid three" id="products-page-grid" style="gap: 24px;">
         {pageProducts.map((p) => (
-          <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; border-radius: 10px; overflow: hidden; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;">
+          <div class="card catalog-card" data-cat={p.categorySlug} style="display: flex; flex-direction: column; justify-content: space-between; border-radius: 10px; overflow: hidden; padding: 20px; transition: transform 0.2s, box-shadow 0.2s;">
             <div>
               <div class="case-media" style="margin-bottom: 16px; border-radius: 6px; overflow: hidden; background: white;">
                 <img
@@ -86,6 +92,7 @@ const catalogItemListSchema = {
                   height="450"
                   style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
@@ -196,4 +203,23 @@ const catalogItemListSchema = {
       </div>
     </div>
   </section>
+</BaseLayout>
+
+<script>
+  const catButtons = document.querySelectorAll<HTMLButtonElement>('.topic-filter-bar .filter-pill');
+  const productCards = document.querySelectorAll<HTMLElement>('#products-page-grid .catalog-card');
+  catButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.filterCat || 'all';
+      catButtons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      productCards.forEach((card) => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    });
+  });
+</script>
 </BaseLayout>
