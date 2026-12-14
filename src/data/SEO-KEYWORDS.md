@@ -9,7 +9,7 @@
 
 | 关键词 / 话题 (Keyword / Topic) | 搜索意图 (Intent) | 目标受众 (Audience) | 必须植入的核心卖点 (Core Pitch) | 状态 (Status) |
 | :--- | :--- | :--- | :--- | :--- |
-| mocra compliant lip gloss manufacturer for us market | 美国合规 | 出口美国品牌 | MoCRA注册文件支持 | `[已发布]` |
+| mocra compliant lip gloss manufacturer for us market | 美国合规 | 出口美国品牌 | MoCRA注册文件支持 | `[已收录 GSC 2026-12-14]` |
 | cpnp notification support for private label lip products | CPNP申报 | 欧盟市场新品牌 | CPNP全套申报代办 | `[已收录 GSC 2026-11-27]` |
 | pif documentation support for lip cosmetics eu market | PIF文件 | 欧盟进口商 | PIF文档编制支持 | `[已收录 GSC 2026-11-27]` |
 | lip cosmetics gmp audit checklist for brand owners | GMP审计 | 验厂采购商 | ISO 22716+GMPC双认证可验厂 | `[已收录 GSC 2026-11-27]` |
@@ -80,7 +80,7 @@
 | organic beeswax lip balm contract manufacturer | 有机蜂蜡润唇膏代工 | 天然个护及礼品品牌 | 100%有机认证蜂蜡基质, 500 pcs极低起订, 7天打样抵扣 | `[已收录 GSC 2026-11-29]` |
 | private label lip balm 500 pcs moq | 低起订润唇膏 | 初创美妆与试单品牌 | 现成包材500 pcs超低起订, 7天打样费100%抵扣 | `[已收录 GSC 2026-12-07]` |
 | tinted lip balm manufacturer low moq | 有色润唇膏代工 | 独立彩妆与试单品牌 | Pantone精准调色+高滋润度, 现成管材500 pcs低门槛起订 | `[已收录 GSC 2026-12-07]` |
-| overnight lip mask manufacturer with hyaluronic acid | 玻尿酸夜间唇膜 | 护肤品牌延伸线 | 玻尿酸保湿体系 | `[已发布]` |
+| overnight lip mask manufacturer with hyaluronic acid | 玻尿酸夜间唇膜 | 护肤品牌延伸线 | 玻尿酸保湿体系 | `[已收录 GSC 2026-12-14]` |
 | spf 30 mineral lip balm manufacturer private label | 物理防晒润唇膏定制 | 户外运动与药妆护肤品牌 | 非纳米氧化锌矿物防晒, 无白痕不油腻, 支持FDA OTC备案 | `[已收录 GSC 2026-12-08]` |
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[已收录 GSC 2026-12-10]` |
 | lip liner pencil manufacturer with custom ferrule options | 定制笔管 | 专业彩妆品牌 | 金属箍包材定制 | `[已发布]` |
