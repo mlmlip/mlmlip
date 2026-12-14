@@ -87,7 +87,7 @@
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已收录 GSC 2026-12-13]` |
 | lip tint manufacturer for water based formulas | 水基唇染液配方与代工 | 水感妆效与Clean Beauty品牌 | 水基与植物色素染色稳定技术, 500 pcs起订, 7天色差ΔE≤0.5打样 | `[已发布]` |
 | lip mask oem supplier with natural ingredient sourcing | 天然果萃唇膜代工 | 天然护肤与DTC唇护品牌 | 西瓜与浆果植物果萃溯源文件及Soft-Touch定制包材, 500 pcs起订, EU CPNP合规 | `[待撰写]` |
-| private label lip product unit economics and moq tiers | 唇妆代工起订量与阶梯价 | 初创品牌财务规划者 | 500 pcs现成包材 vs 500 pcs私模单支BOM成本拆解(1.20-1.80区间), 7天打样费100%抵扣大货 | `[待撰写]` |
+| private label lip product unit economics and moq tiers | 全品类零售毛利与阶梯补货P&L模型 | 初创品牌财务与供应链规划者 | 全7大唇部品类从500 pcs试单到3000与10000 pcs补货降本倍数、DDP关税运费、DTC与批发毛利(4x-7x COGS)及现金流回本周期建模(引用单支唇蜜成本总表不重复拆解单管BOM), 7天打样费100%抵扣 | `[待撰写]` |
 | how to label lip oil for retail fda mocra eu cpnp compliance | 唇油零售合规标签指南 | 北美与欧盟跨境独立美妆品牌 | 3ml-8ml小管折叠标签INCI排序与FDA净含量双标及CPNP责任人规范, 500 pcs定制丝印彩盒 | `[待撰写]` |
 | custom label watermelon lip mask manufacturer private label | 定制标签西瓜果味睡眠唇膜代工 | 欧美DTC护肤与礼盒品牌 | 西瓜果萃与多肽修护配方, Soft-Touch磨砂罐定制标签丝印, 500 pcs起订7天出样 | `[待撰写]` |
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[待撰写]` |
@@ -108,7 +108,7 @@
 | ceramide barrier repair lip balm supplier | 神经酰胺修护润唇膏 | 皮肤学级修护护肤品牌 | 神经酰胺NP+角鲨烷仿生屏障无水棒, GMPC洁净车间生产 | `[待撰写]` |
 | custom lip mud shades manufacturer with rapid sampling | 定制色号 | 多SKU品牌 | 全色系定制, 7天出样 | `[待撰写]` |
 | gel lip liner manufacturer for long wear formulas | 持妆凝胶质地 | 主打持妆的品牌 | 凝胶质地长效持色 | `[待撰写]` |
-| mocra facility registration requirements for lip cosmetics manufacturers | 美国设施注册 | 准备出口美国的中型品牌 | MoCRA设施注册全流程代办 | `[待撰写]` |
+| mocra facility registration requirements for lip cosmetics manufacturers | 美国MoCRA工厂FEI与品牌RP分工 | 准备出口美国的唇妆品牌主与合规经理 | MoCRA Section 607工厂FEI注册核验 vs 品牌Responsible Person在Cosmetics Direct提交SPL产品列名数据包交接(500 pcs起支持全套INCI与批次COA) | `[待撰写]` |
 | lip oil contract manufacturer with leak proof packaging | 防漏包装 | 电商物流痛点品牌 | 负压测漏+防漏内垫 | `[待撰写]` |
 | satin finish lipstick oem supplier for daily wear brands | 缎光日常线 | 日常通勤定位品牌 | 缎光滋润基质 | `[待撰写]` |
 | sugarcane lip gloss tubes wholesale for green brands | 甘蔗渣管 | 环保新材料品牌 | 植物基管材定制 | `[待撰写]` |

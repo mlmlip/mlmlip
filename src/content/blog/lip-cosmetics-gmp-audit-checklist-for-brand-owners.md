@@ -7,7 +7,7 @@ tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---
 
 
-A 6 ml gloss can leave a factory looking compliant until the first production pull shows a 4% fill shortage, a darker shade, or a loose cap after thermal shock. A lip cosmetics GMP audit checklist for brand owners should begin at the filling line, not at the reception desk. Production managers evaluating this format can also review our manufacturing specifications in [Private Label Lip Gloss Manufacturer FDA MoCRA 2024 Compliant USA](/blog/private-label-lip-gloss-manufacturer-fda-mocra-2024-compliant-usa/).
+A 6 ml gloss can leave a factory looking compliant until the first production pull shows a 4% fill shortage, a darker shade, or a loose cap after thermal shock. A lip cosmetics GMP audit checklist for brand owners should begin at the filling line, not at the reception desk. Procurement teams verifying plant cleanroom scope and Section 607 FEI registration before a deposit can follow our [ISO 22716 & FDA MoCRA China OEM Audit Walkthrough](/blog/how-to-audit-iso-22716-fda-mocra-cosmetics-factory-china/).
 
 For a buyer in New York, California, London, or Paris, the practical question is whether the factory can connect its certificate to a specific batch record. Beautychain Limited, the factory behind mlmlip, has spent 19 years on lip filling lines, and our audit discussions usually start with the formula, the nozzle temperature, and the release file. The plant makes custom lip cosmetics only, including gloss, oil, mud, lipstick, liner, and mask.
 

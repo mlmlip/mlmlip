@@ -6,8 +6,18 @@ author: "Beautychain Limited"
 tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---
 
+> **Quick Answer:** A truly MoCRA-compliant private label lip gloss manufacturer in China satisfies four non-negotiable gates: **(1) Active Section 607 Facility Registration (FEI) & US Agent** (Beautychain Limited releases our official FEI registration receipt upon NDA signing or confirmed sample agreement for live verification on `hfpappexternal.fda.gov`), **(2) SPL-ready INCI tables** for your brand Responsible Person's Cosmetics Direct Product Listing, **(3) Section 608 safety substantiation** (`USP <61>/<62>`, ICP-MS heavy metals, and 12-week 45 °C stability inside the intended pack), and **(4) 21 CFR Parts 73/74/82 batch-certified FD&C / D&C colorants**—delivered from **500 pcs MOQ** (`$1.20–$1.80/pc` stock packaging; `$1.80–$2.95/pc` custom shade pilots).
 
-200 tubes can fail before an operator sees the skin forming at the nozzle. An anhydrous gloss normally fills at 70–75 °C, and if the empty tube is not pre-warmed, the first production units cool too quickly and develop an uneven surface. After 19 years around lip filling lines, we treat this as a process-control issue rather than a formula defect. Before you commit to a full production run, it is worth checking how [Private Label Lip Gloss Manufacturer FDA MoCRA 2024 Compliant USA](/blog/private-label-lip-gloss-manufacturer-fda-mocra-2024-compliant-usa/) structures sampling and shade matching.
+| MoCRA Statutory Gate | Legal Owner | Regulatory Standard | Beautychain 500 pcs Turnkey Deliverable |
+|---|---|---|---|
+| **Section 607 Facility Registration** | Contract Manufacturer | Foreign cosmetic facility FEI registration + US Agent | FEI number & registration receipt shared upon NDA or sample agreement for FDA portal verification |
+| **Section 607 Product Listing** | US Brand / Responsible Person | FDA Cosmetics Direct electronic SPL SKU & shade filing | 100% qualitative/quantitative INCI breakdown & raw-material CAS tables |
+| **Section 608 Safety Substantiation** | Shared (Brand archives; Factory tests) | ICP-MS metals, `USP <51>/<61>/<62>`, 12-week 45 °C pack stability | Batch COA, Intertek third-party reports, and sealed-pack thermal-shock records |
+| **US Lip Colorant Purity** | Factory & Importer | 21 CFR Parts 73, 74 & 82 batch-certified FD&C / D&C lakes | Certified US-permitted dye & lake documentation matched to `ΔE ≤ 0.5` |
+
+Inspect our 6 open Intertek microbiology, heavy-metal, and regulatory dossiers on our [ISO 22716 & FDA MoCRA Certifications Hub](/certifications/).
+
+200 tubes can fail before an operator sees the skin forming at the nozzle. An anhydrous gloss normally fills at 70–75 °C, and if the empty tube is not pre-warmed, the first production units cool too quickly and develop an uneven surface. After 19 years around lip filling lines, we treat this as a process-control issue rather than a formula defect. Before you wire a production deposit, run through our step-by-step [ISO 22716 & FDA MoCRA China Cosmetics Factory Audit Checklist](/blog/how-to-audit-iso-22716-fda-mocra-cosmetics-factory-china/) to cross-check FEI portal records and batch COA scope.
 
 For a US buyer, formula quality is only half of the release decision. A mocra compliant lip gloss manufacturer for us market supply also needs to support facility registration, product listing preparation, label-party identification, batch records, and document transfer. Beautychain Limited, operating as mlmlip, manufactures only lip cosmetics, so our [custom lip product range](/products/) is built around gloss, oil, mud, lipstick, liner, and mask formats rather than a mixed cosmetics catalogue. Before you commit to a full production run, it is worth checking how [Lip Gloss Private Label Supplier with Fast Lead Times](/blog/lip-gloss-private-label-supplier-with-fast-lead-times/) structures sampling and shade matching.
 
