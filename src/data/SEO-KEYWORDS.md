@@ -85,7 +85,7 @@
 | lip mud oem supplier for k beauty inspired lines | 韩系灵感线 | K-beauty风格品牌 | 韩系质地配方, 快速上市 | `[已收录 GSC 2026-12-10]` |
 | lip liner pencil manufacturer with custom ferrule options | 定制笔管 | 专业彩妆品牌 | 金属箍包材定制 | `[已发布]` |
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已收录 GSC 2026-12-13]` |
-| lip tint manufacturer for water based formulas | 水基唇染液配方与代工 | 水感妆效与Clean Beauty品牌 | 水基与植物色素染色稳定技术, 500 pcs起订, 7天色差ΔE≤0.5打样 | `[待撰写]` |
+| lip tint manufacturer for water based formulas | 水基唇染液配方与代工 | 水感妆效与Clean Beauty品牌 | 水基与植物色素染色稳定技术, 500 pcs起订, 7天色差ΔE≤0.5打样 | `[已发布]` |
 | lip mask oem supplier with natural ingredient sourcing | 天然果萃唇膜代工 | 天然护肤与DTC唇护品牌 | 西瓜与浆果植物果萃溯源文件及Soft-Touch定制包材, 500 pcs起订, EU CPNP合规 | `[待撰写]` |
 | private label lip product unit economics and moq tiers | 唇妆代工起订量与阶梯价 | 初创品牌财务规划者 | 500 pcs现成包材 vs 500 pcs私模单支BOM成本拆解(1.20-1.80区间), 7天打样费100%抵扣大货 | `[待撰写]` |
 | how to label lip oil for retail fda mocra eu cpnp compliance | 唇油零售合规标签指南 | 北美与欧盟跨境独立美妆品牌 | 3ml-8ml小管折叠标签INCI排序与FDA净含量双标及CPNP责任人规范, 500 pcs定制丝印彩盒 | `[待撰写]` |
