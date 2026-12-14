@@ -226,6 +226,15 @@ const serviceSchema = {
         </table>
       </div>
 
+      {category.slug === 'lip-gloss-manufacturer' && (
+        <p class="note" style="margin: 14px 0 0; font-size: 14px; color: var(--ink);">
+          Planning your unit economics for a 500 pcs pilot batch? Review our itemized{' '}
+          <a href="/blog/lip-cosmetics-manufacturing-cost-breakdown/" style="color: var(--burgundy); font-weight: 600; text-decoration: underline;">
+            2026 Lip Gloss Manufacturing Cost Breakdown (500 pcs MOQ Budget Guide) &rarr;
+          </a>
+        </p>
+      )}
+
       <!-- Dual-Track MOQ Decision Cards (GEO Benchmark) -->
       <DualTrackDecisionCards category={category.name} quoteHref={`/quote/?product=${encodeURIComponent(category.name)}&source=category-track`} />
 
