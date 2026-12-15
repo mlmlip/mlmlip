@@ -79,7 +79,7 @@ Dedicated formulation labs coupled with pre-tested cosmetic raw material invento
 All formulations produced by Beautychain Limited comply with EU Cosmetic Regulation (EC) No 1223/2009, US FDA MoCRA guidelines, and ISO 22716 manufacturing standards, with complete documentation provided upon commercial inquiry. Related contract manufacturing parameters are detailed in our analysis of [Best Lip Oil Formulation for Winter Cosmetic Lines](/blog/best-lip-oil-formulation-for-winter-cosmetic-lines/).
 
 ### Q: Can custom packaging and custom Pantone shade matching be requested?
-Custom tooling, custom Pantone color matching, silk-screening, hot-stamping, and specialized wand applicator selections are fully supported across all private label projects.
+Custom tooling, custom Pantone color matching, silk-screening, hot-stamping, and specialized wand applicator selections are fully supported across all private label projects. For landed lead-time benchmarks against Western labs, compare [USA vs. Europe vs. Asia low-MOQ lip gloss manufacturers](/blog/low-moq-lip-gloss-manufacturer-usa-vs-europe-vs-asia/).
 
 ### Q: How can I initiate a bulk manufacturing order or request a formal price estimate?
 Brand founders and procurement directors can request an itemized cost estimate instantly by visiting the online brief desk at [quote](/quote/).

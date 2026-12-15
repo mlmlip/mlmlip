@@ -80,6 +80,13 @@ const pLower = productName.toLowerCase();
       <button type="submit" id="submit-btn" class="lead-submit-btn">
         Send Inquiry
       </button>
+      <button
+        type="button"
+        class="lead-wa-btn"
+        data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip%2C%20I'm%20inquiring%20about%20500%20pcs%20MOQ%20private%20label%20lip%20cosmetics%20formulation%20and%20pricing."
+      >
+        Prefer Instant Chat? 1-Click WhatsApp Engineering Desk (500 pcs MOQ) &rarr;
+      </button>
       <p id="form-status" class="lead-form-status"></p>
     </div>
   </form>
@@ -148,6 +155,25 @@ const pLower = productName.toLowerCase();
   .lead-submit-btn:disabled {
     opacity: 0.7;
     cursor: not-allowed;
+  }
+  .lead-wa-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(37, 211, 102, 0.45);
+    background: rgba(37, 211, 102, 0.08);
+    color: #0f6b5e;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: background .2s ease, transform .15s ease;
+  }
+  .lead-wa-btn:hover {
+    background: rgba(37, 211, 102, 0.16);
+    transform: translateY(-1px);
   }
   .lead-form-status {
     margin: 12px 0 0;

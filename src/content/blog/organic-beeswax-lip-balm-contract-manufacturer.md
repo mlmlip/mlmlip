@@ -59,7 +59,7 @@ It means the beeswax in the formula has been sourced through a supply chain audi
 
 ### Q: Can I run a 500-piece pilot with custom colour before committing to a full production run?
 
-Yes, and that is the standard path we recommend for new buyers. The 500-piece pilot is a filling MOQ, which means it runs in stock components from our packaging library rather than requiring custom tooling. The sample fee is credited against the production order. Shade approval is held to Delta E ≤ 0.5 under D65, so what you approve is what we hold on the production run. If you want to see the full range of stock formats before briefing, the [samples](/samples/) page has the current library.
+Yes, and that is the standard path we recommend for new buyers. The 500-piece pilot is a filling MOQ, which means it runs in stock components from our packaging library rather than requiring custom tooling. The sample fee is credited against the production order. Shade approval is held to Delta E ≤ 0.5 under D65, so what you approve is what we hold on the production run. If you want to see the full range of stock formats before briefing, the [samples](/samples/) page has the current library, and our [USA vs. Europe vs. Asia low-MOQ manufacturer comparison](/blog/low-moq-lip-gloss-manufacturer-usa-vs-europe-vs-asia/) details regional pilot batch economics.
 
 ### Q: How do COSMOS certification and EU CPNP notification relate to each other — are they the same process?
 

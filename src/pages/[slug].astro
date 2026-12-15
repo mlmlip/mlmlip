@@ -39,6 +39,13 @@ const serviceSchema = {
       '@type': 'Offer',
       name: `Standard Stock Packaging ${category.name} OEM/ODM`,
       description: '500 pcs MOQ per SKU for standard in-stock packaging with 7-day rapid sampling (ΔE ≤ 0.5, 100% credited).',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'USD',
+        minPrice: '1.20',
+        maxPrice: '2.95',
+        unitText: 'per unit at 500 pcs MOQ pilot tier ($0.85–$1.65 at 3,000+ pcs)'
+      },
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
         minValue: 500,
@@ -71,6 +78,13 @@ const serviceSchema = {
       <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-hero`}>Get a Custom {category.name} Quote &rarr;</a>
         <a class="btn ghost" href={`/samples/?category=${encodeURIComponent(category.name)}&source=category-hero`}>Order 7-Day Samples</a>
+        <button
+          type="button"
+          class="btn ghost"
+          data-wa-url={`${site.contact.whatsappLink}?text=${encodeURIComponent(`Hi MLM Lip, I'm inquiring about 500 pcs MOQ ${category.name} OEM/ODM pricing & 7-day samples.`)}`}
+        >
+          Instant WhatsApp Quote (500 MOQ)
+        </button>
       </div>
       <p class="note" style="margin-top: 16px;">
         ✓ Flexible {site.moq} MOQ &nbsp;·&nbsp; ✓ 7-day sampling &nbsp;·&nbsp; ✓ Fee 100% credited &nbsp;·&nbsp; ✓ GMPC / ISO 22716 / CPNP &nbsp;·&nbsp; <a href="/customization/" style="color: var(--burgundy); font-weight: 600; text-decoration: underline;">Customization Guide &rarr;</a>
@@ -110,6 +124,21 @@ const serviceSchema = {
           <ul style="padding-left: 20px; color: var(--ink-soft); line-height: 1.8;">
             {category.highlights.map((h) => <li>{h}</li>)}
           </ul>
+          <div class="callout-card" style="margin-top: 20px; padding: 14px 16px; border-left: 3px solid var(--burgundy); background: rgba(183, 110, 121, 0.06); border-radius: 6px;">
+            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink);">
+              <strong>2026 Engineering &amp; BOM Benchmarks:</strong> Compare our{' '}
+              <a href="/blog/lip-cosmetics-manufacturing-cost-breakdown/" style="color: var(--burgundy); font-weight: 600;">500 pcs MOQ Per-Unit BOM Cost Breakdown ($1.20–$2.95/pc)</a>,{' '}
+              <a href="/blog/low-moq-lip-gloss-manufacturer-usa-vs-europe-vs-asia/" style="color: var(--burgundy); font-weight: 600;">USA vs. Europe vs. Asia Low-MOQ Factory Matrix</a>, and{' '}
+              {category.slug === 'lip-oil-manufacturer' ? (
+                <>
+                  <a href="/blog/best-hydrating-lip-oil-vendor-for-indie-brands/" style="color: var(--burgundy); font-weight: 600;">Hydrating Lip Oil Vendor Specs (Squalane/Peptide 2,000–3,500 mPa·s)</a>{' '}
+                  or <a href="/blog/start-a-lip-oil-business-with-private-label/" style="color: var(--burgundy); font-weight: 600;">500 pcs Private Label Lip Oil Launch Playbook</a>.
+                </>
+              ) : (
+                <a href="/blog/korean-lip-tint-manufacturing-oem-guide/" style="color: var(--burgundy); font-weight: 600;">Korean Water-Gel &amp; Velvet Lip Tint Formulation Guide</a>
+              )}
+            </p>
+          </div>
         </div>
       </div>
     </div>

@@ -590,7 +590,8 @@ document.addEventListener('click', function(e) {
     if (typeof gtag === 'function') {
       gtag('event', 'whatsapp_click', {
         placement: btn.classList.contains('wa-float') ? 'float' : 'cta_or_inline',
-        page_path: window.location.pathname
+        page_path: window.location.pathname,
+        transport_type: 'beacon'
       });
     }
     var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
@@ -606,7 +607,8 @@ document.addEventListener('click', function(e) {
   if (anchor && typeof gtag === 'function') {
     gtag('event', 'whatsapp_click', {
       placement: 'float_or_link',
-      page_path: window.location.pathname
+      page_path: window.location.pathname,
+      transport_type: 'beacon'
     });
   }
 });

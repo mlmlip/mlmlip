@@ -40,7 +40,7 @@ Anhydrous gloss fills at 70–75 °C at the nozzle, and if the tubes are not pre
 
 ### Q: Can I get a custom metal ferrule on a 500-piece lip liner pilot?
 
-Usually not as a new production component at the pilot quantity. At mlmlip, the 500-piece filling minimum lets you assess shade and application in stock packs while a separate fit sample answers whether the custom ferrule works. For a new profile, sign off against the finished part, since the coating changes the dimension that the cap actually sees. If the brief is finish-only, we check whether the supplier can run that finish on existing geometry. Do not book the full packaging order on the strength of a loose colour chip.
+Usually not as a new production component at the pilot quantity. At mlmlip, the 500-piece filling minimum lets you assess shade and application in stock packs while a separate fit sample answers whether the custom ferrule works. For a new profile, sign off against the finished part, since the coating changes the dimension that the cap actually sees. If the brief is finish-only, we check whether the supplier can run that finish on existing geometry. Do not book the full packaging order on the strength of a loose colour chip. Founders evaluating how regional MOQs affect pilot budgeting can compare [USA vs. Europe vs. Asia low-MOQ lip cosmetics manufacturers](/blog/low-moq-lip-gloss-manufacturer-usa-vs-europe-vs-asia/).
 
 ### Q: What testing should I ask for on the assembled pencil?
 
