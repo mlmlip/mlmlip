@@ -41,8 +41,8 @@ const catalogItemListSchema = {
 ---
 
 <BaseLayout
-  title={`OEM Lip Products | ${allProducts.length} Formulas, 500 pcs MOQ — Gloss, Lip Oil & EU CPNP Lip Mask`}
-  description={`Browse ${allProducts.length} private label lip formulas: gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm. 500 pcs MOQ per SKU, 7-day ΔE ≤ 0.5 samples.`}
+  title={`OEM Lip Products | ${allProducts.length} Formulas, 500 pcs MOQ ($1.20–$2.95/pc) — MLM Lip`}
+  description={`Browse ${allProducts.length} private label lip formulas: gloss, peptide lip oil, EU CPNP overnight lip mask, lip mud, lipstick, liner & lip balm. 500 pcs MOQ per SKU ($1.20–$2.95/unit, $600–$1,475 batch), 7-day ΔE ≤ 0.5 samples 100% credited, ISO 22716 / FDA MoCRA / EU CPNP.`}
 >
   <script type="application/ld+json" set:html={JSON.stringify(catalogItemListSchema)} />
 
@@ -53,10 +53,14 @@ const catalogItemListSchema = {
       <h1 style="font-size: clamp(32px, 4vw, 50px); max-width: 840px; margin-bottom: 16px;">
         Custom Lip Formulations & Finished Products
       </h1>
-      <p class="lead" style="max-width: 680px; font-size: 18px; margin-bottom: 24px;">
+      <p class="lead" style="max-width: 720px; font-size: 18px; margin-bottom: 20px;">
         Showing the latest {PAGE_SIZE} of {allProducts.length} private label formulations across lip gloss, peptide lip oil, EU CPNP-compliant lip mask, lip balm, and color formats.
-        Every SKU starts at <strong>{site.moq} MOQ</strong> across stock packaging and custom tooling, with 7-day ΔE ≤ 0.5 shade-matching and full FDA MoCRA / EU CPNP dossiers.
+        Every SKU starts at <strong>{site.moq} MOQ</strong> (<strong>$1.20–$1.80/unit</strong> stock packs [$600–$900 batch] or <strong>$1.80–$2.95/unit</strong> custom shades/actives [$900–$1,475 batch]; $0.85–$1.65/pc at 3,000+ pcs), with <strong>7-day ΔE ≤ 0.5 samples 100% credited</strong> and full FDA MoCRA Section 607 / EU CPNP CPSR Part A &amp; B dossiers.
       </p>
+      <div style="margin-bottom: 22px; padding: 14px 18px; background: white; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 8px; max-width: 860px; font-size: 14px; line-height: 1.6; color: var(--ink);">
+        <strong>Factory-Direct 500 pcs Pilot Benchmark:</strong> Generic 50–100 unit stock-sticker portals average <strong>$3.99–$8.99/pc ($399–$899 total)</strong> without formula ownership. For nearly the same seed budget (<strong>$600–$900</strong>), Beautychain Limited / MLM Lip delivers <strong>500 factory-filled units</strong> in ISO 22716 cleanrooms—cutting unit COGS by 65%+.{' '}
+        <a href="/blog/lip-cosmetics-manufacturing-cost-breakdown/" style="color: var(--burgundy); font-weight: 600;">Inspect 500 pcs BOM Cost Breakdown &rarr;</a>
+      </div>
 
       <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;">
         {categories.map((c) => (
