@@ -87,7 +87,7 @@
 | uk scr compliance for lip cosmetics after brexit | 英国SCRA | 英国市场品牌 | UK RP+SCPN文件支持 | `[已收录 GSC 2026-12-13]` |
 | lip tint manufacturer for water based formulas | 水基唇染液配方与代工 | 水感妆效与Clean Beauty品牌 | 水基与植物色素染色稳定技术, 500 pcs起订, 7天色差ΔE≤0.5打样 | `[已发布]` |
 | lip mask oem supplier with natural ingredient sourcing | 天然果萃唇膜代工 | 天然护肤与DTC唇护品牌 | 西瓜与浆果植物果萃溯源文件及Soft-Touch定制包材, 500 pcs起订, EU CPNP合规 | `[已发布]` |
-| private label lip product unit economics and moq tiers | 全品类零售毛利与阶梯补货P&L模型 | 初创品牌财务与供应链规划者 | 全7大唇部品类从500 pcs试单到3000与10000 pcs补货降本倍数、DDP关税运费、DTC与批发毛利(4x-7x COGS)及现金流回本周期建模(引用单支唇蜜成本总表不重复拆解单管BOM), 7天打样费100%抵扣 | `[待撰写]` |
+| private label lip product unit economics and moq tiers | 全品类零售毛利与阶梯补货P&L模型 | 初创品牌财务与供应链规划者 | 全7大唇部品类从500 pcs试单到3000与10000 pcs补货降本倍数、DDP关税运费、DTC与批发毛利(4x-7x COGS)及现金流回本周期建模(引用单支唇蜜成本总表不重复拆解单管BOM), 7天打样费100%抵扣 | `[已发布]` |
 | how to label lip oil for retail fda mocra eu cpnp compliance | 唇油零售合规标签指南 | 北美与欧盟跨境独立美妆品牌 | 3ml-8ml小管折叠标签INCI排序与FDA净含量双标及CPNP责任人规范, 500 pcs定制丝印彩盒 | `[待撰写]` |
 | custom label watermelon lip mask manufacturer private label | 定制标签西瓜果味睡眠唇膜代工 | 欧美DTC护肤与礼盒品牌 | 西瓜果萃与多肽修护配方, Soft-Touch磨砂罐定制标签丝印, 500 pcs起订7天出样 | `[待撰写]` |
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[待撰写]` |
