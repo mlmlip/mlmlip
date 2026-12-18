@@ -33,13 +33,31 @@ const formattedDate =
           </div>
         </header>
 
+        <div class="blog-top-cta-bar" aria-label="Quick OEM pricing and sample actions">
+          <div class="blog-top-cta-copy">
+            <strong>Factory-Direct Tiers:</strong> 500 pcs ($1.20–$2.95/pc) &middot; 1,000 pcs ($1.05–$2.25/pc) &middot; 3,000+ pcs ($0.85–$1.65/pc) &middot; <em>7-Day &Delta;E &le; 0.5 Sample 100% Credited</em>
+          </div>
+          <div class="blog-top-cta-btns">
+            <a href="/samples/?source=blog-top" class="blog-top-pill primary">Order 7-Day Sample ($50) &rarr;</a>
+            <a href="#conversion-desk" class="blog-top-pill secondary">Get Tiered Quote</a>
+            <button
+              type="button"
+              class="blog-top-pill wa"
+              data-wa-placement="blog_top_bar"
+              data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip%2C%20I'd%20like%20a%20500%20%2F%201%2C000%20%2F%203%2C000%20pcs%20tiered%20quote%20and%207-day%20sample%20info."
+            >
+              WhatsApp Engineer
+            </button>
+          </div>
+        </div>
+
         <div class="blog-content">
           <slot />
         </div>
 
         <!-- The aggressive B2B Lead Conversion Bridge -->
         <hr class="blog-divider" />
-        <div class="conversion-section">
+        <div class="conversion-section" id="conversion-desk" style="scroll-margin-top: 96px;">
           <h2>Ready to formulate your own Lip Cosmetics?</h2>
           <p>Stop dealing with unverified factories. Submit your requirements below, and our technical sales team will provide a rapid assessment, 500 pcs MOQ options across stock packaging and custom tooling, and a custom quote.</p>
 
@@ -85,6 +103,60 @@ const formattedDate =
   }
   .blog-tags .tag {
     margin: 0;
+  }
+  .blog-top-cta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+    padding: 12px 16px;
+    margin: 0 0 22px;
+    background: var(--blush-soft);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--burgundy);
+    border-radius: 10px;
+  }
+  .blog-top-cta-copy {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .blog-top-cta-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .blog-top-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    transition: transform .15s ease, background .15s ease;
+  }
+  .blog-top-pill.primary {
+    background: var(--plum);
+    color: #fff;
+    border-color: var(--plum);
+  }
+  .blog-top-pill.secondary {
+    background: #fff;
+    color: var(--burgundy);
+    border-color: var(--burgundy);
+  }
+  .blog-top-pill.wa {
+    background: rgba(18, 140, 75, 0.1);
+    color: #0f6b5e;
+    border-color: rgba(18, 140, 75, 0.45);
+  }
+  .blog-top-pill:hover {
+    transform: translateY(-1px);
   }
   .blog-divider {
     border: 0;

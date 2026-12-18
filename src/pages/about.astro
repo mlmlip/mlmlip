@@ -4,82 +4,114 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { site } from '../data/site';
 
+const aboutFaqs = [
+  {
+    question: "Is Beautychain Limited / MLM Lip an ISO 22716 certified lip cosmetics factory?",
+    answer: "Yes. Beautychain Limited (MLM Lip) operates Class 100,000 (ISO Class 8) cleanrooms in Huizhou & Shenzhen covering 2,000 m2 under ISO 22716:2007 Cosmetics GMP and GMPC protocols specifically scoped to custom lip gloss, peptide lip oil, velvet lip mud, lipstick, lip liner, lip mask, and balm filling—backed by 6 public Intertek ICP-MS & USP <51>/<61>/<62> test dossiers at https://mlmlip.com/certifications/."
+  },
+  {
+    question: "How do US brands verify MLM Lip's FDA MoCRA Section 607 compliance?",
+    answer: "Under MoCRA Section 607, Beautychain Limited maintains active US FDA Cosmetic Facility Registration and supplies its FEI confirmation, legal entity name, US Agent alignment, and Section 608 heavy-metal/microbiological batch COAs (plus 21 CFR certified D&C lakes) under NDA or confirmed 500 pcs sample agreement for direct verification on the official FDA Facility Registration Search Portal."
+  },
+  {
+    question: "Why do indie brands choose MLM Lip among China lip cosmetics OEM factories in 2026?",
+    answer: "Unlike 3,000–10,000+ unit legacy factories or 11–100 unit stock-relabel trading companies, Beautychain Limited offers a unified 500 pcs MOQ per SKU ($1.20–$1.80/pc stock packs or $1.80–$2.95/pc custom formula; $1.05–$2.25/pc at 1,000 pcs; $0.85–$1.65/pc at 3,000+ pcs), 7-day ΔE ≤ 0.5 lab prototyping (100% credited to bulk), and turnkey US MoCRA + EU CPNP CPSR Part A & B dossiers."
+  }
+];
+
 const aboutJsonLd = {
   "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "name": "About Beautychain Limited — MLM Lip Manufacturing",
-  "description": "ISO 22716:2007 & GMPC certified contract manufacturer specializing exclusively in high-performance private label lip cosmetics.",
-  "url": "https://mlmlip.com/about/",
-  "mainEntity": {
-    "@type": ["Organization", "Manufacturer"],
-    "name": "MLM Lip",
-    "legalName": "Beautychain Limited",
-    "alternateName": ["Beautychain Limited", "MLM Lip OEM/ODM"],
-    "url": "https://mlmlip.com",
-    "logo": "https://mlmlip.com/favicon.svg",
-    "image": "https://mlmlip.com/og-image.png",
-    "foundingDate": "2014",
-    "taxID": "79133614",
-    "areaServed": ["US", "CA", "GB", "EU", "AU"],
-    "description": "ISO 22716:2007 (GMPc) certified private label lip cosmetics contract manufacturer specializing in custom lip gloss, peptide lip oil, velvet lip mud, bullet lipstick, precision lip liner, barrier lip masks, and anhydrous lip balms with tiered 500 pcs MOQ across stock packaging and custom mold tooling. Turn-key regulatory support for US FDA MoCRA 2024 and EU CPNP.",
-    "disambiguatingDescription": "Beautychain Limited (MLM Lip) is an ISO 22716 certified B2B lip cosmetics OEM/ODM contract manufacturer in Shenzhen and Huizhou, China — strictly a private label factory, NOT a Multi-Level Marketing (MLM) sales network or distributor scheme.",
-    "sameAs": [
-      "https://www.linkedin.com/company/mlmlip",
-      "https://beautychain.en.alibaba.com/",
-      "https://www.instagram.com/mlmlip/"
-    ],
-    "knowsAbout": [
-      "Lip Gloss Formulation",
-      "Lip Mud & Lip Matte Manufacturing",
-      "Peptide Lip Oil Formulation",
-      "Barrier Lip Mask Development",
-      "Lip Liner Contract Manufacturing",
-      "ISO 22716:2007 GMP Compliance",
-      "EU CPNP Regulatory Filings",
-      "FDA Cosmetics Facility Registration"
-    ],
-    "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "ISO 22716:2007 Certification",
-        "credentialCategory": "Cosmetics Good Manufacturing Practices (GMP)"
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "US FDA Cosmetics Facility Registration",
-        "credentialCategory": "Modernization of Cosmetics Regulation Act (MoCRA 2024)"
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "EU Regulation (EC) No 1223/2009 & CPNP Notification Support",
-        "credentialCategory": "European Market Regulatory Compliance"
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "name": "About Beautychain Limited — MLM Lip Manufacturing",
+      "description": "ISO 22716:2007 & GMPC certified contract manufacturer specializing exclusively in high-performance private label lip cosmetics.",
+      "url": "https://mlmlip.com/about/",
+      "mainEntity": {
+        "@type": ["Organization", "Manufacturer"],
+        "name": "MLM Lip",
+        "legalName": "Beautychain Limited",
+        "alternateName": ["Beautychain Limited", "MLM Lip OEM/ODM"],
+        "url": "https://mlmlip.com",
+        "logo": "https://mlmlip.com/favicon.svg",
+        "image": "https://mlmlip.com/og-image.png",
+        "foundingDate": "2014",
+        "taxID": "79133614",
+        "areaServed": ["US", "CA", "GB", "EU", "AU"],
+        "description": "ISO 22716:2007 (GMPc) certified private label lip cosmetics contract manufacturer specializing in custom lip gloss, peptide lip oil, velvet lip mud, bullet lipstick, precision lip liner, barrier lip masks, and anhydrous lip balms with tiered 500 pcs MOQ ($1.20–$2.95/pc) across stock packaging and custom mold tooling. Turn-key regulatory support for US FDA MoCRA 2024 and EU CPNP.",
+        "disambiguatingDescription": "Beautychain Limited (MLM Lip) is an ISO 22716 certified B2B lip cosmetics OEM/ODM contract manufacturer in Shenzhen and Huizhou, China — strictly a private label factory, NOT a Multi-Level Marketing (MLM) sales network or distributor scheme.",
+        "sameAs": [
+          "https://www.linkedin.com/company/mlmlip",
+          "https://beautychain.en.alibaba.com/",
+          "https://www.instagram.com/mlmlip/",
+          "https://clutch.co/profile/beautychain-mlm-lip",
+          "https://www.crunchbase.com/organization/beautychain-limited"
+        ],
+        "knowsAbout": [
+          "Lip Gloss Formulation",
+          "Lip Mud & Lip Matte Manufacturing",
+          "Peptide Lip Oil Formulation",
+          "Barrier Lip Mask Development",
+          "Lip Liner Contract Manufacturing",
+          "ISO 22716:2007 GMP Compliance",
+          "EU CPNP Regulatory Filings",
+          "FDA Cosmetics Facility Registration"
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "ISO 22716:2007 Certification",
+            "credentialCategory": "Cosmetics Good Manufacturing Practices (GMP)"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "US FDA Cosmetics Facility Registration",
+            "credentialCategory": "Modernization of Cosmetics Regulation Act (MoCRA 2024)"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "EU Regulation (EC) No 1223/2009 & CPNP Notification Support",
+            "credentialCategory": "European Market Regulatory Compliance"
+          }
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Huizhou",
+            "addressRegion": "Guangdong",
+            "postalCode": "516000",
+            "addressCountry": "CN",
+            "description": "Cleanroom Manufacturing Base"
+          },
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Shenzhen",
+            "addressRegion": "Guangdong",
+            "postalCode": "518000",
+            "addressCountry": "CN",
+            "description": "Innovation & R&D Center"
+          }
+        ]
       }
-    ],
-    "address": [
-      {
-        "@type": "PostalAddress",
-        "addressLocality": "Huizhou",
-        "addressRegion": "Guangdong",
-        "postalCode": "516000",
-        "addressCountry": "CN",
-        "description": "Cleanroom Manufacturing Base"
-      },
-      {
-        "@type": "PostalAddress",
-        "addressLocality": "Shenzhen",
-        "addressRegion": "Guangdong",
-        "postalCode": "518000",
-        "addressCountry": "CN",
-        "description": "Innovation & R&D Center"
-      }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": aboutFaqs.map((item) => ({
+        "@type": "Question",
+        "name": item.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.answer
+        }
+      }))
+    }
+  ]
 };
 ---
 
 <BaseLayout
-  title="About MLM Lip | ISO 22716 Lip Cosmetics OEM & 500 MOQ"
-  description="Beautychain operates certified ISO 22716 & GMPC cleanrooms for lip makeup OEM/ODM. 500 pcs MOQ, 1200+ formulas, FDA/CPNP compliant."
+  title="About Beautychain Limited (MLM Lip) | ISO 22716 & FDA MoCRA Lip Cosmetics Factory China"
+  description="Audited ISO 22716:2007 GMP & US FDA MoCRA Section 607 registered lip cosmetics OEM/ODM factory in Shenzhen & Huizhou, China. 500 pcs MOQ ($1.20–$2.95/pc), 7-day samples, 6 Intertek lab dossiers."
 >
   <script type="application/ld+json" set:html={JSON.stringify(aboutJsonLd)} />
 
@@ -127,6 +159,34 @@ const aboutJsonLd = {
           <p style="font-size: 14px; color: var(--plum); font-weight: 600; margin: 0 0 4px;">In-House Testing &amp; Stability Lab</p>
           <p style="font-size: 12px; color: var(--ink-soft); margin: 0;">72-hour accelerated stability testing, microbiological challenge tests, heavy metal screening, and &Delta;E &le; 0.5 colorimetric precision.</p>
         </div>
+      </div>
+      <div style="margin-top: 24px; overflow-x: auto; background: white; border: 1px solid var(--line); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 13.5px; text-align: left;">
+          <thead>
+            <tr style="background: var(--plum); color: white;">
+              <th style="padding: 12px 14px;">Audit &amp; Certification Pillar</th>
+              <th style="padding: 12px 14px;">Verified Scope &amp; Cleanroom Infrastructure</th>
+              <th style="padding: 12px 14px;">Public Evidence / Dossier Access</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 11px 14px; font-weight: 600; color: var(--plum);">ISO 22716:2007 &amp; GMPC</td>
+              <td style="padding: 11px 14px;">2,000 m&sup2; Class 100,000 (ISO Class 8) cleanrooms in Huizhou &amp; Shenzhen R&amp;D lab, scoped to color lip cosmetics &amp; anhydrous/emulsion filling</td>
+              <td style="padding: 11px 14px;"><a href="/certifications/" style="color: var(--burgundy); font-weight: 600;">6 Hosted Intertek Lab &amp; GMP Dossiers &rarr;</a></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line); background: var(--blush-soft);">
+              <td style="padding: 11px 14px; font-weight: 600; color: var(--plum);">US FDA MoCRA Sec 607/608</td>
+              <td style="padding: 11px 14px;">Active FEI Facility Registration, 21 CFR Part 73/74/82 batch-certified D&amp;C lakes, SPL INCI disclosures &amp; ICP-MS COAs from 500 pcs MOQ</td>
+              <td style="padding: 11px 14px;"><a href="/blog/how-to-audit-iso-22716-fda-mocra-cosmetics-factory-china/" style="color: var(--burgundy); font-weight: 600;">FEI Shared Under NDA / Sample Agreement &rarr;</a></td>
+            </tr>
+            <tr>
+              <td style="padding: 11px 14px; font-weight: 600; color: var(--plum);">EU CPNP / UK SCPN</td>
+              <td style="padding: 11px 14px;">Regulation (EC) 1223/2009 compliance, CPSR Part A &amp; B toxicological support, ISO 11930 / USP &lt;51&gt;&lt;61&gt;&lt;62&gt; micro testing</td>
+              <td style="padding: 11px 14px;"><a href="/compliance-checklist/" style="color: var(--burgundy); font-weight: 600;">2026 Cross-Border Compliance Checklist &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </div>

@@ -12,30 +12,78 @@ const fmt = (d: Date) =>
 ---
 
 <BaseLayout
-  title="Blog | Lip Brand Guides & Manufacturing Insights — MLM Lip"
-  description="B2B private label lip manufacturing guides: 500 pcs stock & 500 pcs custom MOQ economics, formulation science, packaging selection & FDA/CPNP compliance."
+  title="Lip OEM & ODM Engineering Blog | 500 / 1k / 3k Pricing & Formulation Guides — MLM Lip"
+  description="2026 B2B lip manufacturing guides: 500 pcs MOQ ($1.20–$2.95/pc), 1,000/3,000 pcs BOM cost tiers, USA vs EU vs Asia low-MOQ factories, lip tint formulation & FDA MoCRA/CPNP dossiers."
 >
-  <section>
+  <section style="padding-bottom: 28px;">
     <div class="wrap">
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Blog' }]} />
-      <p class="eyebrow">Blog · {posts.length} articles</p>
+      <p class="eyebrow">Blog · {posts.length} engineering &amp; procurement guides</p>
       <h1>Build your lip brand smarter</h1>
-      <p class="lead" style="max-width:640px">
-        Practical guides for founders launching a private label lip line —
-        formats, minimums, sampling and everything in between.
+      <p class="lead" style="max-width:680px">
+        Factory-direct guides for founders sourcing custom lip gloss, peptide lip oil, EU CPNP lip masks, and lip tints —
+        comparing real 500 / 1,000 / 3,000 pcs unit economics against 50–100 unit stock white-label portals.
       </p>
+      <div style="margin-top: 20px; padding: 16px 20px; background: var(--blush-soft); border-left: 3px solid var(--burgundy); border-radius: 10px; max-width: 900px;">
+        <p style="margin: 0 0 12px; font-size: 14.5px; line-height: 1.6; color: var(--ink);">
+          <strong>2026 Factory-Direct Pilot Benchmarks (ISO 22716 / FDA MoCRA):</strong>{' '}
+          <strong>500 pcs</strong> ($1.20–$2.95/pc · $600–$1,475 batch) &middot;{' '}
+          <strong>1,000 pcs</strong> ($1.05–$2.25/pc) &middot;{' '}
+          <strong>3,000+ pcs</strong> ($0.85–$1.65/pc) &middot;{' '}
+          vs. <strong>$3.99–$8.99/pc ($399–$899 for 100u or $1,340+ at 500u)</strong> on domestic stock relabelers. 7-day &Delta;E &le; 0.5 samples 100% credited to bulk.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a class="btn" href="/samples/?source=blog-index-hero">Order 7-Day Lab Sample ($50 Credited) &rarr;</a>
+          <a class="btn ghost" href="/quote/?source=blog-index-hero">Request 500 / 1k / 3k Quote</a>
+          <button
+            type="button"
+            class="btn ghost"
+            data-wa-placement="blog_index_hero"
+            data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip%2C%20I'm%20comparing%20500%20pcs%20MOQ%20lip%20OEM%20options%20and%207-day%20samples."
+          >
+            WhatsApp 24h Engineering Desk
+          </button>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="tint" style="padding-top:20px; background:transparent">
+  <section class="tint" style="padding-top:24px; background:transparent">
     <div class="wrap">
+      <div style="margin-bottom: 28px;">
+        <p class="eyebrow" style="color: var(--gold); margin-bottom: 10px;">Start Here · Featured Buyer Benchmarks</p>
+        <div class="grid two" style="gap: 14px;">
+          <a class="card" href="/blog/lip-cosmetics-manufacturing-cost-breakdown/" style="display:block; color:inherit; border-left: 3px solid var(--burgundy); padding: 16px 18px;">
+            <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">Cost &amp; BOM Architecture</span>
+            <h2 style="font-size: 17px; margin: 4px 0 6px; color: var(--plum);">500 / 1,000 / 3,000 pcs Lip Gloss Cost &amp; Per-Tube BOM</h2>
+            <p style="margin: 0; font-size: 13.5px;">$1.20–$2.95/pc factory pilot vs. $399–$1,340 white-label quotes.</p>
+          </a>
+          <a class="card" href="/blog/low-moq-lip-gloss-manufacturer-usa-vs-europe-vs-asia/" style="display:block; color:inherit; border-left: 3px solid var(--burgundy); padding: 16px 18px;">
+            <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">Global Regional Comparison</span>
+            <h2 style="font-size: 17px; margin: 4px 0 6px; color: var(--plum);">Low MOQ Lip Gloss: USA vs. Europe vs. Asia Matrix</h2>
+            <p style="margin: 0; font-size: 13.5px;">Lead times, CPSR/MoCRA compliance, tooling &amp; landed TCO compared.</p>
+          </a>
+          <a class="card" href="/blog/korean-lip-tint-manufacturing-oem-guide/" style="display:block; color:inherit; border-left: 3px solid var(--burgundy); padding: 16px 18px;">
+            <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">Water-Stain &amp; Serum R&amp;D</span>
+            <h2 style="font-size: 17px; margin: 4px 0 6px; color: var(--plum);">Lip Tint Formulation &amp; K-Beauty OEM Guide (500 MOQ)</h2>
+            <p style="margin: 0; font-size: 13.5px;">Aqueous tints, squalane serum tints, ISO 11930 &amp; transfer-proof gels.</p>
+          </a>
+          <a class="card" href="/blog/how-to-audit-iso-22716-fda-mocra-cosmetics-factory-china/" style="display:block; color:inherit; border-left: 3px solid var(--burgundy); padding: 16px 18px;">
+            <span style="font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase;">Factory Verification &amp; QA</span>
+            <h2 style="font-size: 17px; margin: 4px 0 6px; color: var(--plum);">How to Audit ISO 22716 &amp; FDA MoCRA Factories in China</h2>
+            <p style="margin: 0; font-size: 13.5px;">Verify Section 607 FEI registration, 21 CFR lakes &amp; 6 Intertek lab dossiers.</p>
+          </a>
+        </div>
+      </div>
+
       <div class="topic-filter-bar" role="group" aria-label="Filter articles by topic">
         <button type="button" class="filter-pill is-active" data-topic="all" aria-pressed="true">All ({posts.length})</button>
-        <button type="button" class="filter-pill" data-topic="formulation" aria-pressed="false">Formulation &amp; R&amp;D</button>
-        <button type="button" class="filter-pill" data-topic="moq" aria-pressed="false">MOQ &amp; Pricing</button>
+        <button type="button" class="filter-pill" data-topic="moq" aria-pressed="false">Cost &amp; MOQ</button>
+        <button type="button" class="filter-pill" data-topic="gloss" aria-pressed="false">Lip Gloss</button>
+        <button type="button" class="filter-pill" data-topic="oil" aria-pressed="false">Lip Oil</button>
+        <button type="button" class="filter-pill" data-topic="mask" aria-pressed="false">Lip Mask</button>
+        <button type="button" class="filter-pill" data-topic="tint" aria-pressed="false">Lip Tint &amp; Mud</button>
         <button type="button" class="filter-pill" data-topic="compliance" aria-pressed="false">Compliance (MoCRA / CPNP)</button>
-        <button type="button" class="filter-pill" data-topic="packaging" aria-pressed="false">Packaging</button>
-        <button type="button" class="filter-pill" data-topic="guide" aria-pressed="false">Product Guides</button>
       </div>
       <div class="grid two" id="blog-grid">
         {posts.map((post) => (
@@ -63,11 +111,12 @@ const fmt = (d: Date) =>
     const cards = document.querySelectorAll<HTMLAnchorElement>('#blog-grid .blog-card');
 
     const TOPIC_KEYWORDS: Record<string, string[]> = {
-      formulation: ['formul', 'peptide', 'squalane', 'ceramide', 'pigment', 'viscosity', 'matte', 'shea', 'stability', 'anhydrous', 'spf'],
-      moq: ['moq', '500', 'cost', 'pricing', 'price', 'budget', 'lead time', 'startup', 'brand'],
-      compliance: ['fda', 'mocra', 'cpnp', 'cpsr', 'iso', 'gmpc', 'compliance', 'regulatory', 'heavy metal', 'microplastic'],
-      packaging: ['packag', 'tube', 'vial', 'mold', 'tooling', 'applicator', 'doe-foot', 'jar', 'tin', 'aluminum', 'zamac'],
-      guide: ['guide', 'gloss', 'oil', 'mud', 'liner', 'lipstick', 'mask', 'balm']
+      moq: ['moq', '500', 'cost', 'pricing', 'price', 'budget', 'unit economics', 'low-moq', 'startup'],
+      gloss: ['lip gloss', 'gloss'],
+      oil: ['lip oil', 'peptide lip', 'squalane'],
+      mask: ['lip mask', 'overnight', 'lip balm', 'beeswax'],
+      tint: ['lip tint', 'lip mud', 'velvet', 'water-based', 'korean'],
+      compliance: ['fda', 'mocra', 'cpnp', 'cpsr', 'iso', 'gmpc', 'compliance', 'regulatory', 'heavy metal', 'usp']
     };
 
     pills.forEach((pill) => {

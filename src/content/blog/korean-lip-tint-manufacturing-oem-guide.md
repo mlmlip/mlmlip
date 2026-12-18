@@ -1,13 +1,20 @@
 ---
-title: "Lip Tint Formulation & OEM Manufacturer | K-Beauty 500 MOQ — MLM Lip"
+title: "Lip Tint Formulation & K-Beauty OEM Guide | 500 MOQ ($1.20–$2.85/pc) — MLM Lip"
 pubDate: 2026-09-29
-description: "Custom water-based & velvet lip tint formulation manufacturer: 500 pcs MOQ, transfer-proof stains, 7-day lab shade matching (ΔE ≤ 0.5) & EU CPNP / FDA MoCRA dossiers."
+description: "B2B lip tint formulation & OEM manufacturing guide: water-stain (75–85% aq), squalane serum & hybrid water-in-silicone gels. 500 pcs MOQ, 7-day ΔE ≤ 0.5 samples & ISO 11930/MoCRA docs."
 author: "Beautychain Technical Team"
 tags: ["Lip Tint OEM", "Korean Lip Tint", "Water Tint Manufacturing", "Cosmetic Formulation", "Contract Manufacturing"]
 ---
 
 
-> **Quick Answer:** Korean lip tint manufacturing combines long-lasting water-soluble stains, oil-in-water emulsions, and high-gloss polymer barriers for kiss-proof wear. An ISO 22716-certified ODM contract manufacturer supports indie brands with 500 pcs MOQ runs, 7-day lab color matching, custom doe-foot wands, and complete FDA MoCRA and EU CPNP certification testing.
+> **Quick Answer:** Korean lip tint manufacturing combines long-lasting water-soluble stains, oil-in-water emulsions, and high-gloss polymer barriers for kiss-proof wear. An ISO 22716-certified ODM contract manufacturer supports indie brands with **500 pcs MOQ** runs (`$1.20–$2.85/pc` pilot tier; `$1.05–$2.25/pc` at 1,000 pcs; `$0.85–$1.65/pc` at 3,000+ pcs), 7-day lab color matching (`ΔE ≤ 0.5`, 100% credited), custom doe-foot wands, and complete ISO 11930 / FDA MoCRA and EU CPNP certification testing.
+
+| Lip Tint Formulation Base | Continuous Phase &amp; Key Actives | Viscosity / Sensory Target | Preservation &amp; Regulatory Test | 500 pcs OEM Pilot Range |
+|---|---|---|---|---|
+| **Aqueous Water Stain (K-Beauty Tint)** | 75–85% DI water, glycerin/BG humectants, water-soluble dyes | Light pseudoplastic gel (`1,200–2,200 mPa·s`) | Mandatory **ISO 11930 / USP &lt;51&gt;** PET + USP &lt;61&gt; | `$1.20 – $2.40 / pc` (`$600–$1,200`) |
+| **Squalane Serum Lip Oil-Tint** | Plant squalane, diisostearyl malate, Red 27 stain &amp; peptides | Cushioned non-sticky gloss (`2,000–3,500 mPa·s`) | Low-risk anhydrous micro check + 45&deg;C 12-wk stability | `$1.45 – $2.65 / pc` (`$725–$1,325`) |
+| **Hybrid Water-in-Silicone Gloss Stain** | Crosspolymer gel + encapsulated stain droplets | Dual-stage dewy gloss + transfer-proof stain | Emulsion **ISO 11930** + freeze-thaw (`-10&deg;C/+45&deg;C`) | `$1.75 – $2.85 / pc` (`$875–$1,425`) |
+| **Air-Velvet Lip Mud Emulsion** | Aerated silicone elastomer + 3-roll milled D&amp;C lakes | Soft-blur matte cushion (`45,000–65,000 mPa·s`) | Batch ICP-MS heavy metals + 21 CFR lake certification | `$1.40 – $2.75 / pc` (`$700–$1,375`) |
 
 ## Korean Lip Tint Manufacturing: The Complete B2B OEM/ODM Formulation & Production Guide
 

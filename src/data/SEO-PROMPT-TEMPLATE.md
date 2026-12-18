@@ -69,7 +69,7 @@ The structural gate reads these headings literally, so they must appear exactly 
   - Anchor: "..." -> /quote/
   -->
   ```
-- Close with a CTA paragraph in prose: WhatsApp +86 136 5238 0291 (https://wa.me/8613652380291) or /quote/, offering the 500-piece pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
+- Close with a CTA paragraph in prose: plain-text WhatsApp **+86 136 5238 0291** (never output a https://wa.me/ hyperlink) or /quote/, offering the 500-piece pilot with Delta E <= 0.5 or the EU MoCRA & CPNP whitepaper. Do NOT print raw plaintext email addresses in the markdown body.
 
 ## 6. Prohibitions
 

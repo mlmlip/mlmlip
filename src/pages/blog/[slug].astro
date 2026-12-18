@@ -96,7 +96,10 @@ const faqSchema = faqItems.length > 0 ? {
   {faqSchema && (
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   )}
-  <nav id="toc" class="toc" style="margin-bottom:32px; padding:16px 20px; background:var(--blush-soft); border-radius:10px; border-left:3px solid var(--gold);" aria-label="Table of contents" hidden></nav>
+  <details id="toc-box" class="toc-details" style="margin-bottom:20px; padding:10px 16px; background:var(--blush-soft); border-radius:8px; border-left:3px solid var(--gold);" hidden>
+    <summary style="cursor:pointer; font-size:13px; font-weight:600; color:var(--burgundy);">Jump to Section (Table of Contents)</summary>
+    <nav id="toc" class="toc" style="margin-top:10px;" aria-label="Table of contents"></nav>
+  </details>
   <div class="prose" id="blog-prose" style="max-width: 100%;">
     <Content />
   </div>
@@ -120,12 +123,13 @@ const faqSchema = faqItems.length > 0 ? {
 
 <script is:inline>
   (function() {
+    const tocBox = document.getElementById('toc-box');
     const toc = document.getElementById('toc');
     const prose = document.getElementById('blog-prose') || document.querySelector('.prose');
-    if (!toc || !prose) return;
+    if (!tocBox || !toc || !prose) return;
     const headings = prose.querySelectorAll('h2');
     if (headings.length < 3) return;
-    let html = '<p style="font-size:12px; text-transform:uppercase; letter-spacing:0.1em; color:var(--burgundy); margin:0 0 10px; font-weight:600;">In this article</p><ol style="margin:0; padding-left:18px; line-height:1.7; font-size:14px; color:var(--ink-soft);">';
+    let html = '<ol style="margin:0; padding-left:18px; line-height:1.7; font-size:13.5px; color:var(--ink-soft);">';
     headings.forEach((h, i) => {
       if (!h.id) h.id = 'sec-' + i;
       const text = h.textContent.replace(/^[#*\d.\s]+/, '').trim();
@@ -133,6 +137,6 @@ const faqSchema = faqItems.length > 0 ? {
     });
     html += '</ol>';
     toc.innerHTML = html;
-    toc.removeAttribute('hidden');
+    tocBox.removeAttribute('hidden');
   })();
 </script>

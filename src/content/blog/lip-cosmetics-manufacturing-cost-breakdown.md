@@ -7,14 +7,16 @@ tags: ["lip cosmetics manufacturing cost", "private label lip gloss cost", "cosm
 ---
 
 
-> **Quick Answer:** In 2026, private label lip gloss manufacturing costs **$1.20 to $1.80 per unit** for a **500 pcs MOQ** stock-packaging pilot (**$600 to $900** total batch), **$1.80 to $2.95 per unit** for a **500 pcs MOQ** custom-formulated OEM pilot (**$900 to $1,475** total batch), and drops to **$0.85 to $1.65 per unit** at **3,000+ pcs**. A complete 500-piece launch including 7-day lab samples ($50–$150, 100% credited to bulk), COA/MSDS, and DDP air freight requires **$800 to $1,800** all-in at **Beautychain Limited (MLM Lip)**.
+> **Quick Answer:** In 2026, factory-direct private label lip gloss manufacturing at **Beautychain Limited (MLM Lip)** runs **$1.20 to $1.80 per unit** at **500 pcs MOQ** with in-stock luxury tubes (**$600 to $900** batch total), **$1.80 to $2.95 per unit** at **500 pcs MOQ** for custom shades/actives (**$900 to $1,475**), **$1.05 to $2.25 per unit** at **1,000 pcs**, and **$0.85 to $1.65 per unit** at **3,000+ pcs**—vs. **$84** (12-unit sample kit), **$236–$899** (50–100 stickered units), or **$1,340+** (500 domestic logo-only units) on stock white-label portals. Custom **7-day ΔE ≤ 0.5 samples ($50–$150)** are **100% credited** toward your bulk order.
 
-| Launch Tier | Order Volume (per SKU) | Estimated Unit Cost (FOB) | Indicative Total Batch Budget | Typical Lead Time |
-|---|---:|---:|---:|---:|
-| Stock Pilot Run (In-Stock Packaging + Mature Base) | 500 pcs | $1.20 – $1.80 / pc | $600 – $900 | 15–25 business days |
-| Custom Shade / Active Formula Pilot | 500 pcs | $1.80 – $2.95 / pc | $900 – $1,475 | 20–30 business days |
-| 3-Shade Indie Launch Collection | 1,500 pcs total (500 × 3) | $1.50 – $2.45 / pc | $2,250 – $3,675 | 20–30 business days |
-| Scale Private Label / Custom Mold Tooling | 3,000 – 5,000+ pcs | $0.85 – $1.65 / pc | $2,550 – $8,250+ | 25–45 business days |
+| Launch / Order Tier | Volume (per SKU) | Unit Cost (FOB / Ex-Factory) | Total Batch Budget | Formula Ownership &amp; Compliance Scope |
+|---|---:|---:|---:|---|
+| **Market Benchmark: White-Label Portals** | 12 – 100 pcs | $4.72 – $8.99 / pc ($7.00 at 12u) | $84 (12u) · $236–$899 (50–100u) | Preset stock formula + sticker/logo; no custom shade IP or CPSR ownership |
+| **Market Benchmark: Domestic 500u Relabel** | 500 pcs | $2.68 – $3.80 / pc | $1,340 – $1,900 | 1-color logo print on shared base; bespoke Pantone or peptide tweaks limited |
+| **MLM Lip Pilot A — Stock Packaging OEM** | **500 pcs** | **$1.20 – $1.80 / pc** | **$600 – $900** | Audited ISO 22716 fill, mature vegan base, 1C print, 7-day sample 100% credited, batch COA |
+| **MLM Lip Pilot B — Custom Shade / Active OEM** | **500 pcs** | **$1.80 – $2.95 / pc** | **$900 – $1,475** | Custom Pantone (`ΔE ≤ 0.5`), squalane/peptides, 350gsm carton, FDA MoCRA &amp; EU CPNP files |
+| **MLM Lip Growth Reorder Tier** | **1,000 pcs** | **$1.05 – $2.25 / pc** | **$1,050 – $2,250** | Multi-shade carton optimization, custom cap spray, full export compliance packet |
+| **MLM Lip Commercial Scale / Custom Tooling** | **3,000 – 5,000+ pcs** | **$0.85 – $1.65 / pc** | **$2,550 – $8,250+** | High-speed rotary filling, custom component decoration or private mold amortization |
 
 > **TCO Reality Check (50–100 pcs Stock Sticker vs. 500 pcs Custom Formula):** A 100-unit stock sticker test (~$399–$899, or `$3.99–$8.99/pc`) covers pre-made stock tubes and shared formulas only—without custom shade ownership, dedicated stability data, or turnkey EU CPSR / FDA MoCRA filing dossiers. A unified **500 pcs custom pilot ($600–$1,475)** unlocks custom formula control, 100% credited 7-day `ΔE ≤ 0.5` lab samples, and full export compliance documentation ([inspect our ISO 22716 & MoCRA dossiers](/certifications/)).
 

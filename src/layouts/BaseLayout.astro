@@ -587,19 +587,38 @@ document.addEventListener('click', function(e) {
     var waUrl = btn.getAttribute('data-wa-url');
     if (!waUrl) return;
     e.preventDefault();
+    var placement = btn.classList.contains('wa-float') ? 'float' : (btn.getAttribute('data-wa-placement') || 'cta_or_inline');
+    var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    if (!isMobile) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          placement: placement,
+          page_path: window.location.pathname,
+          transport_type: 'beacon'
+        });
+      }
+      var win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+      if (!win) {
+        setTimeout(function() { window.location.href = waUrl; }, 150);
+      }
+      return;
+    }
+    var navigated = false;
+    var go = function() {
+      if (navigated) return;
+      navigated = true;
+      window.location.href = waUrl;
+    };
     if (typeof gtag === 'function') {
       gtag('event', 'whatsapp_click', {
-        placement: btn.classList.contains('wa-float') ? 'float' : 'cta_or_inline',
+        placement: placement,
         page_path: window.location.pathname,
-        transport_type: 'beacon'
+        transport_type: 'beacon',
+        event_callback: go
       });
-    }
-    var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-    if (isMobile) {
-      window.location.href = waUrl;
+      setTimeout(go, 160);
     } else {
-      var win = window.open(waUrl, '_blank', 'noopener,noreferrer');
-      if (!win) window.location.href = waUrl;
+      go();
     }
     return;
   }
