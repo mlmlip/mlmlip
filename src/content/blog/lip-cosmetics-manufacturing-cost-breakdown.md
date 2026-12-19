@@ -1,5 +1,5 @@
 ---
-title: "How Much Does It Cost to Start a Lip Gloss Business? (2026 Factory Breakdown)"
+title: "Private Label Lip Gloss Cost (2026): $1.20–$2.95/pc at 500 MOQ"
 pubDate: "2026-09-29"
 description: "2026 private label lip gloss cost breakdown: $1.20–$2.95/unit ($600–$1,475 batch) at 500 pcs MOQ, $0.85–$1.65 at 3,000+ pcs, per-tube BOM & 7-day samples."
 author: "Beautychain Technical Team"

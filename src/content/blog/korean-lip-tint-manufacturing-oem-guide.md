@@ -137,26 +137,26 @@ In B2B contract manufacturing, colloquial consumer marketing terms like "kiss-pr
 
 ### The Mechanical Friction Test (Kiss-Proof Assay)
 To simulate dry kissing or fabric contact:
-1. Standardized volume ($15\,\mu\text{L}$) of the tint is applied across a uniform $3\,\text{cm} \times 3\,\text{cm}$ patch of collagen synthetic skin substrate.
-2. The product undergoes dry-down under controlled temperature ($22^\circ\text{C} \pm 1^\circ\text{C}$) and relative humidity ($45\% \pm 5\%$) for precisely 5 minutes.
-3. A motorized mechanical friction arm fitted with standardized bleached cotton cloth applies a constant downward force of $500\,\text{g}$ across 50 reciprocal cycles.
-4. Spectrophotometric baseline readings before and after friction calculate the $\Delta E$ color shift. Commercial pass criteria: $\Delta E \le 1.2$, with optical transmission to the cotton cloth registering under 2% reflectance drop.
+1. Standardized volume (15 μL) of the tint is applied across a uniform 3 cm × 3 cm patch of collagen synthetic skin substrate.
+2. The product undergoes dry-down under controlled temperature (22°C ± 1°C) and relative humidity (45% ± 5%) for precisely 5 minutes.
+3. A motorized mechanical friction arm fitted with standardized bleached cotton cloth applies a constant downward force of 500 g across 50 reciprocal cycles.
+4. Spectrophotometric baseline readings before and after friction calculate the ΔE color shift. Commercial pass criteria: ΔE ≤ 1.2, with optical transmission to the cotton cloth registering under 2% reflectance drop.
 
 ### The Dynamic Elution Test (Drink-Proof Assay)
 To simulate prolonged contact with beverages (coffee, water, carbonated soft drinks):
-1. Test swatches on synthetic substrates or human volunteer lips are exposed to synthetic saliva (mucin-buffered electrolyte solution at pH 6.8) kept at human body temperature ($37^\circ\text{C}$).
+1. Test swatches on synthetic substrates or human volunteer lips are exposed to synthetic saliva (mucin-buffered electrolyte solution at pH 6.8) kept at human body temperature (37°C).
 2. The substrate is rotated in the dissolution bath for 30 minutes.
-3. The elution medium is analyzed via UV-Vis spectrophotometry at the dye's maximum absorption wavelength ($\lambda_{\max}$). A successful formulation releases less than 5% of its total dye content into the aqueous medium.
+3. The elution medium is analyzed via UV-Vis spectrophotometry at the dye's maximum absorption wavelength (λmax). A successful formulation releases less than 5% of its total dye content into the aqueous medium.
 
 ### Food & Lipid Challenge Test
-Because oils dissolve the secondary film and accelerate dye desquamation, test panels are challenged with a standardized salad-dressing oil emulsion (80% olive oil, 20% dilute organic acid). Retention of visual chroma ($C^*$) above 75% after lipid exposure distinguishes premium commercial formulations from budget alternatives. Review our testing standards on our [certifications page](/certifications/).
+Because oils dissolve the secondary film and accelerate dye desquamation, test panels are challenged with a standardized salad-dressing oil emulsion (80% olive oil, 20% dilute organic acid). Retention of visual chroma (C*) above 75% after lipid exposure distinguishes premium commercial formulations from budget alternatives. Review our testing standards on our [certifications page](/certifications/).
 
 ---
 
 <div class="sample-kit-card" style="margin: 44px 0; padding: 34px 26px; background: linear-gradient(135deg, #faf2f5 0%, #f4e2e7 100%); border: 1px solid #e8d7dc; border-left: 5px solid #9c2e4e; border-radius: 14px; box-shadow: 0 4px 18px rgba(74, 21, 37, 0.06); text-align: center;">
   <span style="display: inline-block; padding: 4px 14px; background: #6e1a32; color: #ffffff; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border-radius: 20px; margin-bottom: 12px;">Sample Kit Offer</span>
   <h3 style="font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 600; color: #141013; margin: 0 0 10px; line-height: 1.3;">Start Your Lip Line With Just 500 Pieces</h3>
-  <p style="font-size: 15px; color: #4a3e42; max-width: 580px; margin: 0 auto 20px; line-height: 1.6;"><strong> sample kit</strong> — 3 textures, 7-day delivery, fees credited 100% to bulk order.</p>
+  <p style="font-size: 15px; color: #4a3e42; max-width: 580px; margin: 0 auto 20px; line-height: 1.6;"><strong>500-MOQ Pilot Sample Kit</strong> — 3 textures, 7-day delivery, fees credited 100% to bulk order.</p>
   <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 24px; margin-bottom: 24px; font-size: 13.5px; font-weight: 600; color: #4a1525;">
     <span>✓ 500 pcs MOQ</span>
     <span>✓ 7-Day Samples</span>
@@ -193,12 +193,12 @@ The packaging vessel for a lip tint is not merely an aesthetic container; it is 
 ### 1. Traditional Vials with Flocked Doe-Foot Applicators
 The global standard for lip tints, but technically challenging for low-viscosity water stains:
 * **The Wiper Orifice Problem:** Water tints have negligible surface tension compared to viscous lipsticks. A standard wiper leaves excess fluid on the stem, resulting in messy neck-well pooling.
-* **The Technical Solution:** Custom-molded micro-orifice elastomeric wipers (orifice diameter calibrated to stem diameter within $\pm 0.05\,\text{mm}$) paired with high-density polyurethane flocked doe-foot tips that hold fluid via controlled capillarity rather than loose surface pickup.
+* **The Technical Solution:** Custom-molded micro-orifice elastomeric wipers (orifice diameter calibrated to stem diameter within ±0.05 mm) paired with high-density polyurethane flocked doe-foot tips that hold fluid via controlled capillarity rather than loose surface pickup.
 
 ### 2. Capillary Felt-Tip and Click-Pen Dispensers
 Ideal for ultra-portable, precise water tints:
 * **Operating Mechanism:** Uses an internal porous fibrous reservoir (cellulose acetate or sintered polyethylene fibers) connected to a nib.
-* **Engineering Challenge:** If formulation viscosity exceeds $50\,\text{mPa}\cdot\text{s}$, ink feed starvation occurs, resulting in patchy application. Conversely, if surface tension falls below $30\,\text{mN/m}$, the pen will leak under pressure changes during air transit. Formulation viscosity and solvent volatility must be harmonized precisely with nib capillary pore sizes.
+* **Engineering Challenge:** If formulation viscosity exceeds 50 mPa·s, ink feed starvation occurs, resulting in patchy application. Conversely, if surface tension falls below 30 mN/m, the pen will leak under pressure changes during air transit. Formulation viscosity and solvent volatility must be harmonized precisely with nib capillary pore sizes.
 
 ### 3. Airless Cushion-Tip Tubes
 Favored for velvet and cloud mousse tints:
@@ -260,7 +260,7 @@ Beautychain solves this dilemma by bringing Korean formulation expertise to our 
 **A:** Choosing Beautychain provides three primary advantages: agility, capital efficiency, and supply chain control. You gain the exact same formulation quality, imported raw materials, and clean-room stability protocols as top Seoul labs, but with an accessible 500 pcs MOQ, 7-day rapid turnaround on prototypes, lower per-unit cost structure, and integrated component tooling. This allows you to test market responsiveness, adapt to viral color trends, and achieve faster inventory turnover.
 
 ### Q: How do you prevent water-based lip tints from separating or fading during shelf life?
-**A:** Color stability in aqueous dye systems is governed by photochemical resistance and pH maintenance. We utilize high-purity certified dyes, paired with broad-range chelators (to neutralize trace water minerals) and buffered citric acid/sodium citrate buffer systems that maintain the formulation strictly within the optimal stability window (pH 4.8 – 5.5). Additionally, our photostability testing subjects every formula to intense UV and thermal aging cycles ($45^\circ\text{C}$ and $50^\circ\text{C}$ incubators for 90 days) to guarantee a 36-month shelf life without color shift or precipitation.
+**A:** Color stability in aqueous dye systems is governed by photochemical resistance and pH maintenance. We utilize high-purity certified dyes, paired with broad-range chelators (to neutralize trace water minerals) and buffered citric acid/sodium citrate buffer systems that maintain the formulation strictly within the optimal stability window (pH 4.8 – 5.5). Additionally, our photostability testing subjects every formula to intense UV and thermal aging cycles (45°C and 50°C incubators for 90 days) to guarantee a 36-month shelf life without color shift or precipitation.
 
 ---
 
