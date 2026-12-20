@@ -37,14 +37,14 @@ const serviceSchema = {
   offers: [
     {
       '@type': 'Offer',
-      name: `Standard Stock Packaging ${category.name} OEM/ODM`,
-      description: '500 pcs MOQ per SKU for standard in-stock packaging with 7-day rapid sampling (ΔE ≤ 0.5, 100% credited).',
+      name: `Pilot A — Stock Packaging & 1C Logo (${category.name})`,
+      description: '500 pcs MOQ per SKU in stock luxury packaging with 1-color logo print, 7-day rapid sampling (ΔE ≤ 0.5, 100% credited), batch COA.',
       priceSpecification: {
         '@type': 'UnitPriceSpecification',
         priceCurrency: 'USD',
         minPrice: '1.20',
-        maxPrice: '2.95',
-        unitText: 'per unit at 500 pcs MOQ pilot tier ($0.85–$1.65 at 3,000+ pcs)'
+        maxPrice: '1.80',
+        unitText: 'per unit ($600–$900 total batch at 500 pcs MOQ)'
       },
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
@@ -54,11 +54,35 @@ const serviceSchema = {
     },
     {
       '@type': 'Offer',
-      name: `Custom Mold Tooling & Bespoke ${category.name} OEM/ODM`,
-      description: '500 pcs MOQ per SKU for custom mold tooling and proprietary formulations, with EU CPNP / CPSR & US FDA MoCRA dossiers.',
+      name: `Pilot B — Custom Shade/Active & 350gsm Carton (${category.name})`,
+      description: '500 pcs MOQ per SKU for custom Pantone shades/actives with printed 350gsm carton, EU CPNP / CPSR & US FDA MoCRA dossiers.',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'USD',
+        minPrice: '1.80',
+        maxPrice: '2.95',
+        unitText: 'per unit ($900–$1,475 total batch at 500 pcs MOQ)'
+      },
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
         minValue: 500,
+        unitCode: 'C62'
+      }
+    },
+    {
+      '@type': 'Offer',
+      name: `Commercial Scale & Custom Tooling (${category.name})`,
+      description: '3,000+ pcs commercial production or custom mold tooling with high-speed rotary filling and full export compliance.',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'USD',
+        minPrice: '0.85',
+        maxPrice: '1.65',
+        unitText: 'per unit ($2,550+ total batch at 3,000+ pcs)'
+      },
+      eligibleQuantity: {
+        '@type': 'QuantitativeValue',
+        minValue: 3000,
         unitCode: 'C62'
       }
     }
@@ -82,6 +106,7 @@ const serviceSchema = {
           type="button"
           class="btn ghost"
           data-wa-url={`${site.contact.whatsappLink}?text=${encodeURIComponent(`Hi MLM Lip, I'm inquiring about 500 pcs MOQ ${category.name} OEM/ODM pricing & 7-day samples.`)}`}
+          data-wa-placement={`category_hero_${category.slug}`}
         >
           Instant WhatsApp Quote (500 MOQ)
         </button>
@@ -119,7 +144,7 @@ const serviceSchema = {
           <p class="eyebrow">What you can specify</p>
           <h2 style="font-size: 28px;">Built to your brief, not to a catalogue</h2>
           <div style="margin: 14px 0 18px; padding: 14px 16px; background: var(--blush-soft); border-left: 3px solid var(--gold); border-radius: 6px; font-size: 14px; line-height: 1.65; color: var(--ink);">
-            <strong>Quick Fact Summary ({category.name} OEM/ODM):</strong> Beautychain Limited manufactures private label {category.name.toLowerCase()} in ISO 22716 &amp; GMPC cleanrooms from <strong>500 pcs MOQ per SKU</strong> (typical pilot pricing <strong>$1.20–$2.60/unit</strong> on stock packs, 15–25 business days production, 7-day ΔE ≤ 0.5 lab samples 100% credited to bulk), complete with US FDA MoCRA and EU CPNP / CPSR Part A &amp; B compliance dossiers.
+            <strong>Quick Fact Summary ({category.name} OEM/ODM):</strong> Beautychain Limited manufactures private label {category.name.toLowerCase()} in ISO 22716 &amp; GMPC cleanrooms from <strong>500 pcs MOQ per SKU</strong> (<strong>$1.20–$1.80/pc</strong> or <strong>$600–$900 total batch</strong> in stock packs + 1C logo; <strong>$1.80–$2.95/pc</strong> or <strong>$900–$1,475</strong> with custom shade &amp; 350gsm carton; <strong>$0.85–$1.65/pc</strong> at 3,000+ pcs; 15–25 business days production, 7-day ΔE ≤ 0.5 lab samples 100% credited to bulk), complete with US FDA MoCRA and EU CPNP / CPSR Part A &amp; B compliance dossiers.
           </div>
           <ul style="padding-left: 20px; color: var(--ink-soft); line-height: 1.8;">
             {category.highlights.map((h) => <li>{h}</li>)}
@@ -261,6 +286,54 @@ const serviceSchema = {
         </table>
       </div>
 
+      <div class="card gold-line table-responsive" style="margin-top: 24px; padding: 0; overflow-x: auto;">
+        <div style="background: var(--blush); padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+          <strong style="color: var(--plum); font-size: 15px;">2026 Published {category.name} Tiered Batch Pricing (FOB / Ex-Factory)</strong>
+          <a href="/blog/lip-cosmetics-manufacturing-cost-breakdown/" style="font-size: 12.5px; color: var(--burgundy); font-weight: 600; text-decoration: underline;">Full Per-Tube BOM Breakdown &rarr;</a>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px;">
+          <thead>
+            <tr style="background: #faf6f7; border-bottom: 1px solid var(--line);">
+              <th style="padding: 12px 18px; text-align: left; color: var(--plum);">Order Tier</th>
+              <th style="padding: 12px 18px; text-align: right; color: var(--plum);">MOQ / Volume</th>
+              <th style="padding: 12px 18px; text-align: right; color: var(--burgundy);">Unit Price</th>
+              <th style="padding: 12px 18px; text-align: right; color: var(--plum);">Total Batch Budget</th>
+              <th style="padding: 12px 18px; text-align: left; color: var(--ink-soft);">Packaging, Formula &amp; Compliance Included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Pilot A — Stock Pack + 1C Logo</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">500 pcs</td>
+              <td style="padding: 12px 18px; text-align: right; color: var(--burgundy); font-weight: 700;">$1.20 – $1.80 / pc</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">$600 – $900</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">Mature vegan base, stock pack, 1-color print, 7-day sample credited, batch COA</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Pilot B — Custom Shade / Active</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">500 pcs</td>
+              <td style="padding: 12px 18px; text-align: right; color: var(--burgundy); font-weight: 700;">$1.80 – $2.95 / pc</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">$900 – $1,475</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">Custom Pantone (ΔE ≤ 0.5), actives, 350gsm carton, FDA MoCRA &amp; EU CPNP files</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Growth Reorder Tier</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">1,000 pcs</td>
+              <td style="padding: 12px 18px; text-align: right; color: var(--burgundy); font-weight: 700;">$1.05 – $2.25 / pc</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">$1,050 – $2,250</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">Multi-shade carton optimization, custom cap spray, export compliance packet</td>
+            </tr>
+            <tr>
+              <td style="padding: 12px 18px; font-weight: 600; color: var(--plum);">Commercial Scale / Custom Tooling</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">3,000+ pcs</td>
+              <td style="padding: 12px 18px; text-align: right; color: var(--burgundy); font-weight: 700;">$0.85 – $1.65 / pc</td>
+              <td style="padding: 12px 18px; text-align: right; font-weight: 600;">$2,550+</td>
+              <td style="padding: 12px 18px; color: var(--ink-soft);">High-speed rotary filling, custom decoration or private mold amortization</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       {category.slug === 'lip-gloss-manufacturer' && (
         <p class="note" style="margin: 14px 0 0; font-size: 14px; color: var(--ink);">
           Planning your unit economics for a 500 pcs pilot batch? Review our itemized{' '}
@@ -285,7 +358,7 @@ const serviceSchema = {
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
           <a class="btn" href={`/quote/?product=${encodeURIComponent(category.name)}&source=category-mid`}>Get a {category.name.toLowerCase()} quote</a>
-          <button type="button" class="btn ghost" data-wa-url={site.contact.whatsappLink}>Chat on WhatsApp</button>
+          <button type="button" class="btn ghost" data-wa-url={site.contact.whatsappLink} data-wa-placement={`category_mid_${category.slug}`}>Chat on WhatsApp</button>
         </div>
       </div>
 

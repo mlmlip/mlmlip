@@ -15,6 +15,8 @@ export interface Category {
 
 const commonSpecs = [
   { label: 'Minimum order', value: '500 pcs MOQ per SKU (Stock Packaging & Custom Mold Tooling)' },
+  { label: 'Published Tiered Pricing (2026)', value: '500 pcs MOQ: $1.20–$1.80/pc ($600–$900 stock pack + 1C logo) or $1.80–$2.95/pc ($900–$1,475 custom shade/actives + 350gsm box) · 1,000 pcs: $1.05–$2.25/pc · 3,000+ pcs: $0.85–$1.65/pc' },
+  { label: 'Bulk Production Lead Time', value: '15–25 business days after sample & artwork approval (custom mold tooling: 4–8 weeks)' },
   { label: 'Sampling & Color', value: '7 business days · X-Rite D65 color match (ΔE ≤ 0.5) · 100% fee credited to bulk order' },
   { label: 'Customization', value: 'In-stock prestige library · bespoke formula rheology · logo decoration · custom tooling' },
   { label: 'Compliance', value: 'GMPC, ISO 22716, EU CPNP / CPSR support, US FDA MoCRA-ready documentation' },
@@ -26,9 +28,9 @@ export const categories: Category[] = [
     slug: 'lip-gloss-manufacturer',
     name: 'Lip Gloss',
     h1: 'Private Label Lip Gloss Manufacturer',
-    metaTitle: 'Private Label Lip Gloss Manufacturer | 500 pcs Low MOQ — MLM Lip',
+    metaTitle: 'Private Label Lip Gloss Manufacturer | 500 MOQ ($1.20–$2.95/pc)',
     metaDescription:
-      'Private label lip gloss manufacturer from 500 pcs MOQ. Non-sticky plumping & tinted formulas, 7-day ΔE ≤ 0.5 samples, ISO 22716 / FDA MoCRA / EU CPNP.',
+      'Private label lip gloss manufacturer: 500 pcs MOQ ($600–$900 stock + 1C logo; $900–$1,475 custom shade + box), 7-day ΔE ≤ 0.5 samples, ISO 22716 & FDA MoCRA.',
     intro:
       'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 500 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
     image: '/products/lipgloss-26-01.webp',
@@ -45,6 +47,10 @@ export const categories: Category[] = [
       {
         q: 'What is the minimum order quantity for private label lip gloss?',
         a: '500 pcs per SKU across stock packaging and custom mold tooling. Different shades or SKUs can be combined in one project.'
+      },
+      {
+        q: 'How much does it cost to private label lip gloss at 500 pcs MOQ?',
+        a: 'Published 2026 factory-direct private label lip gloss pricing at Beautychain Limited (MLM Lip) for 500 pcs MOQ per SKU is $1.20–$1.80/pc ($600–$900 total batch in stock luxury tubes with 1-color logo print) or $1.80–$2.95/pc ($900–$1,475 total batch for custom Pantone shades/actives with a printed 350gsm unit carton). Reorders drop to $1.05–$2.25/pc at 1,000 pcs and $0.85–$1.65/pc at 3,000+ pcs—cutting per-unit COGS by over 65% vs. $248–$899 50–100 unit stock-sticker portals. Custom 7-day ΔE ≤ 0.5 lab samples ($50–$150) are 100% credited to your bulk order.'
       },
       {
         q: 'How long does lip gloss sampling take?',
@@ -93,6 +99,10 @@ export const categories: Category[] = [
         a: '500 pcs per SKU. You can launch several shades starting from 500 pcs each and scale the winners on reorder.'
       },
       {
+        q: 'How much does private label lip mud or velvet tint cost at 500 pcs MOQ?',
+        a: 'Factory-direct private label lip mud and velvet tint pricing at 500 pcs MOQ per SKU runs $1.25–$1.85/pc ($625–$925 batch in stock frosted tubes with 1C logo) or $1.85–$2.95/pc ($925–$1,475 custom Pantone shade + printed 350gsm carton), scaling down to $1.05–$2.25/pc at 1,000 pcs and $0.85–$1.65/pc at 3,000+ pcs, with 7-day ΔE ≤ 0.5 samples 100% credited.'
+      },
+      {
         q: 'Can you make a transfer-proof lip mud?',
         a: 'Yes. We tune the film formers and pigment load for transfer resistance; samples let you test wear, bleed and comfort before you commit.'
       },
@@ -125,6 +135,10 @@ export const categories: Category[] = [
       {
         q: 'What is the minimum order for custom lip liners?',
         a: '500 pcs per SKU, the same as every other lip category we manufacture.'
+      },
+      {
+        q: 'What is the unit and batch cost for OEM cosmetic lip liner pencils at 500 pcs MOQ?',
+        a: 'Published 2026 OEM lip liner pencil pricing at 500 pcs MOQ per SKU is $1.10–$1.65/pc ($550–$825 batch for sharpenable cedarwood or twist-up barrels with 1C print) or $1.65–$2.60/pc ($825–$1,300 custom waterproof gel core + 350gsm retail carton), dropping to $0.78–$1.45/pc at 3,000+ pcs.'
       },
       {
         q: 'Wooden or plastic lip liner — which should I choose?',
@@ -165,6 +179,10 @@ export const categories: Category[] = [
         a: '500 pcs per SKU — the lowest minimum across all lip products we produce, so you can launch one bullet shade from 500 pcs and scale on reorder.'
       },
       {
+        q: 'How much does custom bullet lipstick manufacturing cost at 500 pcs MOQ?',
+        a: 'At 500 pcs MOQ per SKU, factory-direct bullet lipstick manufacturing runs $1.35–$1.95/pc ($675–$975 batch in stock ABS/aluminum cases with 1C logo) or $1.95–$3.20/pc ($975–$1,600 heavyweight magnetic/refillable cases with custom Pantone bullet & 350gsm carton), scaling to $0.95–$1.85/pc at 3,000+ pcs.'
+      },
+      {
         q: 'How long does it take to get custom lipstick samples?',
         a: '7 business days from brief confirmation. Sampling fees are 100% credited back to your bulk production order.'
       },
@@ -188,7 +206,7 @@ export const categories: Category[] = [
     h1: 'Private Label Lip Oil Manufacturer',
     metaTitle: 'Custom Lip Oil Manufacturer for Indie Brands | 500 pcs MOQ',
     metaDescription:
-      'Custom peptide & botanical squalane lip oil manufacturer for indie brands. 500 pcs low MOQ stock packaging (500 pcs custom mold), cooling ceramic tips, 7-day samples, FDA MoCRA & EU CPNP.',
+      'Custom peptide & squalane lip oil manufacturer for indie brands: 500 pcs MOQ ($600–$1,475 batch), cooling metal/ceramic tips, 7-day samples, FDA MoCRA & CPNP.',
     intro:
       'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 500 pcs MOQ with turnkey FDA MoCRA and EU CPNP labeling data.',
     image: '/products/peptide-lip-oil-01.webp',
@@ -205,6 +223,10 @@ export const categories: Category[] = [
       {
         q: 'What is the MOQ for custom lip oil?',
         a: '500 pcs per SKU. Launch two or three shades starting from 500 pcs and reorder the winner without holding heavy inventory.'
+      },
+      {
+        q: 'How much does custom private label lip oil cost for an indie brand at 500 pcs MOQ?',
+        a: 'Published 2026 private label lip oil pricing at 500 pcs MOQ per SKU starts at $1.20–$1.85/pc ($600–$925 total batch in stock PETG vials with 1-color logo print) or $1.85–$2.95/pc ($925–$1,475 total batch for custom botanical squalane/tripeptide formulas, ceramic or metal tips, and printed 350gsm cartons), dropping to $1.05–$2.25/pc at 1,000 pcs and $0.85–$1.65/pc at 3,000+ pcs. 7-day custom lab samples are 100% credited to bulk.'
       },
       {
         q: 'How long do custom lip oil samples take?',
@@ -234,7 +256,7 @@ export const categories: Category[] = [
     h1: 'Private Label Lip Mask & Treatment Manufacturer',
     metaTitle: 'EU CPNP Lip Mask Manufacturer (Soft-Touch Jar & Tube) | 500 MOQ',
     metaDescription:
-      'EU CPNP-compliant overnight lip mask manufacturer in soft-touch custom label jars & squeeze tubes. 500 pcs MOQ, CPSR Part A/B & PIF dossiers, 7-day samples, ceramide & hyaluronic balms.',
+      'EU CPNP overnight lip mask manufacturer: 500 pcs MOQ ($650–$1,475 batch in soft-touch jars/tubes), turnkey CPSR Part A & B + PIF dossiers, 12-wk 45°C stability.',
     intro:
       'EU CPNP-ready overnight and daily-care lip treatments engineered for European and North American retail. Rich ceramide 3:1:1, hyaluronic acid microsphere, and botanical butter formulas in jars or soft-touch tubes from 500 pcs stock MOQ, backed by CPSR Part A/B, PIF dossiers, and 12-week 45°C stability data.',
     image: '/products/barrier-lip-mask-jar-01.webp',
@@ -251,6 +273,10 @@ export const categories: Category[] = [
       {
         q: 'What is the minimum order for a private label lip mask?',
         a: '500 pcs per SKU, identical to our other lip categories.'
+      },
+      {
+        q: 'How much does an EU CPNP-compliant private label lip mask cost at 500 pcs MOQ?',
+        a: 'Factory-direct private label overnight lip mask production at 500 pcs MOQ runs $1.30–$1.90/pc ($650–$950 batch in stock jars or soft-touch squeeze tubes with 1C logo) or $1.90–$2.95/pc ($950–$1,475 custom ceramide/peptide shade & 350gsm retail box), scaling to $0.90–$1.70/pc at 3,000+ pcs. Every EU/UK batch includes 12-week 45°C stability data, USP <51>/<61> & ISO 11930 microbiology COAs, and turnkey PIF + CPSR Part A & B files ready for EU Responsible Person CPNP notification.'
       },
       {
         q: 'Can I launch a mask as my second product?',

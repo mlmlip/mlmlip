@@ -14,6 +14,10 @@ const faqs = [
     a: '500 pcs MOQ per SKU for all standard in-stock packaging (twist-up sticks, jars, soft-touch squeeze tubes, and eco aluminum tins). Custom mold tooling for exclusive silhouettes starts at 500 pcs MOQ with a 4–8 week tooling schedule.'
   },
   {
+    q: 'How much does private label lip balm cost at 500 pcs MOQ?',
+    a: 'Published 2026 factory-direct private label lip balm pricing at 500 pcs MOQ per SKU is $1.15–$1.75/pc ($575–$875 total batch in stock twist-up sticks, jars, or eco aluminum tins with 1C logo) or $1.75–$2.60/pc ($875–$1,300 custom ceramide/tinted/SPF base with printed 350gsm carton), scaling down to $0.80–$1.50/pc at 3,000+ pcs. 7-day bench samples are 100% credited to your bulk order.'
+  },
+  {
     q: 'How fast can you ship custom lip balm lab samples?',
     a: '7 business days from confirmed brief. Our formulation chemists customize your wax-butter texture, flavor/aroma, tint, or SPF system and ship bench prototypes in 7 days — with 100% of sampling fees credited back to your bulk order.'
   },
@@ -53,6 +57,13 @@ const serviceSchema = {
       '@type': 'Offer',
       name: 'Standard Stock Packaging Lip Balm OEM/ODM',
       description: '500 pcs MOQ per SKU for standard in-stock sticks, jars, squeeze tubes, and eco tins with 7-day rapid sampling (100% credited).',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'USD',
+        minPrice: '1.15',
+        maxPrice: '2.60',
+        unitText: 'per unit ($575–$875 stock pack or $875–$1,300 custom formula + 350gsm box at 500 pcs MOQ)'
+      },
       eligibleQuantity: {
         '@type': 'QuantitativeValue',
         minValue: 500,
@@ -90,6 +101,11 @@ const technicalSpecs = [
     parameter: 'Standard Stock Packaging MOQ',
     benchmark: '500 pcs MOQ per SKU',
     details: 'Twist-up sticks, lip butter jars, soft-touch squeeze tubes, and eco aluminum tins from our stock library.'
+  },
+  {
+    parameter: 'Published Tiered Pricing (2026)',
+    benchmark: '$1.15–$2.60/pc at 500 MOQ',
+    details: '$575–$875 batch (500 pcs stock stick/tin + 1C print) or $875–$1,300 (custom formula + 350gsm box); $0.80–$1.50/pc at 3,000+ pcs.'
   },
   {
     parameter: 'Custom Mold Tooling MOQ',
@@ -176,11 +192,19 @@ const formatMatrix = [
       <p class="lead" style="max-width: 760px; font-size: 19px;">
         Engineered anhydrous lip balms, organic plant-butter salves, and SPF 15–30 tinted treatments built to anchor daily customer retention. Launch with <strong>500 pcs MOQ</strong> on standard stock packaging (500 pcs for custom mold tooling), <strong>7-day rapid sampling</strong>, and turnkey <strong>ISO 22716 / GMPC / FDA / MSDS</strong> compliance.
       </p>
-      <p style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
+      <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn" href="/quote/?product=Lip%20Balm&source=lip-balm-landing">Get a Custom Lip Balm Quote &rarr;</a>
         <a class="btn ghost" href="/samples/?category=Lip%20Balm&source=lip-balm-landing">Order 7-Day Samples</a>
+        <button
+          type="button"
+          class="btn ghost"
+          data-wa-url={`${site.contact.whatsappLink}?text=${encodeURIComponent("Hi MLM Lip, I'm inquiring about 500 pcs MOQ Lip Balm OEM/ODM pricing & 7-day samples.")}`}
+          data-wa-placement="category_hero_lip-balm-manufacturer"
+        >
+          Instant WhatsApp Quote (500 MOQ)
+        </button>
         <a class="btn ghost" href="#lip-balm-inquiry">Submit Brief Below</a>
-      </p>
+      </div>
       <p class="note" style="margin-top: 18px;">
         ✓ 500 pcs MOQ (Stock & Custom Mold) &nbsp;·&nbsp; ✓ 7-Day Rapid Sampling (Fee 100% Credited) &nbsp;·&nbsp; ✓ ISO 22716 / GMPC / FDA / MSDS
       </p>
