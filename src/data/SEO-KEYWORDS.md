@@ -91,7 +91,7 @@
 | how to label lip oil for retail fda mocra eu cpnp compliance | 唇油零售合规标签指南 | 北美与欧盟跨境独立美妆品牌 | 3ml-8ml小管折叠标签INCI排序与FDA净含量双标及CPNP责任人规范, 500 pcs定制丝印彩盒 | `[已收录 GSC 2026-12-17]` |
 | custom label watermelon lip mask manufacturer private label | 定制标签西瓜果味睡眠唇膜代工 | 欧美DTC护肤与礼盒品牌 | 西瓜果萃与多肽修护配方, Soft-Touch磨砂罐定制标签丝印, 500 pcs起订7天出样 | `[已收录 GSC 2026-12-19]` |
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[已发布]` |
-| refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[待撰写]` |
+| refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[已发布]` |
 | custom lip gloss tube molds manufacturer | 开模注塑 | 差异化管型品牌 | 私模开模一条龙 | `[待撰写]` |
 | lip cosmetics manufacturer 500 minimum order | 500起订直搜 | 极小体量创业者 | 500 pcs行业罕见起订 | `[待撰写]` |
 | private label lip sleeping mask for beauty salons | 美容院线 | 美容机构自有品牌 | 院线大规格定制 | `[待撰写]` |
