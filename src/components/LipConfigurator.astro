@@ -39,10 +39,12 @@ const t = {
     ticketCat: 'Category:', ticketFinish: 'Formula Finish:', ticketVol: 'Volume Tier:', ticketPkg: 'Packaging:', ticketReg: 'Compliance:', ticketSampling: 'Sampling Guarantee:',
     ticketSamplingVal: '7 Business Days (100% Credited to Bulk Order)',
     ticketPrice: 'Estimated Unit Price Range:',
-    fldName: 'Your Name', fldEmail: 'Corporate Work Email', fldBrand: 'Brand / Company Name', fldWa: 'WhatsApp Number (Optional, for instant direct chat)', fldNotes: 'Specific Shade / Benchmark Notes (Optional)',
+    fldName: 'Your Name', fldEmail: 'Corporate Work Email', fldBrand: 'Brand / Company Name (Optional)', fldWa: 'WhatsApp Number (Optional, for instant direct chat)', fldNotes: 'Specific Shade / Benchmark Notes (Optional)',
     hintEmail: 'Official lab benchmark report & pricing breakdown will be delivered here.',
     submit: 'Submit Brief & Request Engineering Quote →',
     waBtn: 'Send Brief via WhatsApp Desk',
+    fastSkip: 'Prefer a 30-second message? Jump to direct form ↓',
+    fastWa: 'Chat via WhatsApp',
     privacy: 'Protected under standard B2B NDA · Direct R&D lab review · Zero spam.',
     redirecting: '✓ Opening WhatsApp & Dispatching to Lab...'
   },
@@ -73,10 +75,12 @@ const t = {
     ticketCat: 'Catégorie :', ticketFinish: 'Finition :', ticketVol: 'Volume :', ticketPkg: 'Packaging :', ticketReg: 'Conformité :', ticketSampling: 'Garantie d\'échantillonnage :',
     ticketSamplingVal: '7 Jours Ouvrés (100% Crédités sur la Commande)',
     ticketPrice: 'Estimation de Prix Unitaire :',
-    fldName: 'Votre Nom', fldEmail: 'E-mail Professionnel', fldBrand: 'Nom de la Marque / Entreprise', fldWa: 'Numéro WhatsApp (Optionnel, pour échange direct)', fldNotes: 'Notes Teintes / Benchmarks (Optionnel)',
+    fldName: 'Votre Nom', fldEmail: 'E-mail Professionnel', fldBrand: 'Nom de la Marque / Entreprise (Optionnel)', fldWa: 'Numéro WhatsApp (Optionnel, pour échange direct)', fldNotes: 'Notes Teintes / Benchmarks (Optionnel)',
     hintEmail: 'Le rapport de benchmark et la grille tarifaire seront livrés à cette adresse.',
     submit: 'Envoyer le Brief & Réserver un Échantillon 7 Jours →',
     waBtn: 'Envoyer Instantanément au Chimiste Principal via WhatsApp',
+    fastSkip: 'Pressé(e) ? Formulaire rapide en 30s ↓',
+    fastWa: 'WhatsApp Direct',
     privacy: 'Confidentialité & Protection de la Propriété Garanties. Nous signons des NDA mutuelles avant tout travail de teinte sur mesure. Beautychain Limited ne divulgue jamais les formules clients à des tiers.',
     redirecting: '✓ Ouverture de WhatsApp & Envoi au Laboratoire...'
   },
@@ -107,10 +111,12 @@ const t = {
     ticketCat: 'Categoría:', ticketFinish: 'Acabado:', ticketVol: 'Volumen:', ticketPkg: 'Empaque:', ticketReg: 'Conformidad:', ticketSampling: 'Garantía de Muestreo:',
     ticketSamplingVal: '7 Días Hábiles (100% Acreditado al Pedido)',
     ticketPrice: 'Rango de Precio Unitario Estimado:',
-    fldName: 'Su Nombre', fldEmail: 'Correo Corporativo', fldBrand: 'Nombre de la Marca / Empresa', fldWa: 'Número de WhatsApp (Opcional, para chat directo)', fldNotes: 'Notas de Tono / Benchmark (Opcional)',
+    fldName: 'Su Nombre', fldEmail: 'Correo Corporativo', fldBrand: 'Nombre de la Marca / Empresa (Opcional)', fldWa: 'Número de WhatsApp (Opcional, para chat directo)', fldNotes: 'Notas de Tono / Benchmark (Opcional)',
     hintEmail: 'El informe de benchmark y el desglose de precios se entregarán aquí.',
     submit: 'Enviar Brief y Reservar Muestra de 7 Días →',
     waBtn: 'Enviar al Químico Principal vía WhatsApp',
+    fastSkip: '¿Prefiere envío rápido en 30s? Ir al formulario ↓',
+    fastWa: 'WhatsApp Directo',
     privacy: 'Confidencialidad y Protección de Propiedad Garantizadas. Firmamos NDA mutuos antes del trabajo de tonos a medida. Beautychain Limited no divulga fórmulas de clientes a terceros.',
     redirecting: '✓ Abriendo WhatsApp y Enviando al Laboratorio...'
   }
@@ -125,6 +131,17 @@ const L = t[lang];
       <span class="config-badge">{L.badge}</span>
       <h2 class="config-title">{L.title}</h2>
       <p class="config-subtitle">{L.subtitle}</p>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:-12px 0 18px;">
+        <a href="#email-inquiry" style="color:#fcebc2; font-size:13px; font-weight:600; text-decoration:underline;">{L.fastSkip}</a>
+        <button
+          type="button"
+          data-wa-placement={`configurator_header_${lang}`}
+          data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip%2C%20I'm%20inquiring%20about%20500%20pcs%20MOQ%20lip%20cosmetics%20OEM%2FODM."
+          style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.4); border-radius:20px; padding:4px 12px; font-size:12.5px; font-weight:600; cursor:pointer;"
+        >
+          {L.fastWa}
+        </button>
+      </div>
     </div>
     
     <div class="step-progress-wrapper" aria-label="Form progress">
@@ -509,8 +526,8 @@ const L = t[lang];
         </div>
 
         <div class="form-field">
-          <label for="cfg-brand">{L.fldBrand} <span class="required">*</span></label>
-          <input type="text" id="cfg-brand" name="buyer_brand" required placeholder="e.g. Dahlia Cosmetics Paris" />
+          <label for="cfg-brand">{L.fldBrand}</label>
+          <input type="text" id="cfg-brand" name="buyer_brand" placeholder="e.g. Dahlia Cosmetics Paris" />
         </div>
 
         <div class="form-field">
@@ -1419,30 +1436,52 @@ const L = t[lang];
     if (btnWhatsApp) {
       btnWhatsApp.addEventListener('click', async function() {
         const emailInput = root.querySelector('#cfg-email') as HTMLInputElement | null;
-        if (emailInput && !emailInput.checkValidity()) {
-          emailInput.reportValidity();
+        const brief = buildBriefText();
+        const waUrl = `https://wa.me/8613652380291?text=${encodeURIComponent(brief)}`;
+
+        if (typeof (window as any).gtag === 'function') {
+          try {
+            (window as any).gtag('event', 'whatsapp_click', {
+              event_category: 'engagement',
+              event_label: 'lip_configurator_wa_button',
+              placement: 'lip_configurator_step5',
+              transport_type: 'beacon',
+            });
+          } catch {}
+        }
+
+        if (emailInput && emailInput.value.trim() && emailInput.checkValidity()) {
+          const payload = {
+            name: (root.querySelector('#cfg-name') as HTMLInputElement)?.value.trim() || '',
+            email: emailInput.value.trim(),
+            company: (root.querySelector('#cfg-brand') as HTMLInputElement)?.value.trim() || 'Pre-Launch Brand (TBD)',
+            whatsapp: (root.querySelector('#cfg-whatsapp') as HTMLInputElement)?.value.trim() || '',
+            productType: (form.querySelector('input[name="category"]:checked') as HTMLInputElement)?.value || '',
+            quantity: (form.querySelector('input[name="production_volume"]:checked') as HTMLInputElement)?.value || '',
+            source: 'lip_configurator_wa_button',
+            details: brief,
+          };
+          const statusBox = root.querySelector('#cfg-submission-status') as HTMLElement | null;
+          await submitInquiryDualTrack({
+            payload,
+            customWaText: brief,
+            submitButton: btnWhatsApp as HTMLButtonElement,
+            statusElement: statusBox,
+            source: 'lip_configurator_wa_button',
+            redirectingText: '✓ Opening WhatsApp...',
+          });
           return;
         }
-        const brief = buildBriefText();
-        const payload = {
-          name: (root.querySelector('#cfg-name') as HTMLInputElement)?.value.trim() || '',
-          email: emailInput?.value.trim() || '',
-          company: (root.querySelector('#cfg-brand') as HTMLInputElement)?.value.trim() || '',
-          whatsapp: (root.querySelector('#cfg-whatsapp') as HTMLInputElement)?.value.trim() || '',
-          productType: (form.querySelector('input[name="category"]:checked') as HTMLInputElement)?.value || '',
-          quantity: (form.querySelector('input[name="production_volume"]:checked') as HTMLInputElement)?.value || '',
-          source: 'lip_configurator_wa_button',
-          details: brief,
-        };
-        const statusBox = root.querySelector('#cfg-submission-status') as HTMLElement | null;
-        await submitInquiryDualTrack({
-          payload,
-          customWaText: brief,
-          submitButton: btnWhatsApp as HTMLButtonElement,
-          statusElement: statusBox,
-          source: 'lip_configurator_wa_button',
-          redirectingText: '✓ Opening WhatsApp...',
-        });
+
+        const isMobile = typeof navigator !== 'undefined' && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        if (isMobile) {
+          window.location.href = waUrl;
+        } else {
+          const w = window.open(waUrl, '_blank', 'noopener,noreferrer');
+          if (!w || w.closed || typeof w.closed === 'undefined') {
+            window.location.href = waUrl;
+          }
+        }
       });
     }
 
@@ -1464,19 +1503,15 @@ const L = t[lang];
         emailInput?.reportValidity();
         return;
       }
-      if (!brandInput || !brandInput.value.trim() || !brandInput.checkValidity()) {
-        brandInput?.reportValidity();
-        brandInput?.focus();
-        return;
-      }
 
+      const brandVal = brandInput?.value.trim() || 'Pre-Launch Brand (TBD)';
       const notes = (root.querySelector('#cfg-notes') as HTMLTextAreaElement)?.value || '';
       const briefText = buildBriefText();
       const payload = {
         name: nameInput.value.trim(),
         email: emailInput.value.trim(),
-        company: brandInput.value.trim(),
-        brand: brandInput.value.trim(),
+        company: brandVal,
+        brand: brandVal,
         whatsapp: (root.querySelector('#cfg-whatsapp') as HTMLInputElement)?.value.trim() || '',
         productType: (form.querySelector('input[name="category"]:checked') as HTMLInputElement)?.value || '',
         quantity: (form.querySelector('input[name="production_volume"]:checked') as HTMLInputElement)?.value || '',
