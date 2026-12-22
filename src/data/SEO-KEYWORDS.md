@@ -93,7 +93,7 @@
 | clear lip oil manufacturer with plumping effect | 透明丰唇唇油 | 功效型品牌 | 温和丰唇成分体系 | `[已收录 GSC 2026-12-20]` |
 | refillable lipstick case manufacturer for sustainable brands | 可替换口红管 | 零废弃品牌 | 金属替换芯系统 | `[已收录 GSC 2026-12-21]` |
 | custom lip gloss tube molds manufacturer | 开模注塑 | 差异化管型品牌 | 私模开模一条龙 | `[已收录 GSC 2026-12-21]` |
-| lip cosmetics manufacturer 500 minimum order | 500起订直搜 | 极小体量创业者 | 500 pcs行业罕见起订 | `[待撰写]` |
+| lip cosmetics manufacturer 500 minimum order | 500起订直搜 | 极小体量创业者 | 500 pcs行业罕见起订 | `[已发布]` |
 | private label lip sleeping mask for beauty salons | 美容院线 | 美容机构自有品牌 | 院线大规格定制 | `[待撰写]` |
 | vegan peptide lip butter balm private label oem | 纯素多肽唇霜贴牌 | 功效修护与Clean Beauty品牌 | 植物小烛树蜡+棕榈酰三肽复合配方, 柔性打样抵扣 | `[待撰写]` |
 | low moq lip mud manufacturer for small cosmetics brands | 低起订 | 小体量品牌 | 500 pcs起, 支持混色 | `[待撰写]` |
