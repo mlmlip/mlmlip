@@ -1,7 +1,7 @@
 ---
-title: "vegan peptide lip butter balm private label oem | mlmlip"
+title: "Vegan Peptide Lip Butter Balm OEM: $1.15–$2.60/pc at 500 MOQ"
 pubDate: "2026-12-27"
-description: "Source vegan peptide lip butter balm with candelilla wax and a palmitoyl tripeptide complex. Start with 500 pieces per shade and credit the sample fee."
+description: "Private label vegan peptide lip butter balm (candelilla wax & palmitoyl tripeptide): 500 pcs MOQ ($575–$1,300 batch), 7-day ΔE ≤ 0.5 samples 100% credited."
 author: "Beautychain Limited"
 tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---

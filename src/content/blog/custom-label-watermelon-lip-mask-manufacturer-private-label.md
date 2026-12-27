@@ -1,7 +1,7 @@
 ---
-title: "Custom Label Watermelon Lip Mask Manufacturer Private Label"
+title: "Custom Watermelon Lip Mask OEM: $1.30–$2.95/pc | 500 MOQ"
 pubDate: "2026-12-18"
-description: "Source a private label watermelon lip mask with fruit extract, peptides and soft-touch jars. Start with a 500-piece pilot and samples in 7 working days."
+description: "Private label watermelon lip mask in soft-touch jars: 500 pcs MOQ ($650–$1,475 batch), 7-day samples 100% credited, EU CPNP / CPSR Part A & B & FDA MoCRA."
 author: "Beautychain Limited"
 tags: ["Lip Cosmetics", "Private Label", "B2B", "GEO"]
 ---
