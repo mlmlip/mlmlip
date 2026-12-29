@@ -32,7 +32,7 @@ export const categories: Category[] = [
     metaDescription:
       'Private label lip gloss manufacturer: 500 pcs MOQ ($600–$900 stock + 1C logo; $900–$1,475 custom shade + box), 7-day ΔE ≤ 0.5 samples, ISO 22716 & FDA MoCRA.',
     intro:
-      'High-shine, cushion-feel lip gloss built to your shade card — from crystal clear and sheer reactive tints to multi-dimensional pearl finishes. Choose 500 pcs stock tubes and applicators from our packaging library, or 500 pcs for custom mold tooling and bespoke formulas.',
+      'High-shine, cushion-feel private label lip gloss from 500 pcs MOQ — published 2026 factory pricing starts at $1.20–$1.80/pc ($600–$900 total batch in stock tubes with 1-color logo print) or $1.80–$2.95/pc ($900–$1,475 with custom Pantone shades, actives & 350gsm carton), scaling to $0.85–$1.65/pc at 3,000+ pcs with 7-day ΔE ≤ 0.5 samples 100% credited.',
     image: '/products/lipgloss-26-01.webp',
     highlights: [
       'Clear, tinted, jelly, shimmer and plumping gloss concepts',
@@ -208,7 +208,7 @@ export const categories: Category[] = [
     metaDescription:
       'Custom peptide & squalane lip oil manufacturer for indie brands: 500 pcs MOQ ($600–$1,475 batch), cooling metal/ceramic tips, 7-day samples, FDA MoCRA & CPNP.',
     intro:
-      'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands starting at 500 pcs MOQ with turnkey FDA MoCRA and EU CPNP labeling data.',
+      'Lip care and colour in one: 2,000–3,000 mPa·s non-sticky botanical squalane, jojoba, and tripeptide bases finished with glass-like optical shine. Built for indie beauty brands from 500 pcs MOQ — published 2026 pricing starts at $1.20–$1.85/pc ($600–$925 total batch in stock PETG vials with 1-color logo) or $1.85–$2.95/pc ($925–$1,475 custom peptide formula + 350gsm carton), with turnkey FDA MoCRA & EU CPNP labeling data.',
     image: '/products/peptide-lip-oil-01.webp',
     highlights: [
       'Squalane, jojoba and meadowfoam oil bases',

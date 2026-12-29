@@ -132,7 +132,7 @@ export async function submitInquiryDualTrack(options: DualTrackOptions): Promise
   if (typeof (window as any).gtag === 'function') {
     try {
       (window as any).gtag('event', 'generate_lead', {
-        source: fullPayload.source,
+        lead_source: fullPayload.source,
         product: fullPayload.productType || fullPayload.product || fullPayload.product_item,
         transport_type: 'beacon',
       });
