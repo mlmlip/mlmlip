@@ -10,16 +10,16 @@ import { site } from '../../data/site';
   title="Demande de Devis Labial | Fabricant Cosmétique OEM & Marque Blanche — MLM Lip"
   description="Configurez votre gamme de maquillage pour les lèvres sur mesure en 90 secondes. Formulations personnalisées, packaging haut de gamme, conformité CPNP/FDA et MOQ dès 500 pcs."
 >
-  <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-bottom: 40px;">
+  <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-bottom: 32px;">
     <div class="wrap">
-      <Breadcrumbs items={[{ label: 'Accueil', href: '/fr/' }, { label: 'Configurateur de Projet' }]} />
-      <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Bureau Technique Direct Laboratoire</p>
-      <h1>Configurez Votre Gamme Labiale Sur Mesure en 90 Secondes</h1>
+      <Breadcrumbs items={[{ label: 'Accueil', href: '/fr/' }, { label: 'Devis Rapide & Configurateur' }]} />
+      <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Bureau Technique Direct Laboratoire · MOQ 500 pcs</p>
+      <h1>Obtenez Votre Devis Labial OEM en 30 Secondes</h1>
       <p class="lead" style="max-width: 740px;">
-        Oubliez les demandes d'information imprécises. Personnalisez votre formule, texture, actifs dermatologiques, conformité réglementaire et packaging de luxe. Recevez l'avis de nos formulateurs sous 24h et validez un prototype en 7 jours.
+        Indiquez simplement votre e-mail professionnel et votre catégorie produit pour recevoir nos tarifs usine sous 24h (MOQ 500 pcs · 1,20–2,95 $/pc · prototypes 7 jours crédités à 100 %), ou utilisez le configurateur technique en 5 étapes ci-dessous.
       </p>
       <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
-        <a class="btn" href="#email-inquiry">Formulaire Direct en 30 Secondes &darr;</a>
+        <a class="btn" href="#email-inquiry">Formulaire Rapide en 30 Secondes &darr;</a>
         <button
           type="button"
           class="btn ghost"
@@ -28,25 +28,19 @@ import { site } from '../../data/site';
         >
           Devis WhatsApp Direct (MOQ 500 pcs)
         </button>
+        <a class="btn ghost" href="#advanced-configurator">Configurateur Technique (5 Étapes) &darr;</a>
       </div>
     </div>
   </section>
 
-  <!-- P0-2: Interactive Multi-Step Dialog Configurator -->
-  <section style="padding-top: 0; padding-bottom: 60px; background: transparent;">
+  <!-- Primary Fast Route: Direct Email Inquiry Form (Moved Above 5-Step Configurator for Mobile Conversion) -->
+  <section id="email-inquiry" style="background: linear-gradient(180deg, #fff 0%, var(--blush-soft) 100%); padding: 44px 0 56px; border-top: 1px solid var(--line);">
     <div class="wrap">
-      <LipConfigurator lang="fr" />
-    </div>
-  </section>
-
-  <!-- Secondary Fast Route: Direct Email Inquiry Form -->
-  <section id="email-inquiry" style="background: linear-gradient(180deg, #fff 0%, var(--blush-soft) 100%); padding: 60px 0; border-top: 1px solid var(--line);">
-    <div class="wrap">
-      <div style="text-align: center; max-width: 640px; margin: 0 auto 36px;">
-        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Demande directe par e-mail</p>
-        <h2 style="font-size: 28px; margin-bottom: 12px;">Vous Préférez un Formulaire Classique ? Envoyez Votre Cahier des Charges</h2>
+      <div style="text-align: center; max-width: 640px; margin: 0 auto 28px;">
+        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Devis Direct Usine (2 Champs Obligatoires)</p>
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Recevez Votre Grille Tarifaire MOQ 500 pcs &amp; Échantillon 7 Jours</h2>
         <p class="lead" style="font-size: 15px; margin: 0 auto;">
-          Transmettez vos critères techniques directement à nos ingénieurs chimistes. Nous analysons la faisabilité, les MOQ et les emballages, et vous répondons avec un devis détaillé sous 24 heures.
+          Seuls votre e-mail professionnel et votre produit sont requis. Nos ingénieurs chimistes vous répondent sous 24 heures avec prix FOB, packaging et dossiers CPNP UE / FDA MoCRA.
         </p>
       </div>
 
@@ -58,38 +52,43 @@ import { site } from '../../data/site';
 
           <div class="grid two" style="gap: 16px;">
             <div class="form-row">
-              <label for="eq-name" style="font-weight: 600; font-size: 13px; color: var(--ink);">Nom Complet <span style="color: var(--burgundy);">*</span></label>
-              <input id="eq-name" name="name" type="text" required placeholder="ex. Sophie Martin" style="width: 100%;" />
-            </div>
-            <div class="form-row">
               <label for="eq-email" style="font-weight: 600; font-size: 13px; color: var(--ink);">E-mail Professionnel <span style="color: var(--burgundy);">*</span></label>
-              <input id="eq-email" name="email" type="email" required placeholder="ex. sophie@marque.fr" style="width: 100%;" />
-            </div>
-          </div>
-
-          <div class="grid two" style="gap: 16px; margin-top: 12px;">
-            <div class="form-row">
-              <label for="eq-company" style="font-weight: 600; font-size: 13px; color: var(--ink);">Nom de l'Entreprise / Marque <span style="color: #8a6a72; font-weight: normal;">(optionnel)</span></label>
-              <input id="eq-company" name="company" type="text" placeholder="ex. Maison Velours" style="width: 100%;" />
+              <input id="eq-email" name="email" type="email" required autocomplete="email" placeholder="ex. sophie@marque.fr" style="width: 100%;" />
             </div>
             <div class="form-row">
               <label for="eq-product" style="font-weight: 600; font-size: 13px; color: var(--ink);">Catégorie de Produit <span style="color: var(--burgundy);">*</span></label>
               <select id="eq-product" name="product_interest" required style="width: 100%;">
-                <option value="Lip Gloss">Brillant à Lèvres (Lip Gloss)</option>
-                <option value="Lip Mud">Boue Labiale Mate &amp; Mousse (Lip Mud)</option>
-                <option value="Lip Oil">Huile à Lèvres aux Peptides (Lip Oil)</option>
-                <option value="Lipstick">Rouge à Lèvres Bâton (Bullet Lipstick)</option>
-                <option value="Lip Liner">Crayon Contour des Lèvres (Lip Liner)</option>
-                <option value="Lip Mask">Masque de Nuit Réparateur (Lip Mask)</option>
-                <option value="Lip Balm">Baume à Lèvres (Lip Balm)</option>
+                <option value="Lip Gloss">Brillant à Lèvres — Lip Gloss (MOQ 500)</option>
+                <option value="Lip Oil">Huile à Lèvres aux Peptides — Lip Oil (MOQ 500)</option>
+                <option value="Lip Mud">Boue Labiale Mate — Lip Mud (MOQ 500)</option>
+                <option value="Lip Mask">Masque de Nuit CPNP — Lip Mask (MOQ 500)</option>
+                <option value="Lip Balm">Baume à Lèvres — Lip Balm (MOQ 500)</option>
+                <option value="Lip Liner">Crayon Contour des Lèvres — Lip Liner (MOQ 500)</option>
+                <option value="Lipstick">Rouge à Lèvres Bâton — Lipstick (MOQ 500)</option>
                 <option value="Other">Coffret Labial / Collection Sur Mesure</option>
               </select>
             </div>
           </div>
 
+          <div class="grid two" style="gap: 16px; margin-top: 12px;">
+            <div class="form-row">
+              <label for="eq-name" style="font-weight: 600; font-size: 13px; color: var(--ink);">Nom Complet <span style="color: #8a6a72; font-weight: normal;">(optionnel)</span></label>
+              <input id="eq-name" name="name" type="text" autocomplete="name" placeholder="ex. Sophie Martin" style="width: 100%;" />
+            </div>
+            <div class="form-row">
+              <label for="eq-quantity" style="font-weight: 600; font-size: 13px; color: var(--ink);">Volume Cible <span style="color: #8a6a72; font-weight: normal;">(optionnel)</span></label>
+              <select id="eq-quantity" name="quantity" style="width: 100%;">
+                <option value="500 pcs Pilot MOQ ($1.20-$2.95/pc)">500 pcs Pilote MOQ (1,20–2,95 $/pc)</option>
+                <option value="1,000 pcs Growth Run ($1.05-$2.25/pc)">1 000 pcs Croissance (1,05–2,25 $/pc)</option>
+                <option value="3,000+ pcs Commercial Scale ($0.85-$1.65/pc)">3 000+ pcs Industriel (0,85–1,65 $/pc)</option>
+                <option value="7-Day Lab Sample Kit First">Kit Échantillons 7 Jours d'Abord</option>
+              </select>
+            </div>
+          </div>
+
           <div class="form-row" style="margin-top: 12px;">
-            <label for="eq-message" style="font-weight: 600; font-size: 13px; color: var(--ink);">Détails du Projet &amp; Quantités <span style="color: var(--burgundy);">*</span></label>
-            <textarea id="eq-message" name="message" rows="4" required placeholder="Précisez votre quantité visée (min 500 pcs), teintes, finitions recherchées, type de packaging ou délais..." style="width: 100%;"></textarea>
+            <label for="eq-message" style="font-weight: 600; font-size: 13px; color: var(--ink);">Détails du Projet / Marque <span style="color: #8a6a72; font-weight: normal;">(optionnel)</span></label>
+            <textarea id="eq-message" name="message" rows="3" placeholder="Optionnel : nom de marque, teintes, finitions, packaging souhaité ou marché cible (UE / UK / US)..." style="width: 100%;"></textarea>
           </div>
 
           <div style="margin-top: 16px;">
@@ -101,6 +100,20 @@ import { site } from '../../data/site';
           <div id="eq-status" style="display: none; margin-top: 16px; padding: 14px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; text-align: center;"></div>
         </form>
       </div>
+    </div>
+  </section>
+
+  <!-- Optional Deep Specification Tool: Interactive Multi-Step Dialog Configurator -->
+  <section id="advanced-configurator" style="padding: 56px 0 60px; background: transparent; border-top: 1px solid var(--line);">
+    <div class="wrap">
+      <div style="text-align: center; max-width: 680px; margin: 0 auto 28px;">
+        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Configurateur Technique Optionnel</p>
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Souhaitez-Vous Configurer Texture, Actifs &amp; Packaging Étape par Étape ?</h2>
+        <p class="lead" style="font-size: 15px; margin: 0 auto;">
+          Utilisez notre configurateur en 5 étapes pour générer une fiche technique complète et une estimation budgétaire en direct.
+        </p>
+      </div>
+      <LipConfigurator lang="fr" />
     </div>
   </section>
 

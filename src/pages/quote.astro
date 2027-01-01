@@ -10,16 +10,16 @@ import { site } from '../data/site';
   title="Instant Lip Cosmetics OEM Quote | 500 MOQ, 7-Day Samples"
   description="Request custom lip gloss & lipstick manufacturing quotes in 90s. 500 pcs flexible MOQ, 7-day free lab samples, ISO 22716 & FDA ready. Calculate your project cost."
 >
-  <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-bottom: 40px;">
+  <section style="background: linear-gradient(180deg, var(--cream) 0%, var(--blush-soft) 100%); padding-bottom: 32px;">
     <div class="wrap">
-      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Interactive Brief Configurator' }]} />
-      <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Direct-to-Lab Engineering Desk</p>
-      <h1>Configure Your Custom Lip Line in 90 Seconds</h1>
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Instant Quote & Brief Configurator' }]} />
+      <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.2em;">Direct-to-Lab Engineering Desk · 500 pcs MOQ</p>
+      <h1>Get Your Custom Lip OEM Quote in 30 Seconds</h1>
       <p class="lead" style="max-width: 740px;">
-        Skip vague RFQs. Customize your category, rheology, active ingredients, target market regulations, and luxury packaging. Receive direct formulation guidance, real-time pricing indicators, and lock in a 7-day lab sample slot.
+        Submit your work email and target product below for 24-hour factory-direct pricing (500 pcs MOQ · $1.20–$2.95/pc · 7-day ΔE ≤ 0.5 lab samples 100% credited) — or scroll down for our 5-step Technical Formula Configurator.
       </p>
       <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
-        <a class="btn" href="#email-inquiry">Quick 30-Second Quote Form &darr;</a>
+        <a class="btn" href="#email-inquiry">30-Second Quick Quote Form &darr;</a>
         <button
           type="button"
           class="btn ghost"
@@ -28,25 +28,19 @@ import { site } from '../data/site';
         >
           Instant WhatsApp Quote (500 MOQ)
         </button>
+        <a class="btn ghost" href="#advanced-configurator">5-Step Technical Configurator &darr;</a>
       </div>
     </div>
   </section>
 
-  <!-- P0-2: Interactive Multi-Step Dialog Configurator -->
-  <section style="padding-top: 0; padding-bottom: 60px; background: transparent;">
+  <!-- Primary Fast Route (Moved Above 5-Step Configurator for Mobile Conversion) -->
+  <section id="email-inquiry" style="background: linear-gradient(180deg, #fff 0%, var(--blush-soft) 100%); padding: 44px 0 56px; border-top: 1px solid var(--line);">
     <div class="wrap">
-      <LipConfigurator />
-    </div>
-  </section>
-
-  <!-- Secondary Fast Route: Direct Email Inquiry Form -->
-  <section id="email-inquiry" style="background: linear-gradient(180deg, #fff 0%, var(--blush-soft) 100%); padding: 60px 0; border-top: 1px solid var(--line);">
-    <div class="wrap">
-      <div style="text-align: center; max-width: 640px; margin: 0 auto 36px;">
-        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Direct email inquiry</p>
-        <h2 style="font-size: 28px; margin-bottom: 12px;">Prefer Standard Email? Drop Your Requirements</h2>
+      <div style="text-align: center; max-width: 640px; margin: 0 auto 28px;">
+        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Fast-Track Factory Quote (2 Required Fields)</p>
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Request Your 500 MOQ Price Sheet &amp; 7-Day Sample Slot</h2>
         <p class="lead" style="font-size: 15px; margin: 0 auto;">
-          Drop your project specifications directly into our sales engineering inbox. We review formulas, MOQ, packaging viability, and respond with a formal quotation within 24 hours.
+          Only your email and product category are required. Our cosmetic engineers reply within 24 hours with tiered FOB pricing, packaging options, and FDA MoCRA / EU CPNP timelines.
         </p>
       </div>
 
@@ -58,38 +52,43 @@ import { site } from '../data/site';
 
           <div class="grid two" style="gap: 16px;">
             <div class="form-row">
-              <label for="eq-name" style="font-weight: 600; font-size: 13px; color: var(--ink);">Full Name <span style="color: var(--burgundy);">*</span></label>
-              <input id="eq-name" name="name" type="text" required placeholder="e.g. Jane Doe" style="width: 100%;" />
+              <label for="eq-email" style="font-weight: 600; font-size: 13px; color: var(--ink);">Work Email <span style="color: var(--burgundy);">*</span></label>
+              <input id="eq-email" name="email" type="email" required autocomplete="email" placeholder="e.g. jane@brand.com" style="width: 100%;" />
             </div>
             <div class="form-row">
-              <label for="eq-email" style="font-weight: 600; font-size: 13px; color: var(--ink);">Work Email <span style="color: var(--burgundy);">*</span></label>
-              <input id="eq-email" name="email" type="email" required placeholder="e.g. jane@brand.com" style="width: 100%;" />
+              <label for="eq-product" style="font-weight: 600; font-size: 13px; color: var(--ink);">Product Interest <span style="color: var(--burgundy);">*</span></label>
+              <select id="eq-product" name="product_interest" required style="width: 100%;">
+                <option value="Lip Gloss">Lip Gloss (500 pcs MOQ)</option>
+                <option value="Lip Oil">Peptide Lip Oil (500 pcs MOQ)</option>
+                <option value="Lip Mud">Lip Mud &amp; Velvet Tint (500 pcs MOQ)</option>
+                <option value="Lip Mask">Overnight Lip Mask (EU CPNP · 500 MOQ)</option>
+                <option value="Lip Balm">Lip Balm &amp; Treatment Balm (500 MOQ)</option>
+                <option value="Lip Liner">Lip Liner Pencil (500 MOQ)</option>
+                <option value="Lipstick">Bullet Lipstick (500 MOQ)</option>
+                <option value="Other">Custom Lip Kit / Multi-SKU Collection</option>
+              </select>
             </div>
           </div>
 
           <div class="grid two" style="gap: 16px; margin-top: 12px;">
             <div class="form-row">
-              <label for="eq-company" style="font-weight: 600; font-size: 13px; color: var(--ink);">Company / Brand Name <span style="color: #8a6a72; font-weight: normal;">(optional)</span></label>
-              <input id="eq-company" name="company" type="text" placeholder="e.g. Velvet Lip Co." style="width: 100%;" />
+              <label for="eq-name" style="font-weight: 600; font-size: 13px; color: var(--ink);">Full Name <span style="color: #8a6a72; font-weight: normal;">(optional)</span></label>
+              <input id="eq-name" name="name" type="text" autocomplete="name" placeholder="e.g. Jane Doe" style="width: 100%;" />
             </div>
             <div class="form-row">
-              <label for="eq-product" style="font-weight: 600; font-size: 13px; color: var(--ink);">Product Interest <span style="color: var(--burgundy);">*</span></label>
-              <select id="eq-product" name="product_interest" required style="width: 100%;">
-                <option value="Lip Gloss">Lip Gloss</option>
-                <option value="Lip Mud">Lip Mud &amp; Velvet Tint</option>
-                <option value="Lip Oil">Peptide Lip Oil</option>
-                <option value="Lipstick">Bullet Lipstick</option>
-                <option value="Lip Liner">Lip Liner</option>
-                <option value="Lip Mask">Overnight Lip Mask</option>
-                <option value="Lip Balm">Lip Balm & Treatment Balm</option>
-                <option value="Other">Custom Lip Kit / Collection</option>
+              <label for="eq-quantity" style="font-weight: 600; font-size: 13px; color: var(--ink);">Target Batch Size <span style="color: #8a6a72; font-weight: normal;">(optional)</span></label>
+              <select id="eq-quantity" name="quantity" style="width: 100%;">
+                <option value="500 pcs Pilot MOQ ($1.20-$2.95/pc)">500 pcs Pilot MOQ ($1.20–$2.95/pc)</option>
+                <option value="1,000 pcs Growth Run ($1.05-$2.25/pc)">1,000 pcs Growth Run ($1.05–$2.25/pc)</option>
+                <option value="3,000+ pcs Commercial Scale ($0.85-$1.65/pc)">3,000+ pcs Commercial Scale ($0.85–$1.65/pc)</option>
+                <option value="7-Day Lab Sample Kit First">7-Day Lab Sample Kit First (100% credited)</option>
               </select>
             </div>
           </div>
 
           <div class="form-row" style="margin-top: 12px;">
-            <label for="eq-message" style="font-weight: 600; font-size: 13px; color: var(--ink);">Message &amp; Project Details <span style="color: var(--burgundy);">*</span></label>
-            <textarea id="eq-message" name="message" rows="4" required placeholder="Tell us about your target quantity (min 500 pcs), desired shade direction, finish, packaging expectations, or timeline..." style="width: 100%;"></textarea>
+            <label for="eq-message" style="font-weight: 600; font-size: 13px; color: var(--ink);">Project Notes / Brand Name <span style="color: #8a6a72; font-weight: normal;">(optional)</span></label>
+            <textarea id="eq-message" name="message" rows="3" placeholder="Optional: brand name, shade count, finish, custom box, or target market (US / EU / UK)..." style="width: 100%;"></textarea>
           </div>
 
           <!-- Compliance & Regulatory Support Requirement -->
@@ -128,6 +127,20 @@ import { site } from '../data/site';
   <span style="font-size: 12px; color: var(--ink-soft);">✓ 500 pcs Flexible MOQ</span>
 </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Optional Deep Specification Tool: 5-Step Interactive Dialog Configurator -->
+  <section id="advanced-configurator" style="padding: 56px 0 60px; background: transparent; border-top: 1px solid var(--line);">
+    <div class="wrap">
+      <div style="text-align: center; max-width: 680px; margin: 0 auto 28px;">
+        <p class="eyebrow" style="color: var(--gold); letter-spacing: 0.15em;">Optional Engineering Spec Builder</p>
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Want to Configure Texture, Actives &amp; Packaging Step by Step?</h2>
+        <p class="lead" style="font-size: 15px; margin: 0 auto;">
+          Use our 5-step lab configurator to generate a full rheological, regulatory, and budget specification ticket.
+        </p>
+      </div>
+      <LipConfigurator />
     </div>
   </section>
 
@@ -180,6 +193,18 @@ import { site } from '../data/site';
   const eqForm = document.getElementById('email-quote-form') as HTMLFormElement | null;
   const eqStatus = document.getElementById('eq-status');
   const eqBtn = document.getElementById('eq-submit-btn') as HTMLButtonElement | null;
+  const eqProduct = document.getElementById('eq-product') as HTMLSelectElement | null;
+
+  // Pre-select product category when arriving from a category/blog CTA (?product=Lip%20Oil)
+  try {
+    const paramProduct = new URLSearchParams(window.location.search).get('product')?.trim().toLowerCase();
+    if (paramProduct && eqProduct) {
+      const matched = Array.from(eqProduct.options).find(
+        (opt) => opt.value.toLowerCase() === paramProduct || paramProduct.includes(opt.value.toLowerCase())
+      );
+      if (matched) eqProduct.value = matched.value;
+    }
+  } catch {}
 
   eqForm?.addEventListener('submit', async function(e) {
     e.preventDefault();

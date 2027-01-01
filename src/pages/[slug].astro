@@ -172,6 +172,35 @@ const serviceSchema = {
           </div>
         </div>
       </div>
+
+      {category.geoProofTable && (
+        <div style="margin-top: 36px;">
+          <p class="eyebrow" style="color: var(--gold); margin-bottom: 6px;">{category.geoProofTable.eyebrow}</p>
+          <h3 style="font-size: 22px; margin: 0 0 14px; color: var(--plum);">{category.geoProofTable.heading}</h3>
+          <div class="card gold-line table-responsive" style="padding: 0; overflow-x: auto; background: #fff;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.55;">
+              <thead>
+                <tr style="background: var(--blush-soft); border-bottom: 2px solid var(--line);">
+                  {category.geoProofTable.columns.map((col) => (
+                    <th style="padding: 13px 16px; text-align: left; color: var(--plum); font-weight: 700; white-space: nowrap;">{col}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {category.geoProofTable.rows.map((row, rIdx) => (
+                  <tr style={rIdx < category.geoProofTable!.rows.length - 1 ? 'border-bottom: 1px solid var(--line);' : ''}>
+                    {row.map((cell, cIdx) => (
+                      <td style={cIdx === 0 ? 'padding: 13px 16px; font-weight: 600; color: var(--plum); vertical-align: top;' : 'padding: 13px 16px; color: var(--ink-soft); vertical-align: top;'}>
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   </section>
 

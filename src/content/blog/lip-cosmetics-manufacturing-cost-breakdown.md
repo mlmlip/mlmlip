@@ -18,7 +18,25 @@ tags: ["lip cosmetics manufacturing cost", "private label lip gloss cost", "cosm
 | **MLM Lip Growth Reorder Tier** | **1,000 pcs** | **$1.05 – $2.25 / pc** | **$1,050 – $2,250** | Multi-shade carton optimization, custom cap spray, full export compliance packet |
 | **MLM Lip Commercial Scale / Custom Tooling** | **3,000 – 5,000+ pcs** | **$0.85 – $1.65 / pc** | **$2,550 – $8,250+** | High-speed rotary filling, custom component decoration or private mold amortization |
 
-> **TCO Reality Check (50–100 pcs Stock Sticker vs. 500 pcs Custom Formula):** A 100-unit stock sticker test (~$399–$899, or `$3.99–$8.99/pc`) covers pre-made stock tubes and shared formulas only—without custom shade ownership, dedicated stability data, or turnkey EU CPSR / FDA MoCRA filing dossiers. A unified **500 pcs custom pilot ($600–$1,475)** unlocks custom formula control, 100% credited 7-day `ΔE ≤ 0.5` lab samples, and full export compliance documentation ([inspect our ISO 22716 & MoCRA dossiers](/certifications/)).
+> **TCO Reality Check (50–100 pcs Stock Sticker vs. 500 pcs Turnkey OEM with Logo & Custom Box):** A 100-unit stock sticker test (~$399–$899, or `$3.99–$8.99/pc`) covers pre-made stock tubes and shared formulas only—without custom shade ownership, dedicated stability data, or turnkey EU CPSR / FDA MoCRA filing dossiers. Meanwhile, domestic logo-only relabeling portals often charge **`$1,340` at 500 units** (`$2.68/pc`) for a stock base with logo print and a box. By comparison, **Beautychain Limited (MLM Lip)** ships **500 pcs turnkey factory-direct lip gloss WITH logo printing and a 350gsm custom retail box for `$775–$1,100` (stock base) or `$900–$1,475` (bespoke Pantone shade + peptides/squalane)**, including 100% credited 7-day `ΔE ≤ 0.5` lab samples and full export compliance documentation ([inspect our ISO 22716 & MoCRA dossiers](/certifications/)).
+
+| 500 pcs Turnkey Package Comparison (All-In Ex-Factory) | Stock Formula + 1C Tube Logo (No Box) | Stock Formula + Logo + 350gsm Custom Box | Custom Pantone Shade/Actives + Logo + 350gsm Box | Typical Domestic 500u Relabel Portal |
+|---|---:|---:|---:|---:|
+| **Finished Unit Price (500 pcs MOQ)** | **$1.20 – $1.80 / pc** | **$1.55 – $2.20 / pc** | **$1.80 – $2.95 / pc** | $2.68 – $3.80 / pc |
+| **Total 500-Piece Batch Cost** | **$600 – $900** | **$775 – $1,100** | **$900 – $1,475** | **$1,340 – $1,900** |
+| **Custom Formula / Shade IP (`ΔE ≤ 0.5`)** | Mature vegan library | Mature vegan library | **Yes (100% bespoke)** | Limited / stock base only |
+| **7-Day Lab Sample Credit & Compliance** | 100% credited · COA + SDS | 100% credited · COA + SDS | 100% credited · FDA MoCRA + EU CPNP/CPSR | Extra fee or domestic only |
+
+<div style="margin: 24px 0 32px; padding: 18px 22px; background: #faf2f5; border: 1px solid #e8d7dc; border-left: 4px solid #6e1a32; border-radius: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;">
+  <div style="max-width: 520px;">
+    <strong style="display: block; font-size: 16px; color: #141013; margin-bottom: 4px;">Need an Exact 500 pcs Quote With Logo &amp; Custom Box?</strong>
+    <span style="font-size: 13.5px; color: #4a3e42;">Get a line-item FOB BOM sheet in 24h &amp; lock a 7-day ΔE ≤ 0.5 lab sample slot (100% credited to bulk).</span>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <a href="/quote/?product=Lip%20Gloss&source=cost_breakdown_top" style="display: inline-block; background: #6e1a32; color: #ffffff !important; font-size: 14px; font-weight: 600; padding: 11px 20px; border-radius: 8px; text-decoration: none !important;">Get 30-Sec 500 MOQ Quote →</a>
+    <button type="button" data-wa-placement="cost_breakdown_top" data-wa-url="https://wa.me/8613652380291?text=Hi%20MLM%20Lip%2C%20I%20read%20your%202026%20cost%20breakdown%20and%20want%20a%20500%20pcs%20MOQ%20quote%20with%20logo%20and%20custom%20box." style="background: #ffffff; color: #6e1a32; border: 1.5px solid #6e1a32; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 8px; cursor: pointer;">Instant WhatsApp Quote</button>
+  </div>
+</div>
 
 ## How Much Does It Cost to Private Label Lip Gloss? (2026 Per-Tube Dollar BOM)
 

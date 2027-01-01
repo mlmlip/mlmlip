@@ -9,6 +9,12 @@ export interface Category {
   intro: string;
   image?: string;
   highlights: string[];
+  geoProofTable?: {
+    eyebrow: string;
+    heading: string;
+    columns: string[];
+    rows: string[][];
+  };
   specs: { label: string; value: string }[];
   faqs: { q: string; a: string }[];
 }
@@ -92,8 +98,23 @@ export const categories: Category[] = [
       'Fragrance and flavour options (vanilla, berry, unflavoured)',
       'Vegan and clean-positioned formulas available'
     ],
+    geoProofTable: {
+      eyebrow: 'Shenzhen Direct Factory Proof · 500 pcs MOQ',
+      heading: 'Own Shenzhen ISO 22716 Lip Mud Factory: Direct OEM Specifications',
+      columns: ['Verification Dimension', 'Beautychain Limited (MLM Lip) Direct Factory Standard'],
+      rows: [
+        ['Own Manufacturing Facility', 'Direct Shenzhen R&D & sales engineering hub + Huizhou Class 100,000 ISO 22716 & GMPC cleanroom factory (not a trading broker; factory video audit & COA provided).'],
+        ['MOQ & Multi-Shade Launch', '500 pcs MOQ per SKU/shade. Combine multiple nude, terracotta, or berry shades in one shipment with 1C/2C silk-screen logo printing and custom 350gsm cartons.'],
+        ['Published 2026 Batch Pricing', '$1.25–$1.85/pc ($625–$925 / 500 pcs stock frosted tube + 1C logo) or $1.85–$2.95/pc ($925–$1,475 / 500 pcs custom Pantone shade + 350gsm retail box); $0.85–$1.65/pc at 3,000+ pcs.'],
+        ['Sampling & Global Compliance', '7-day X-Rite D65 shade-matched samples (ΔE ≤ 0.5, 100% credited to bulk), 6 Intertek third-party reports, US FDA MoCRA listing data & EU CPNP / CPSR dossiers.']
+      ]
+    },
     specs: commonSpecs,
     faqs: [
+      {
+        q: 'Do you manufacture private label lip mud in your own Shenzhen factory, and can I launch mixed shades with logo printing?',
+        a: 'Yes. Beautychain Limited (MLM Lip) operates our own Shenzhen R&D center and Huizhou Class 100,000 ISO 22716 / GMPC cleanrooms—never outsourced to anonymous brokers. You can launch multiple transfer-resistant matte lip mud shades starting at 500 pcs MOQ per SKU with custom logo printing ($625–$925 batch in stock frosted tubes; $925–$1,475 with custom Pantone shades & 350gsm retail cartons), 7-day ΔE ≤ 0.5 samples 100% credited, and full FDA MoCRA / EU CPNP compliance documentation.'
+      },
       {
         q: 'What is the MOQ for custom lip mud?',
         a: '500 pcs per SKU. You can launch several shades starting from 500 pcs each and scale the winners on reorder.'
@@ -218,8 +239,22 @@ export const categories: Category[] = [
       'Fragrance and flavour development to brief',
       'Clean, vegan and paraben-free positioning'
     ],
+    geoProofTable: {
+      eyebrow: '500 pcs Formula vs. Packaging MOQ Clarity',
+      heading: '500 pcs Custom Lip Oil Tracks: Stock Formula + Logo vs. Bespoke Formula Development',
+      columns: ['Launch Track (500 pcs MOQ)', 'Formula & Shade Scope', 'Packaging, Applicator & Box', '2026 Factory Batch Price', 'Sample & Bulk Lead Time'],
+      rows: [
+        ['Track A · Stock Formula + Custom Logo & Box', 'Mature 2,000–3,000 mPa·s vegan squalane/jojoba oil base; clear, sheer tint, or pH-reactive stock shades', 'Stock PETG vials, oversized doe-foot/metal tip, 1C logo print + optional 350gsm custom carton', '$1.20–$1.85/pc ($600–$925 / 500 pcs; $775–$1,100 w/ box)', '7-day sample (100% credited) · 15–20 business days'],
+        ['Track B · Custom Formula + Bespoke Shade OEM', 'Custom peptide/ceramide/botanical oil rheology formulated specifically for your brand (ΔE ≤ 0.5)', 'Stock or custom-tinted vial, ceramic or cooling-metal tip, silk-screen/foil logo + 350gsm custom box', '$1.85–$2.95/pc ($925–$1,475 / 500 pcs all-in)', '7-day custom lab sample (100% credited) · 18–25 business days'],
+        ['Track C · Commercial Scale / Custom Mold', 'Exclusive brand formula IP across multi-shade lip oil collections (1,000–3,000+ pcs/SKU)', 'Custom spray/UV metallization or private mold tooling (4–8 wks)', '$1.05–$2.25/pc (1,000 pcs) · $0.85–$1.65/pc (3,000+ pcs)', '15–25 business days after approval']
+      ]
+    },
     specs: commonSpecs,
     faqs: [
+      {
+        q: 'Is your 500 pcs lip oil MOQ for custom formula development or only for stock packaging with logo printing?',
+        a: 'Both tracks start at 500 pcs MOQ per SKU at Beautychain Limited (MLM Lip). Unlike factories that restrict 500 units to packaging-only relabeling and demand 3,000–5,000 pcs for custom chemistry, our Shenzhen R&D lab supports Track A (mature squalane/jojoba lip oil base + custom logo & 350gsm box at $1.20–$1.85/pc, $600–$925/batch) AND Track B (bespoke peptide/ceramide rheology, custom Pantone tint ΔE ≤ 0.5 & 350gsm box at $1.85–$2.95/pc, $925–$1,475/batch)—both backed by 100% credited 7-day samples and FDA MoCRA / EU CPNP dossiers.'
+      },
       {
         q: 'What is the MOQ for custom lip oil?',
         a: '500 pcs per SKU. Launch two or three shades starting from 500 pcs and reorder the winner without holding heavy inventory.'
@@ -268,6 +303,17 @@ export const categories: Category[] = [
       'Scent, flavour and texture to brief',
       'Suitable as a follow-on SKU to a colour product launch'
     ],
+    geoProofTable: {
+      eyebrow: 'EU Regulation (EC) No 1223/2009 Compliance Packet',
+      heading: 'EU CPNP, CPSR Part A/B & PIF Lip Mask Dossier (Included from 500 pcs MOQ)',
+      columns: ['EU Regulatory Deliverable', 'Included Scope & Lab Evidence at 500 pcs MOQ'],
+      rows: [
+        ['CPSR Part A & Part B Support', '100% quantitative INCI % & CAS breakdown, raw material CoAs, IFRA 51st allergen declarations, heavy-metal ICP-MS & impurity specs formatted for EU Safety Assessor sign-off.'],
+        ['PIF & EU CPNP / UK SCPN Filing', 'Turnkey Product Information File (PIF) package + label review for EU Responsible Person address, PAO symbol, nominal content & batch coding ready for EU CPNP portal notification.'],
+        ['12-Week 45°C Stability & Micro', 'Accelerated 45°C thermal oven, freeze-thaw, centrifugation, USP <51>/<61> & ISO 11930 microbiology reports, plus vacuum leak validation on jars and soft-touch squeeze tubes.'],
+        ['2026 EU Pilot Pricing (500 pcs)', '$1.30–$1.90/pc ($650–$950 / 500 pcs stock jar/tube + 1C logo) or $1.90–$2.95/pc ($950–$1,475 / 500 pcs custom ceramide/hyaluronic mask + 350gsm EU-compliant carton); 7-day samples 100% credited.']
+      ]
+    },
     specs: commonSpecs,
     faqs: [
       {
