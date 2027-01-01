@@ -99,7 +99,7 @@
 | low moq lip mud manufacturer for small cosmetics brands | 低起订 | 小体量品牌 | 500 pcs起, 支持混色 | `[已收录 GSC 2026-12-29]` |
 | private label lip liner with vegan formula certification | 纯素唇线笔 | 零残忍品牌 | 纯素蜡基配方文件支持 | `[已收录 GSC 2026-12-31]` |
 | halal certified lip cosmetics manufacturer | 清真认证 | 中东/东南亚市场 | Halal产线与认证支持 | `[已发布]` |
-| tinted lip oil private label supplier for daily wear | 有色日常唇油 | 日常护理线品牌 | 轻染双色基质 | `[待撰写]` |
+| tinted lip oil private label supplier for daily wear | 有色日常唇油 | 日常护理线品牌 | 轻染双色基质 | `[已发布]` |
 | private label lipstick manufacturer with magnetic closure cases | 磁吸管贴牌 | 中高端定位品牌 | 磁吸管现成包材 | `[待撰写]` |
 | eco friendly lip cosmetics packaging with pcr tubes | PCR环保管 | 可持续品牌 | PCR认证管材供应链 | `[待撰写]` |
 | no minimum order lip gloss private label | 无起订搜索 | 试水期卖家 | 500 pcs近无门槛+样品单 | `[待撰写]` |
